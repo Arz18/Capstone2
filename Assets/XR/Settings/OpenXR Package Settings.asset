@@ -750,7 +750,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c4b862ee14fb479fbfe5fffe655d3ed3, type: 3}
   m_Name: MetaQuestTouchProControllerProfile Android
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.Interactions.MetaQuestTouchProControllerProfile
-  m_enabled: 0
+  m_enabled: 1
   nameUi: Meta Quest Touch Pro Controller Profile
   version: 0.0.1
   featureIdInternal: com.unity.openxr.feature.input.metaquestpro
@@ -842,27 +842,27 @@ MonoBehaviour:
   m_Name: Standalone
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
   features:
-  - {fileID: -7514177823382304647}
-  - {fileID: -6163645415093785795}
-  - {fileID: -6252941987227399706}
-  - {fileID: -8251274942087907844}
-  - {fileID: 2110901582880569719}
-  - {fileID: -3108929709271555878}
-  - {fileID: -2384608926473091146}
   - {fileID: 3259190253536550235}
+  - {fileID: -6252941987227399706}
+  - {fileID: 734264720966894037}
   - {fileID: 3425818775568771563}
+  - {fileID: -4535904951340415118}
+  - {fileID: 2110901582880569719}
   - {fileID: -3286410956632065808}
   - {fileID: 8138055124933210330}
-  - {fileID: 1889315161416147614}
-  - {fileID: 8257160663292798617}
-  - {fileID: 8157385421106895469}
-  - {fileID: -334745574384428962}
-  - {fileID: -4535904951340415118}
-  - {fileID: 734264720966894037}
-  - {fileID: 7622875835503962609}
-  - {fileID: 4982124781991186753}
+  - {fileID: -3108929709271555878}
+  - {fileID: -2384608926473091146}
   - {fileID: -2230061405636404885}
+  - {fileID: 4982124781991186753}
+  - {fileID: 8157385421106895469}
+  - {fileID: 8257160663292798617}
   - {fileID: -7286492117776201554}
+  - {fileID: -6163645415093785795}
+  - {fileID: 7622875835503962609}
+  - {fileID: 1889315161416147614}
+  - {fileID: -7514177823382304647}
+  - {fileID: -334745574384428962}
+  - {fileID: -8251274942087907844}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
@@ -934,7 +934,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: feeef8d85de8db242bdda70cc7ff5acd, type: 3}
   m_Name: OculusTouchControllerProfile Standalone
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.Interactions.OculusTouchControllerProfile
-  m_enabled: 0
+  m_enabled: 1
   nameUi: Oculus Touch Controller Profile
   version: 0.0.1
   featureIdInternal: com.unity.openxr.feature.input.oculustouch

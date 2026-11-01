@@ -13,30 +13,28 @@ namespace Capstone2
             || (observationPanel != null && observationPanel.activeSelf)
             || (technicalModelPanel != null && technicalModelPanel.activeSelf);
 
+        private void Start() => OpenTechnicalModels();
         public void OpenSelector()
         {
-            SetPanels(true, false, false);
-            if (models != null) models.Clear();
+            SetMicroscopePanels(true, false);
             if (selection != null && selection.images != null) selection.images.Clear();
             if (selection != null) selection.Refresh();
         }
-        public void OpenObservation() => SetPanels(false, true, false);
+        public void OpenObservation() => SetMicroscopePanels(false, true);
         public void OpenTechnicalModels()
         {
-            SetPanels(false, false, true);
-            if (models != null) models.ShowTechnical(0);
+            if (technicalModelPanel != null) technicalModelPanel.SetActive(true);
+            if (models != null) models.Open();
         }
-        public void Close()
+        public void CloseMicroscope()
         {
-            SetPanels(false, false, false);
-            if (models != null) models.Clear();
+            SetMicroscopePanels(false, false);
             if (selection != null && selection.images != null) selection.images.Clear();
         }
-        private void SetPanels(bool selector, bool observation, bool technical)
+        private void SetMicroscopePanels(bool selector, bool observation)
         {
             if (selectorPanel != null) selectorPanel.SetActive(selector);
             if (observationPanel != null) observationPanel.SetActive(observation);
-            if (technicalModelPanel != null) technicalModelPanel.SetActive(technical);
         }
     }
 }

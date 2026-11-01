@@ -17,6 +17,7 @@ using UnityEngine.XR.Interaction.Toolkit.Interactables;
 using UnityEngine.XR.Interaction.Toolkit.Locomotion;
 using UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation;
 using UnityEngine.XR.Interaction.Toolkit.UI;
+using UnityEngine.XR.Interaction.Toolkit.Samples.StarterAssets;
 using Unity.XR.CoreUtils;
 
 namespace Capstone2.Editor
@@ -65,14 +66,23 @@ namespace Capstone2.Editor
             var selection = systems.AddComponent<SampleSelectionController>();
             var models = systems.AddComponent<ParticleModelViewer>();
             ui.selection = selection; ui.models = models;
-            selection.ui = ui; selection.images = images; selection.information = info; selection.models = models;
+            selection.ui = ui; selection.images = images; models.information = info;
             selection.repository = CreateCatalog();
-            models.technicalModels = AssetDatabase.FindAssets("t:Model", new[] { "Assets/Meshy3D Assets" })
-                .Select(AssetDatabase.GUIDToAssetPath).OrderBy(path => path)
-                .Select(path => AssetDatabase.LoadAssetAtPath<GameObject>(path)).Where(model => model != null).ToArray();
+            models.catalog = AssetDatabase.FindAssets("t:Model", new[] { "Assets/Meshy3D Assets", Root + "Models/Acaro" })
+                .Select(AssetDatabase.GUIDToAssetPath).OrderBy(path => path.Contains("Acaro") ? 1 : 0).ThenBy(path => path)
+                .Select((path, index) => new ParticleModelEntry
+                {
+                    prefab = AssetDatabase.LoadAssetAtPath<GameObject>(path),
+                    displayName = "Muestra " + (index + 1).ToString("D3") + (path.Contains("Acaro") ? " · Ácaro" : ""),
+                    description = path.Contains("Acaro") ? "Modelo de ácaro. Observa el cuerpo y sus apéndices durante la rotación automática."
+                        : "Representación tridimensional para la exploración visual de partículas.",
+                    source = path.Contains("Acaro") ? "Colección de modelos 3D del laboratorio AirQualityVR." : "Colección de modelos 3D del laboratorio Capstone2.",
+                    credits = "Asset del proyecto reutilizado con fines educativos."
+                }).Where(entry => entry.prefab != null).ToArray();
             models.displayRoot = new GameObject("Área de modelos 3D").transform;
-            models.displayRoot.position = new Vector3(0.3f, 1.6f, 5.7f);
-            Primitive("Soporte de exhibición", PrimitiveType.Cylinder, new Vector3(0.3f, 0.6f, 5.7f), new Vector3(0.8f, 0.6f, 0.8f), dark, null);
+            models.displayRoot.position = new Vector3(2.85f, 1.6f, 5.3f);
+            models.displayRoot.gameObject.AddComponent<Rotationz>();
+            Primitive("Soporte de exhibición", PrimitiveType.Cylinder, new Vector3(2.85f, 0.6f, 5.3f), new Vector3(0.8f, 0.6f, 0.8f), dark, null);
 
             Primitive("Mesa del microscopio", PrimitiveType.Cube, new Vector3(-2, 0.85f, 5), new Vector3(1.5f, 0.12f, 0.8f), pale, null);
             foreach (float x in new[] { -2.6f, -1.4f })
@@ -82,16 +92,17 @@ namespace Capstone2.Editor
             microscope.ui = ui;
             PrefabUtility.SaveAsPrefabAsset(microscope.gameObject, Root + "Prefabs/Microscope_Prototype.prefab");
             BuildInterface(ui, selection, images, info, models, microscope);
+            GroupStations();
             ConfigureRig(microscope, ui);
             var events = new GameObject("EventSystem");
             events.AddComponent<EventSystem>();
-            events.AddComponent<XRUIInputModule>();
-            var floor = Primitive("Suelo navegable", PrimitiveType.Cube, new Vector3(-2.13f, -0.11f, 8.25f), new Vector3(17.7f, 0.2f, 17.2f), dark, null);
-            var teleport = floor.AddComponent<TeleportationArea>();
-            // El Starter Assets reserva el bit 31 para el rayo de teletransportación.
-            teleport.interactionLayers = new InteractionLayerMask { value = 1 << 31 };
-            teleport.teleportationProvider = UnityEngine.Object.FindFirstObjectByType<TeleportationProvider>();
-            ui.Close();
+            var input = events.AddComponent<XRUIInputModule>();
+            input.enableMouseInput = input.enableTouchInput = input.enableGamepadInput = input.enableJoystickInput = false;
+            // El piso real debe recibir el primer impacto del gaze; no colocar otro collider debajo.
+            var floor = environment.GetComponentsInChildren<Collider>().FirstOrDefault(collider => collider.name == "floor (1)");
+            TeleportSetup.Configure(UnityEngine.Object.FindFirstObjectByType<XROrigin>(), floor);
+            ui.CloseMicroscope();
+            ui.technicalModelPanel.SetActive(true);
             EditorSceneManager.MarkSceneDirty(prototype);
             if (!EditorSceneManager.SaveScene(prototype, ScenePath)) throw new IOException("No se pudo guardar la escena nueva.");
             Debug.Log("CAPSTONE2: prototipo creado. Las escenas originales siguen intactas y no se han guardado.");
@@ -182,7 +193,7 @@ namespace Capstone2.Editor
             {
                 var sample = ScriptableObject.CreateInstance<SampleData>();
                 sample.id = "M-" + (i + 1).ToString("D3");
-                sample.displayName = i == files.Length ? "Muestra pendiente (sin imagen)" : "Muestra " + (i + 1).ToString("D3");
+                sample.displayName = "Muestra " + (i + 1).ToString("D3");
                 if (i < files.Length)
                 {
                     sample.originalImageFile = files[i].Replace('\\', '/');
@@ -237,20 +248,29 @@ namespace Capstone2.Editor
             camera.nearClipPlane = 0.05f; camera.farClipPlane = 50f;
             var urp = camera.GetComponent<UniversalAdditionalCameraData>() ?? camera.gameObject.AddComponent<UniversalAdditionalCameraData>();
             urp.renderPostProcessing = false;
-            var desktop = rig.AddComponent<DesktopExplorer>();
-            desktop.head = camera.transform;
-            desktop.body = rig.GetComponent<CharacterController>();
-            desktop.microscope = microscope; desktop.ui = ui;
-            // La cámara sigue los controles del escritorio únicamente cuando no hay visor activo.
+            // TeleportSetup configures left-hand walking and right-hand teleport after the rig is created.
             foreach (var behaviour in rig.GetComponentsInChildren<Behaviour>(true))
             {
                 if (behaviour.GetType().Name == "ContinuousTurnProvider" || behaviour.GetType().Name == "ClimbProvider"
                     || behaviour.GetType().Name == "JumpProvider" || behaviour.GetType().Name.Contains("GrabMoveProvider")) behaviour.enabled = false;
             }
-            desktop.xrLocomotion = rig.GetComponentsInChildren<Behaviour>(true)
-                .Where(item => item.enabled && (item is LocomotionProvider || item.GetType().Name == "TrackedPoseDriver"
-                    || item.GetType().Name == "XRBodyTransformer")).ToArray();
-            if (desktop.body != null) { desktop.body.height = 1.7f; desktop.body.center = new Vector3(0, 0.85f, 0); desktop.body.radius = 0.22f; }
+            var body = rig.GetComponent<CharacterController>();
+            if (body != null) { body.height = 1.7f; body.center = new Vector3(0, 0.85f, 0); body.radius = 0.22f; }
+        }
+
+        private static void GroupStations()
+        {
+            var microscope = new GameObject("Estación 01 - Microscopio").transform;
+            microscope.position = new Vector3(-2, 0, 5);
+            var particles = new GameObject("Estación 02 - Partículas 3D").transform;
+            particles.position = new Vector3(2, 0, 5);
+            foreach (var root in SceneManager.GetActiveScene().GetRootGameObjects())
+            {
+                if (root.name == "Microscopio interactivo" || root.name == "Mesa del microscopio"
+                    || root.name == "Pata de mesa" || root.name == "Interfaz del microscopio") root.transform.SetParent(microscope, true);
+                else if (root.name == "Área de modelos 3D" || root.name == "Soporte de exhibición"
+                    || root.name == "Interfaz del catálogo técnico") root.transform.SetParent(particles, true);
+            }
         }
 
         private static void BuildInterface(LaboratoryUIManager ui, SampleSelectionController selection, MicroscopeImageViewer images,
@@ -259,50 +279,47 @@ namespace Capstone2.Editor
             var canvas = CanvasAt("Interfaz del microscopio", new Vector3(-2, 1.75f, 4.65f), new Vector2(1440, 900));
             canvas.localScale = Vector3.one * 0.0022f;
             var selector = Panel(canvas, "Selector de muestras"); ui.selectorPanel = selector;
-            Label(selector.transform, "Title", "MICROSCOPIO · CATÁLOGO LOCAL", 40, 35, 1360, 65, 40);
-            Label(selector.transform, "Description", "Fotografías disponibles en el proyecto. Identificación científica pendiente.", 40, 115, 1360, 60, 28);
+            Label(selector.transform, "Title", "MICROSCOPIO", 40, 35, 1360, 65, 40);
+            Label(selector.transform, "Description", "Selecciona el número de muestra para observar su fotografía.", 40, 115, 1360, 60, 28);
             selection.sampleButtons = new Button[6];
-            for (int i = 0; i < 6; i++) selection.sampleButtons[i] = ButtonAt(selector.transform, "Muestra " + i, "Muestra", 50, 205 + i * 85, 1340, 73, null);
-            ButtonAt(selector.transform, "Previous", "Anterior", 50, 755, 240, 70, selection.PreviousPage);
-            selection.pageLabel = Label(selector.transform, "Page", "Página", 310, 765, 380, 55, 28);
-            ButtonAt(selector.transform, "Next", "Siguiente", 700, 755, 240, 70, selection.NextPage);
-            ButtonAt(selector.transform, "Technical", "Catálogo 3D", 960, 755, 220, 70, ui.OpenTechnicalModels);
-            ButtonAt(selector.transform, "Close", "Cerrar", 1200, 755, 190, 70, ui.Close);
+            for (int i = 0; i < 6; i++) selection.sampleButtons[i] = ButtonAt(selector.transform, "Muestra " + i,
+                "M-" + (i + 1).ToString("D3"), 50 + (i % 2) * 690, 210 + (i / 2) * 170, 650, 140, null);
+            ButtonAt(selector.transform, "Previous", "Anterior", 50, 785, 240, 70, selection.PreviousPage);
+            selection.pageLabel = Label(selector.transform, "Page", "Página", 310, 795, 380, 55, 28);
+            ButtonAt(selector.transform, "Next", "Siguiente", 700, 785, 240, 70, selection.NextPage);
+            ButtonAt(selector.transform, "Close", "Cerrar microscopio", 1010, 785, 380, 70, ui.CloseMicroscope);
 
-            var observation = Panel(canvas, "Observación e información"); ui.observationPanel = observation;
-            Label(observation.transform, "Title", "OBSERVACIÓN · INFORMACIÓN EDUCATIVA", 40, 30, 1360, 65, 36);
+            var observation = Panel(canvas, "Observación microscópica"); ui.observationPanel = observation;
+            Label(observation.transform, "Title", "OBSERVACIÓN MICROSCÓPICA", 40, 30, 1360, 65, 36);
             var frame = new GameObject("Marco de fotografía", typeof(RectTransform), typeof(Image)); frame.transform.SetParent(observation.transform, false);
-            SetRect(frame.GetComponent<RectTransform>(), 40, 140, 640, 480); frame.GetComponent<Image>().color = new Color(0.1f, 0.15f, 0.2f);
+            SetRect(frame.GetComponent<RectTransform>(), 230, 135, 980, 555); frame.GetComponent<Image>().color = Ink;
             var picture = new GameObject("Fotografía microscópica", typeof(RectTransform), typeof(RawImage), typeof(AspectRatioFitter)); picture.transform.SetParent(frame.transform, false);
             var pictureRect = picture.GetComponent<RectTransform>(); pictureRect.anchorMin = Vector2.zero; pictureRect.anchorMax = Vector2.one; pictureRect.offsetMin = pictureRect.offsetMax = Vector2.zero;
             images.image = picture.GetComponent<RawImage>(); images.image.raycastTarget = false;
             images.aspect = picture.GetComponent<AspectRatioFitter>(); images.aspect.aspectMode = AspectRatioFitter.AspectMode.FitInParent;
-            images.status = Label(observation.transform, "ImageStatus", "Imagen pendiente", 40, 640, 640, 90, 27);
-            info.content = Label(observation.transform, "ScientificInformation", "Selecciona una muestra", 725, 135, 670, 575, 25);
-            ButtonAt(observation.transform, "Back", "Cambiar muestra", 50, 765, 390, 75, ui.OpenSelector);
-            ButtonAt(observation.transform, "Technical", "Explorar catálogo 3D", 460, 765, 460, 75, ui.OpenTechnicalModels);
-            ButtonAt(observation.transform, "Close", "Regresar al laboratorio", 945, 765, 445, 75, ui.Close);
+            images.status = Label(observation.transform, "ImageStatus", "Selecciona una muestra", 230, 710, 980, 45, 27);
+            ButtonAt(observation.transform, "Back", "Cambiar muestra", 50, 785, 390, 70, ui.OpenSelector);
+            ButtonAt(observation.transform, "Close", "Cerrar microscopio", 1010, 785, 380, 70, ui.CloseMicroscope);
 
-            var modelCanvas = CanvasAt("Interfaz del catálogo técnico", new Vector3(-2.6f, 1.75f, 4.65f), new Vector2(1440, 900));
+            var modelCanvas = CanvasAt("Interfaz del catálogo técnico", new Vector3(1.35f, 1.75f, 4.65f), new Vector2(1440, 900));
             modelCanvas.localScale = Vector3.one * 0.0014f;
-            var technical = Panel(modelCanvas, "Catálogo técnico FBX"); ui.technicalModelPanel = technical;
-            Label(technical.transform, "Title", "MODELOS 3D · CATÁLOGO TÉCNICO", 40, 40, 1360, 75, 38);
-            models.status = Label(technical.transform, "ModelStatus", "Representación aproximada", 50, 170, 1340, 280, 32);
-            Label(technical.transform, "Notice", "El modelo aparece en el soporte a la derecha.\nEstos FBX tienen una geometría elevada: rendimiento en Quest pendiente de medir.", 50, 470, 1340, 140, 28);
-            ButtonAt(technical.transform, "RotateLeft", "Girar ←", 50, 640, 230, 75, models.RotateLeft);
-            ButtonAt(technical.transform, "RotateRight", "Girar →", 300, 640, 230, 75, models.RotateRight);
-            ButtonAt(technical.transform, "Shrink", "Reducir", 550, 640, 220, 75, models.Shrink);
-            ButtonAt(technical.transform, "Enlarge", "Ampliar", 790, 640, 220, 75, models.Enlarge);
-            ButtonAt(technical.transform, "Reset", "Restablecer", 1030, 640, 360, 75, models.ResetView);
-            ButtonAt(technical.transform, "Next", "Otro modelo", 50, 755, 400, 75, models.NextModel);
-            ButtonAt(technical.transform, "Back", "Muestras", 470, 755, 400, 75, ui.OpenSelector);
-            ButtonAt(technical.transform, "Close", "Cerrar", 890, 755, 500, 75, ui.Close);
+            var technical = Panel(modelCanvas, "Catálogo de partículas"); ui.technicalModelPanel = technical;
+            Label(technical.transform, "Title", "PARTÍCULAS 3D", 40, 40, 1360, 75, 38);
+            models.status = Label(technical.transform, "ModelStatus", "Muestra 001", 60, 145, 1320, 75, 40);
+            info.content = Label(technical.transform, "ModelInformation", "Selecciona un modelo.", 60, 270, 1320, 310, 25);
+            ButtonAt(technical.transform, "PreviousInfo", "Página anterior", 60, 580, 370, 70, info.PreviousPage);
+            info.pageLabel = Label(technical.transform, "InformationPage", "1 / 3", 590, 590, 260, 55, 28);
+            info.pageLabel.alignment = TextAnchor.MiddleCenter;
+            ButtonAt(technical.transform, "NextInfo", "Página siguiente", 1010, 580, 370, 70, info.NextPage);
+            Label(technical.transform, "Notice", "Rotación automática · representación educativa", 60, 660, 1320, 55, 28);
+            ButtonAt(technical.transform, "PreviousModel", "Modelo anterior", 60, 770, 620, 80, models.PreviousModel);
+            ButtonAt(technical.transform, "Next", "Siguiente modelo", 760, 770, 620, 80, models.NextModel);
 
             var welcome = CanvasAt("Bienvenida e instrucciones", new Vector3(-4.2f, 1.75f, 4.9f), new Vector2(630, 740));
             welcome.rotation = Quaternion.Euler(0, 20, 0);
             var intro = Panel(welcome, "Instrucciones");
             Label(intro.transform, "Title", "CAPSTONE 2\nLaboratorio educativo", 30, 30, 570, 120, 36);
-            Label(intro.transform, "Instructions", "1. Acércate al microscopio.\n2. Apunta y selecciona con el gatillo.\n3. Elige una muestra y consulta su imagen e información.\n\nQuest: joystick izquierdo para moverte; derecho para giro por pasos.\n\nEditor: WASD; botón derecho del mouse para mirar; E para abrir; mouse para botones; Esc para cerrar.", 30, 180, 570, 400, 27);
+            Label(intro.transform, "Instructions", TeleportSetup.InstructionsText, 30, 165, 570, 430, 25);
             ButtonAt(intro.transform, "OpenMicroscope", "Abrir microscopio", 30, 620, 570, 80, microscope.Activate);
         }
 
@@ -319,6 +336,9 @@ namespace Capstone2.Editor
             var panel = new GameObject(name, typeof(RectTransform), typeof(Image)); panel.transform.SetParent(parent, false);
             var rect = panel.GetComponent<RectTransform>(); rect.anchorMin = Vector2.zero; rect.anchorMax = Vector2.one; rect.offsetMin = rect.offsetMax = Vector2.zero;
             panel.GetComponent<Image>().color = Ink;
+            panel.GetComponent<Image>().sprite = AssetDatabase.LoadAssetAtPath<Sprite>(Root + "UI/ReferenceSprites/Round Radius 10.png");
+            panel.GetComponent<Image>().type = Image.Type.Sliced;
+            panel.GetComponent<Image>().pixelsPerUnitMultiplier = 2;
             return panel;
         }
         private static Text Label(Transform parent, string name, string value, float x, float y, float width, float height, int size)
@@ -327,7 +347,7 @@ namespace Capstone2.Editor
             SetRect(go.GetComponent<RectTransform>(), x, y, width, height);
             var label = go.GetComponent<Text>(); label.font = font; label.fontSize = size; label.color = Color.white;
             label.text = value; label.raycastTarget = false; label.horizontalOverflow = HorizontalWrapMode.Wrap;
-            label.verticalOverflow = VerticalWrapMode.Truncate;
+            label.verticalOverflow = VerticalWrapMode.Truncate; label.lineSpacing = 1.12f;
             return label;
         }
         private static Button ButtonAt(Transform parent, string name, string value, float x, float y, float width, float height, UnityAction action)
@@ -335,6 +355,10 @@ namespace Capstone2.Editor
             var go = new GameObject(name, typeof(RectTransform), typeof(Image), typeof(Button)); go.transform.SetParent(parent, false);
             SetRect(go.GetComponent<RectTransform>(), x, y, width, height); go.GetComponent<Image>().color = Accent;
             var button = go.GetComponent<Button>(); button.targetGraphic = go.GetComponent<Image>();
+            var image = go.GetComponent<Image>();
+            image.sprite = AssetDatabase.LoadAssetAtPath<Sprite>(Root + "UI/ReferenceSprites/Round Radius 10.png");
+            image.type = Image.Type.Sliced; image.pixelsPerUnitMultiplier = 2;
+            button.navigation = new Navigation { mode = Navigation.Mode.None };
             var text = Label(go.transform, "Label", value, 16, 4, width - 32, height - 8, 28); text.alignment = TextAnchor.MiddleCenter;
             if (action != null) UnityEventTools.AddPersistentListener(button.onClick, action);
             return button;

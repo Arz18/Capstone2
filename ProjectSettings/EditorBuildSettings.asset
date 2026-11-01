@@ -6,8 +6,14 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity
+    guid: 3a475996bc552e3409dd5aefe4cf0c48
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 0
+    path: Assets/Capstone2/Scenes/CapstoneVR_Prototype.unity
+    guid: 675e27ca62c25e1459461b9489b836f6
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 4ed2219f0a6b8d54e95be9c3761692fb, type: 2}

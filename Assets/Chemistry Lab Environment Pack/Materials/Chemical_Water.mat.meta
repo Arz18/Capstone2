@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5bbbe66375acb8f458b605a3475f5591
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 296717
+  packageName: Chemistry Lab Environment Pack
+  packageVersion: 1.0
+  assetPath: Assets/Chemistry Lab Environment Pack/Materials/Chemical_Water.mat
+  uploadId: 719967

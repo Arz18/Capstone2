@@ -27,7 +27,7 @@ namespace Capstone2
                 aspect.aspectRatio = ownedTexture != null && sample.originalImageAspectRatio > 0
                     ? sample.originalImageAspectRatio : (float)texture.width / texture.height;
             if (status != null) status.text = texture != null
-                ? "Imagen local · procedencia y clasificación pendientes de validar"
+                ? sample.id
                 : "Imagen microscópica pendiente de incorporar";
         }
         public void Clear() => Show(null);

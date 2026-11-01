@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4f81d86024c77e24b86a4c93f9f304ec
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4890085278179872738
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 296717
+  packageName: Chemistry Lab Environment Pack
+  packageVersion: 1.0
+  assetPath: Assets/Chemistry Lab Environment Pack/Scenes/SampleScene/Interior Settings.lighting
+  uploadId: 719967

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 32f9ebea5321ada4a9b93b4f49497014
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 296717
+  packageName: Chemistry Lab Environment Pack
+  packageVersion: 1.0
+  assetPath: Assets/Chemistry Lab Environment Pack/Prefabs/Chemistry Environment
+    Base/Chemistry Environment Base.prefab
+  uploadId: 719967

@@ -6,19 +6,30 @@ namespace Capstone2
     public sealed class EducationalInfoPanel : MonoBehaviour
     {
         public Text content;
-        private static string Available(string value) => string.IsNullOrWhiteSpace(value) ? "Pendiente de incorporar o validar" : value;
-        public void Show(SampleData sample)
+        public Text pageLabel;
+        private string[] pages = new string[0];
+        private int page;
+
+        public void ShowModel(ParticleModelEntry model)
         {
-            if (content == null) return;
-            if (sample == null) { content.text = "Selecciona una muestra."; return; }
-            content.text = sample.displayName + " · " + sample.id
-                + "\n\nClasificación: " + Available(sample.category)
-                + "\n\nDescripción: " + Available(sample.description)
-                + "\n\nFuente: " + Available(sample.scientificSource)
-                + "\n\nInformación ambiental: " + Available(sample.environmentalInformation)
-                + "\n\nEfectos documentados sobre la salud: " + Available(sample.documentedHealthEffects)
-                + "\n\nEstado: " + Available(sample.validationStatus)
-                + "\n\nCréditos: " + Available(sample.credits);
+            page = 0;
+            pages = model == null ? new[] { "Selecciona un modelo." } : new[]
+            {
+                "DESCRIPCIÓN\n\n" + model.description,
+                "PROCEDENCIA\n\n" + model.source + "\n\n" + model.credits,
+                "LECTURA DEL MODELO\n\nRepresentación tridimensional con fines educativos.\n\n"
+                    + "La escala de exhibición no representa el tamaño real de la partícula.\n\n"
+                    + "El catálogo 3D es independiente de las fotografías del microscopio."
+            };
+            Refresh();
+        }
+
+        public void NextPage() { if (pages.Length > 0) page = (page + 1) % pages.Length; Refresh(); }
+        public void PreviousPage() { if (pages.Length > 0) page = (page + pages.Length - 1) % pages.Length; Refresh(); }
+        private void Refresh()
+        {
+            if (content != null) content.text = pages.Length > 0 ? pages[page] : "Selecciona un modelo.";
+            if (pageLabel != null) pageLabel.text = (page + 1) + " / " + Mathf.Max(1, pages.Length);
         }
     }
 }

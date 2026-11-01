@@ -9,9 +9,7 @@ namespace Capstone2
         public Button[] sampleButtons;
         public Text pageLabel;
         public MicroscopeImageViewer images;
-        public EducationalInfoPanel information;
         public LaboratoryUIManager ui;
-        public ParticleModelViewer models;
         public SampleData Selected { get; private set; }
         private int page;
         public int PageCount => repository == null || sampleButtons == null || sampleButtons.Length == 0
@@ -34,8 +32,7 @@ namespace Capstone2
                 button.gameObject.SetActive(sample != null);
                 if (sample == null) continue;
                 var text = button.GetComponentInChildren<Text>();
-                if (text != null) text.text = sample.displayName + "  ·  " + sample.id
-                    + "\n" + (sample.HasImageSource ? "Imagen local / identificación pendiente" : "Imagen pendiente de incorporar");
+                if (text != null) text.text = sample.id;
                 // Captura del índice de esta muestra, independiente del número de página.
                 button.onClick.AddListener(() => Select(index));
             }
@@ -48,8 +45,6 @@ namespace Capstone2
             if (Selected == null) return;
             if (ui != null) ui.OpenObservation();
             if (images != null) images.Show(Selected);
-            if (information != null) information.Show(Selected);
-            if (models != null) models.ShowSample(Selected);
         }
     }
 }

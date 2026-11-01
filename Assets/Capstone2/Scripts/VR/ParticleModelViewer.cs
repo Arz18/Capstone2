@@ -1,75 +1,69 @@
+using System;
 using UnityEngine;
 using UnityEngine.UI;
 
 namespace Capstone2
 {
+    [Serializable]
+    public sealed class ParticleModelEntry
+    {
+        public GameObject prefab;
+        public string displayName;
+        [TextArea] public string description;
+        [TextArea] public string source;
+        [TextArea] public string credits;
+    }
+
     public sealed class ParticleModelViewer : MonoBehaviour
     {
         public Transform displayRoot;
-        public GameObject[] technicalModels;
+        [Min(0.1f)] public float displaySize = 0.65f;
+        public ParticleModelEntry[] catalog;
+        public EducationalInfoPanel information;
         public Text status;
         private GameObject current;
-        private Vector3 initialScale;
-        private Quaternion initialRotation;
         private int technicalIndex;
+        private Quaternion restRotation;
         public bool HasModel => current != null;
-        public void ShowSample(SampleData sample)
+
+        private void Awake()
         {
-            Clear();
-            if (sample != null && sample.modelCorrespondenceVerified && sample.particleModel != null)
-                Show(sample.particleModel, "Representación tridimensional aproximada con fines educativos");
-            else if (status != null) status.text = "Correspondencia entre fotografía y modelo 3D pendiente de validar.\nExplora los FBX por separado en el catálogo técnico.";
+            if (displayRoot != null) restRotation = displayRoot.localRotation;
         }
+
         public void ShowTechnical(int index)
         {
-            if (technicalModels == null || technicalModels.Length == 0) { Clear(); return; }
-            technicalIndex = (index % technicalModels.Length + technicalModels.Length) % technicalModels.Length;
-            Show(technicalModels[technicalIndex], "Modelo técnico " + (technicalIndex + 1)
-                + " · identificación pendiente\nRepresentación tridimensional aproximada con fines educativos\nSin correspondencia científica confirmada con las fotografías");
-        }
-        private void Show(GameObject prefab, string message)
-        {
             Clear();
-            if (prefab == null || displayRoot == null) return;
-            current = Instantiate(prefab, displayRoot);
+            if (catalog == null || catalog.Length == 0) return;
+            technicalIndex = (index % catalog.Length + catalog.Length) % catalog.Length;
+            var entry = catalog[technicalIndex];
+            if (status != null) status.text = entry != null ? entry.displayName : "Modelo no disponible";
+            if (information != null) information.ShowModel(entry);
+            if (entry == null || entry.prefab == null || displayRoot == null) return;
+
+            // El pivote gira; el desplazamiento de centrado del FBX se conserva como hijo.
+            current = Instantiate(entry.prefab, displayRoot);
             current.transform.localPosition = Vector3.zero;
             var renderers = current.GetComponentsInChildren<Renderer>();
-            if (renderers.Length > 0)
-            {
-                var bounds = renderers[0].bounds;
-                foreach (var renderer in renderers) bounds.Encapsulate(renderer.bounds);
-                float largest = Mathf.Max(bounds.size.x, bounds.size.y, bounds.size.z);
-                if (largest > 0.0001f) current.transform.localScale *= 0.65f / largest;
-                bounds = renderers[0].bounds;
-                foreach (var renderer in renderers) bounds.Encapsulate(renderer.bounds);
-                current.transform.position += displayRoot.position - bounds.center;
-            }
-            initialScale = displayRoot.localScale;
-            initialRotation = displayRoot.localRotation;
-            if (status != null) status.text = message;
+            if (renderers.Length == 0) return;
+            var bounds = renderers[0].bounds;
+            foreach (var renderer in renderers) bounds.Encapsulate(renderer.bounds);
+            float largest = Mathf.Max(bounds.size.x, bounds.size.y, bounds.size.z);
+            if (largest > 0.0001f) current.transform.localScale *= displaySize / largest;
+            bounds = renderers[0].bounds;
+            foreach (var renderer in renderers) bounds.Encapsulate(renderer.bounds);
+            current.transform.position += displayRoot.position - bounds.center;
         }
+
+        public void Open() => ShowTechnical(technicalIndex);
         public void NextModel() => ShowTechnical(technicalIndex + 1);
-        public void RotateLeft() { if (displayRoot != null) displayRoot.Rotate(Vector3.up, -30f, Space.World); }
-        public void RotateRight() { if (displayRoot != null) displayRoot.Rotate(Vector3.up, 30f, Space.World); }
-        public void Enlarge() => Resize(1.15f);
-        public void Shrink() => Resize(1f / 1.15f);
-        private void Resize(float factor)
-        {
-            if (displayRoot == null) return;
-            float next = Mathf.Clamp(displayRoot.localScale.x * factor, 0.4f, 1.8f);
-            displayRoot.localScale = Vector3.one * next;
-        }
-        public void ResetView()
-        {
-            if (displayRoot == null) return;
-            displayRoot.localScale = initialScale;
-            displayRoot.localRotation = initialRotation;
-        }
+        public void PreviousModel() => ShowTechnical(technicalIndex - 1);
+
         public void Clear()
         {
             if (current != null) { current.SetActive(false); Destroy(current); }
             current = null;
-            if (displayRoot != null) { displayRoot.localScale = Vector3.one; displayRoot.localRotation = Quaternion.identity; }
+            if (displayRoot != null) displayRoot.localRotation = restRotation;
         }
     }
 }
