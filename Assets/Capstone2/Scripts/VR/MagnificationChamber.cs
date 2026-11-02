@@ -27,6 +27,10 @@ namespace Capstone2
         public Color beamIdle = new Color(0.35f, 0.75f, 1f, 0.08f);
         public Color beamFlash = new Color(0.55f, 0.9f, 1f, 0.55f);
 
+        [Header("Inicio")]
+        [Tooltip("Carga la primera partícula al iniciar para que la cámara nunca esté vacía.")]
+        public bool showFirstOnStart = true;
+
         private float baseIntensity;
         private bool held;
         private Coroutine materializing;
@@ -40,6 +44,13 @@ namespace Capstone2
             if (focusLight != null) baseIntensity = focusLight.intensity;
             block = new MaterialPropertyBlock();
             SetBeam(beamIdle);
+        }
+
+        private void Start()
+        {
+            if (!showFirstOnStart) return;
+            var viewer = GetComponent<ParticleModelViewer>();
+            if (viewer != null && !viewer.HasModel) viewer.Open();
         }
 
         private void Update()
