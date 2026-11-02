@@ -21,6 +21,8 @@ namespace Capstone2
         public ParticleModelEntry[] catalog;
         public EducationalInfoPanel information;
         public Text status;
+        [Tooltip("Opcional: cámara de magnificación que hace agarrable la partícula y reproduce el efecto de aumento.")]
+        public MagnificationChamber chamber;
         private GameObject current;
         private int technicalIndex;
         private Quaternion restRotation;
@@ -53,6 +55,7 @@ namespace Capstone2
             bounds = renderers[0].bounds;
             foreach (var renderer in renderers) bounds.Encapsulate(renderer.bounds);
             current.transform.position += displayRoot.position - bounds.center;
+            if (chamber != null) current = chamber.Present(current);
         }
 
         public void Open() => ShowTechnical(technicalIndex);
