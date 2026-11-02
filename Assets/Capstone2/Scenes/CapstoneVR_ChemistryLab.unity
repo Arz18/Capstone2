@@ -21125,32 +21125,143 @@ MonoBehaviour:
   displayRoot: {fileID: 1154532264}
   displaySize: 1
   catalog:
-  - prefab: {fileID: 919132149155446097, guid: e965ed245b005b74a9cde99d35184944, type: 3}
-    displayName: Muestra 001
-    description: "Representaci\xF3n tridimensional para la exploraci\xF3n visual
-      de part\xEDculas. Utiliza las p\xE1ginas para consultar su procedencia y las
-      indicaciones de lectura."
-    source: "Colecci\xF3n de modelos 3D del laboratorio Capstone2."
-    credits: "Modelo existente en el cat\xE1logo del proyecto. No se le asigna una
-      clasificaci\xF3n biol\xF3gica ni una fotograf\xEDa."
+  - prefab: {fileID: 5993217906933528752, guid: 033dd0c3c67f61f43b2386ccc0f8b23a, type: 3}
+    displayName: Alternaria
+    description: "Representaci\xF3n tridimensional aproximada de Alternaria, modelada
+      a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1 pendiente
+      de validar con el especialista."
+    source: "Fotograf\xEDas de referencia: 23-12-30 Alternaria; 24-02-17 alternaria
+      inmundura."
+    credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
+      y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
+      para Meta Quest."
+  - prefab: {fileID: 6429079194862752360, guid: b0c5a0d3d37d8af41a491babbf82e087, type: 3}
+    displayName: Arthroconidias
+    description: "Representaci\xF3n tridimensional aproximada de Arthroconidias,
+      modelada a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1
+      pendiente de validar con el especialista."
+    source: "Fotograf\xEDas de referencia: 23-11-10 caguas arthroconidias negras
+      con burbujas."
+    credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
+      y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
+      para Meta Quest."
+  - prefab: {fileID: 786885728337430872, guid: fab103b637587954797a8e021aa48b7c, type: 3}
+    displayName: Ascosporas
+    description: "Representaci\xF3n tridimensional aproximada de Ascosporas, modelada
+      a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1 pendiente
+      de validar con el especialista."
+    source: "Fotograf\xEDas de referencia: 23-11-08 Caguas Ascosporas; 24-02-22 grumo
+      de ascosporas."
+    credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
+      y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
+      para Meta Quest."
+  - prefab: {fileID: 4494297116418582400, guid: 2dbaf41bcb90be142bfe912c76a85a30, type: 3}
+    displayName: Cercospora o Puccinia (por confirmar)
+    description: "Representaci\xF3n tridimensional aproximada de Cercospora o Puccinia,
+      modelada a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1
+      pendiente de validar con el especialista.\n\nLos archivos de Cercospora y Puccinia
+      eran id\xE9nticos; se muestra un solo modelo hasta confirmar a cu\xE1l part\xEDcula
+      corresponde."
+    source: "Fotograf\xEDas de referencia: 24-02-16 Cercospora; 24-02-12 Puccinia."
+    credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
+      y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
+      para Meta Quest."
+  - prefab: {fileID: 3125375942448172911, guid: 869878ce5fb163c418a6a0c003135b51, type: 3}
+    displayName: Cristales de sal
+    description: "Representaci\xF3n tridimensional aproximada de Cristales de sal,
+      modelada a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1
+      pendiente de validar con el especialista."
+    source: "Fotograf\xEDas de referencia: 24-01-25 cristales de sal; 24-02-09 Sal
+      marina."
+    credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
+      y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
+      para Meta Quest."
+  - prefab: {fileID: 3421944757995208142, guid: 596adcc3faffc3b4480c0bde45711929, type: 3}
+    displayName: Curvularia
+    description: "Representaci\xF3n tridimensional aproximada de Curvularia, modelada
+      a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1 pendiente
+      de validar con el especialista."
+    source: "Fotograf\xEDas de referencia: 23-11-04 Curvularia; 23-11-16 Curvularia
+      germinando."
+    credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
+      y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
+      para Meta Quest."
+  - prefab: {fileID: 5518686212210592063, guid: d61c96c21254d05429c6fa52d894c77b, type: 3}
+    displayName: Espora espinosa
+    description: "Representaci\xF3n tridimensional aproximada de Espora espinosa,
+      modelada a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1
+      pendiente de validar con el especialista."
+    source: "Fotograf\xEDas de referencia: 23-11-14 Espora Espinosa."
+    credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
+      y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
+      para Meta Quest."
+  - prefab: {fileID: 7792908786705687279, guid: 22676ee175a68ed49924e406d71eafe3, type: 3}
+    displayName: Hifas
+    description: "Representaci\xF3n tridimensional aproximada de Hifas, modelada
+      a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1 pendiente
+      de validar con el especialista."
+    source: "Fotograf\xEDas de referencia: 23-12-05 hifas fragmentada grandes; 24-01-29
+      hifas pigmentadas."
+    credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
+      y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
+      para Meta Quest."
+  - prefab: {fileID: 2156897148195873539, guid: 8f073f9b1522e3f4cbb2a688066b8d85, type: 3}
+    displayName: Nigrosporas
+    description: "Representaci\xF3n tridimensional aproximada de Nigrosporas, modelada
+      a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1 pendiente
+      de validar con el especialista."
+    source: "Fotograf\xEDas de referencia: 24-02-09 Nigrosporas raros."
+    credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
+      y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
+      para Meta Quest."
+  - prefab: {fileID: 2277699170628252225, guid: 47c2fb17c5190fb4faacc8e5064abc0a, type: 3}
+    displayName: Polen
+    description: "Representaci\xF3n tridimensional aproximada de Polen, modelada
+      a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1 pendiente
+      de validar con el especialista."
+    source: "Fotograf\xEDas de referencia: 23-11-29 Caguas polen; 24-02-15 Polen
+      de pino; 24-02-23 Caguas polen explotado."
+    credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
+      y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
+      para Meta Quest."
+  - prefab: {fileID: 1812964991914404527, guid: 9c86b2b070608e14dae5e0049c27a123, type: 3}
+    displayName: Spegazzinia
+    description: "Representaci\xF3n tridimensional aproximada de Spegazzinia, modelada
+      a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1 pendiente
+      de validar con el especialista."
+    source: "Fotograf\xEDas de referencia: 23-11-07 Spegazzinia."
+    credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
+      y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
+      para Meta Quest."
+  - prefab: {fileID: 4128607413320423162, guid: 06c8909671560144f865b1d02993120e, type: 3}
+    displayName: Stemphilium
+    description: "Representaci\xF3n tridimensional aproximada de Stemphilium, modelada
+      a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1 pendiente
+      de validar con el especialista."
+    source: "Fotograf\xEDas de referencia: 24-01-30 Caguas Stemphilium."
+    credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
+      y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
+      para Meta Quest."
+  - prefab: {fileID: 7415059863127390331, guid: 589edf47e7134154c8cd804d048f1219, type: 3}
+    displayName: Torula
+    description: "Representaci\xF3n tridimensional aproximada de Torula, modelada
+      a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1 pendiente
+      de validar con el especialista."
+    source: "Fotograf\xEDas de referencia: 23-11-05 Torula grande; 23-11-14 Torulas."
+    credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
+      y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
+      para Meta Quest."
+  - prefab: {fileID: 3184994342054280832, guid: 300678530953d81499f61fc6e47fc416, type: 3}
+    displayName: Zygosporium
+    description: "Representaci\xF3n tridimensional aproximada de Zygosporium, modelada
+      a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1 pendiente
+      de validar con el especialista."
+    source: "Fotograf\xEDas de referencia: 24-01-18 Zygosporium."
+    credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
+      y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
+      para Meta Quest."
   - prefab: {fileID: 919132149155446097, guid: eacbd996640acd844aa6044dbcc83862, type: 3}
     displayName: Muestra 002
-    description: "Representaci\xF3n tridimensional para la exploraci\xF3n visual
-      de part\xEDculas. Utiliza las p\xE1ginas para consultar su procedencia y las
-      indicaciones de lectura."
-    source: "Colecci\xF3n de modelos 3D del laboratorio Capstone2."
-    credits: "Modelo existente en el cat\xE1logo del proyecto. No se le asigna una
-      clasificaci\xF3n biol\xF3gica ni una fotograf\xEDa."
-  - prefab: {fileID: 919132149155446097, guid: eab3773bb2227844c8323a5ab9c30042, type: 3}
-    displayName: Muestra 003
-    description: "Representaci\xF3n tridimensional para la exploraci\xF3n visual
-      de part\xEDculas. Utiliza las p\xE1ginas para consultar su procedencia y las
-      indicaciones de lectura."
-    source: "Colecci\xF3n de modelos 3D del laboratorio Capstone2."
-    credits: "Modelo existente en el cat\xE1logo del proyecto. No se le asigna una
-      clasificaci\xF3n biol\xF3gica ni una fotograf\xEDa."
-  - prefab: {fileID: 919132149155446097, guid: 69f35c80e6e15134aac5f05d907987b7, type: 3}
-    displayName: Muestra 004
     description: "Representaci\xF3n tridimensional para la exploraci\xF3n visual
       de part\xEDculas. Utiliza las p\xE1ginas para consultar su procedencia y las
       indicaciones de lectura."
