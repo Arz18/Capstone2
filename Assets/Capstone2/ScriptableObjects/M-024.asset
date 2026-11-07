@@ -13,19 +13,27 @@ MonoBehaviour:
   m_Name: M-024
   m_EditorClassIdentifier: Assembly-CSharp::Capstone2.SampleData
   id: M-024
-  displayName: Muestra 024
-  category: 
-  description: 
-  scientificSource: 
+  displayName: "M-024 \xB7 Torula"
+  sampleParticles: Torula
+  sampleDate: 3 de diciembre de 2023
+  listEntry: U23-12-03 Torulas / Muestra de Torulas.
+  category: Muestra de aire
+  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
+    Torula."
+  scientificSource: "S03 \xB7 Fungi and allergic lower respiratory tract diseases
+    (2012)\nhttps://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Fungi-and-allergic-lower-resp-tract-dis-2012.pdf"
   microscopyImage: {fileID: 0}
-  imageResourcePath: Capstone2Photos/M-024
+  imageResourcePath: Capstone2Photos/UM-024
   originalImageAspectRatio: 1.5036764
   particleModel: {fileID: 0}
   modelCorrespondenceVerified: 0
-  environmentalInformation: 
-  documentedHealthEffects: 
-  validationStatus: "Identificaci\xF3n, fuente y autorizaci\xF3n de uso pendientes
-    de validar"
-  credits: 
-  updatedDate: 
-  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/23-12-03 Torulas.jpg"
+  environmentalInformation: "Identificaci\xF3n y contexto: lista.txt proporcionada
+    por el usuario. La fotograf\xEDa no mide la concentraci\xF3n en el aire."
+  documentedHealthEffects: "Torula se ha asociado con alergia respiratoria en personas
+    sensibles, aunque la evidencia cl\xEDnica espec\xEDfica es limitada."
+  validationStatus: "Composici\xF3n seg\xFAn lista del usuario; efectos generales
+    documentados en la bibliograf\xEDa."
+  credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
+    del archivo original."
+  updatedDate: 2026-11-07
+  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U23-12-03 Torulas.jpg"

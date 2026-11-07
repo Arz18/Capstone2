@@ -13,20 +13,31 @@ MonoBehaviour:
   m_Name: M-006
   m_EditorClassIdentifier: Assembly-CSharp::Capstone2.SampleData
   id: M-006
-  displayName: Muestra 006
-  category: 
-  description: 
-  scientificSource: 
+  displayName: "M-006 \xB7 Esporas de hongos, Ascosporas, Basidioesporas"
+  sampleParticles: Esporas de hongos, Ascosporas, Basidioesporas
+  sampleDate: 6 de noviembre de 2023
+  listEntry: U23-11-06 Caguas 600 am / Tomada en Caguas contiene altos niveles de
+    esporas de hongo, ascosporas y basidioesporas.
+  category: Muestra de aire
+  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
+    Esporas de hongos, Ascosporas, Basidioesporas."
+  scientificSource: "S12 \xB7 Characterizing environmental asthma triggers and healthcare
+    use patterns in Puerto Rico (2020)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8225466/\n\nS01
+    \xB7 Sensitization to Airborne Ascospores, Basidiospores, and Fungal Fragments
+    in Allergic Rhinitis and Asthmatic Subjects in San Juan, Puerto Rico (2011)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3068563/"
   microscopyImage: {fileID: 0}
-  imageResourcePath: Capstone2Photos/M-006
+  imageResourcePath: Capstone2Photos/UM-006
   originalImageAspectRatio: 1.5036764
   particleModel: {fileID: 0}
   modelCorrespondenceVerified: 0
-  environmentalInformation: 
-  documentedHealthEffects: 
-  validationStatus: "Identificaci\xF3n, fuente y autorizaci\xF3n de uso pendientes
-    de validar"
-  credits: 
-  updatedDate: 
-  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/23-11-06 Caguas 600
+  environmentalInformation: "Identificaci\xF3n y contexto: lista.txt proporcionada
+    por el usuario. La fotograf\xEDa no mide la concentraci\xF3n en el aire."
+  documentedHealthEffects: "Las esporas de hongos, incluidas ascosporas y basidioesporas,
+    pueden contener al\xE9rgenos reconocidos por personas con rinitis o asma."
+  validationStatus: "Composici\xF3n seg\xFAn lista del usuario; efectos generales
+    documentados en la bibliograf\xEDa."
+  credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
+    del archivo original."
+  updatedDate: 2026-11-07
+  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U23-11-06 Caguas 600
     am.jpg"

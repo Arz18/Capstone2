@@ -13,19 +13,28 @@ MonoBehaviour:
   m_Name: M-014
   m_EditorClassIdentifier: Assembly-CSharp::Capstone2.SampleData
   id: M-014
-  displayName: Muestra 014
-  category: 
-  description: 
-  scientificSource: 
+  displayName: "M-014 \xB7 Holl\xEDn, Espora espinosa"
+  sampleParticles: "Holl\xEDn, Espora espinosa"
+  sampleDate: 14 de noviembre de 2023
+  listEntry: U23-11-14 Espora Espinosa / Contiene hollin y una espora espinosa.
+  category: Muestra de aire
+  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
+    Holl\xEDn, Espora espinosa."
+  scientificSource: "S04 \xB7 Acute effects of black carbon and PM\u2082.\u2085 on
+    children asthma admissions: a time-series study in a Chinese city (2014)\nhttps://pubmed.ncbi.nlm.nih.gov/24631605/"
   microscopyImage: {fileID: 0}
-  imageResourcePath: Capstone2Photos/M-014
+  imageResourcePath: Capstone2Photos/UM-014
   originalImageAspectRatio: 1.5036764
   particleModel: {fileID: 0}
   modelCorrespondenceVerified: 0
-  environmentalInformation: 
-  documentedHealthEffects: 
-  validationStatus: "Identificaci\xF3n, fuente y autorizaci\xF3n de uso pendientes
-    de validar"
-  credits: 
-  updatedDate: 
-  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/23-11-14 Espora Espinosa.jpg"
+  environmentalInformation: "Identificaci\xF3n y contexto: lista.txt proporcionada
+    por el usuario. La fotograf\xEDa no mide la concentraci\xF3n en el aire."
+  documentedHealthEffects: "El holl\xEDn se ha asociado con m\xE1s ingresos por asma
+    infantil; el efecto de la espora espinosa queda por determinar porque no se conoce
+    su identidad."
+  validationStatus: "Composici\xF3n seg\xFAn lista del usuario; identidad de la espora
+    pendiente de confirmar."
+  credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
+    del archivo original."
+  updatedDate: 2026-11-07
+  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U23-11-14 Espora Espinosa.jpg"

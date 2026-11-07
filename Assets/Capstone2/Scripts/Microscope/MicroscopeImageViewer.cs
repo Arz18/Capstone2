@@ -8,6 +8,7 @@ namespace Capstone2
         public RawImage image;
         public AspectRatioFitter aspect;
         public Text status;
+        public Text details;
         public bool HasImage => image != null && image.enabled && image.texture != null;
         private Texture2D ownedTexture;
 
@@ -29,6 +30,13 @@ namespace Capstone2
             if (status != null) status.text = texture != null
                 ? sample.id
                 : "Imagen microscópica pendiente de incorporar";
+            if (details != null) details.text = sample == null ? "" : FormatDetails(sample);
+        }
+        public static string FormatDetails(SampleData sample)
+        {
+            return "PARTÍCULAS EN LA MUESTRA\n" + sample.sampleParticles
+                + "\n\nFECHA DE LA MUESTRA\n" + sample.sampleDate
+                + "\n\nEFECTOS EN LA SALUD\n" + sample.documentedHealthEffects;
         }
         public void Clear() => Show(null);
         private void OnDestroy() { if (ownedTexture != null) Resources.UnloadAsset(ownedTexture); }

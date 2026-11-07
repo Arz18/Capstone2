@@ -13,14 +13,27 @@ namespace Capstone2
         public void ShowModel(ParticleModelEntry model)
         {
             page = 0;
-            pages = model == null ? new[] { "Selecciona un modelo." } : new[]
+            var contentPages = new System.Collections.Generic.List<string>();
+            if (model == null) contentPages.Add("Selecciona un modelo.");
+            else
             {
-                "DESCRIPCIÓN\n\n" + model.description,
-                "PROCEDENCIA\n\n" + model.source + "\n\n" + model.credits,
-                "LECTURA DEL MODELO\n\nRepresentación tridimensional con fines educativos.\n\n"
-                    + "La escala de exhibición no representa el tamaño real de la partícula.\n\n"
-                    + "El catálogo 3D es independiente de las fotografías del microscopio."
-            };
+                contentPages.Add("DESCRIPCIÓN\n\n" + model.description);
+                if (!string.IsNullOrWhiteSpace(model.healthEffects))
+                    foreach (var effect in model.healthEffects.Split(new[] { "\n\n" }, System.StringSplitOptions.RemoveEmptyEntries))
+                        contentPages.Add("EFECTOS EN LA SALUD\n\n" + effect);
+                if (!string.IsNullOrWhiteSpace(model.sampleReferences))
+                {
+                    var references = model.sampleReferences.Split('\n');
+                    for (int start = 0; start < references.Length; start += 3)
+                        contentPages.Add("MUESTRAS Y FECHAS\n\n" + string.Join("\n", references, start, Mathf.Min(3, references.Length - start)));
+                }
+                foreach (var source in (model.source ?? "").Split(new[] { "\n\n" }, System.StringSplitOptions.RemoveEmptyEntries))
+                    contentPages.Add("FUENTES\n\n" + source);
+                contentPages.Add("PROCEDENCIA DEL MODELO\n\n" + model.credits);
+                contentPages.Add("LECTURA DEL MODELO\n\nModelo educativo ampliado; su escala no representa el tamaño real. "
+                    + "Las fotografías relacionadas comparten el tipo de partícula y no validan por sí solas su geometría.");
+            }
+            pages = contentPages.ToArray();
             Refresh();
         }
 

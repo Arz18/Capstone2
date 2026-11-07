@@ -1,0 +1,35 @@
+Lista de nombres de las particulas segun su nombre de archivo:
+
+
+U23--11-16 / Curvalaria Germinando
+U23--12-19- 600 am / San Juan 6:00am contiene hollin, esporas de hongo, ascosporas
+U23-11-03 Caguas / Esporas de hongo, polvo del Sahara Africa. 
+U23-11-04 Curvalaria / Curvalaria
+U23-11-05 Torula Grande / Torula Grande
+U23-11-06 Caguas 600 am / Tomada en Caguas contiene altos niveles de esporas de hongo, ascosporas y basidioesporas.
+U23-11-08 Caguas / Ascosporas, basidioesporas
+U23-11-08 Caguas Ascosporas / Ascosporas
+U23-11-10 Caguas 6 am - Copy / Contiene Esporas de hongo (circulos marrones), hollin (partivulas negras), ascosporas(ovalos marrones).
+U23-11-13 Caguas 600 am / Contiene abundantes ascosporas y basidioesporas.
+U23-11-14 600 am / basidioesporas y ascosporas.
+U23-11-14 Espora Espinosa / Contiene hollin y una espora espinosa.
+U23-11-14 Torulas - Copy / Contiene un conjunto de Torula y hollin. 
+U23-11-29 Caguas cadenas de aspen / Contiene un conjunto de Aspergillus y Penicillium tambien conocido y abreviado en las ciencias como cadena de Asp/pen.
+U23-11-29 Caguas polen / Particula de Polen.
+U23-12- 25 600am / Muestra de ejemplarse muestra Ganoderma, Ascosporas, Basidoesporas,Coprinus.
+U23-12-03 Torulas / Muestra de Torulas.
+U23-12-05 Caguas Curvalaria / Curvalaria.
+U23-12-05 Hifas fragmentadas grades / Hifas.
+U23-12-14 Caguas cadenas de Aspergillus / Cadenas de Aspergillus
+U24-01-09 Caguas hollin y esporas de hongo / Hollin y esporas de hongo. 
+U24-01-10 / Esporas de hongo, Polvo del Sahara, Hollin.
+U24-01-25 Caguas / Esporas de Hongos, Cristales de Sal Marina. 
+U24-01-25 cristales de sal / cristales de sal provenientes de las olas del mar y llevados por el viento a la azotea del RCM. 
+U24-01-30 Cecropiia / Contiene granos de polenes de yagrumo hembra, un arbol nativo de Puerto Rico, conocido por su distintiva hoja arriba verde y abajo plateada.
+U24-02-06 Chaetomium / Chaetomium
+U24-02-09 Sal marina / Cristales de sal marina.
+U24-02-11 6 am / cristales de sal marina capturadas en la azotea del RCM, espora de Ganoderma.
+U24-02-15 Caguas / Muesta ejemplar donde se muestran ejemplos de como identificar esporas de hongo, Polvo del Sahara, Polen, hollin.
+U24-02-15 Polen de pino / Polen de Pino (pinus spp)
+U24-02-22 Diatripella / Esporas del hongo ascomiceto. 
+

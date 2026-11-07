@@ -1,0 +1,182 @@
+using System;
+using System.Globalization;
+using System.IO;
+using System.Linq;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+
+namespace Capstone2.Editor
+{
+    // La lista y las fuentes revisadas se conservan en Data/MicroscopeCatalog.json.
+    public static class CuratedCatalogSetup
+    {
+        public const string ManifestPath = "Assets/Capstone2/Data/MicroscopeCatalog.json";
+        private const string DataFolder = "Assets/Capstone2/ScriptableObjects/";
+        [Serializable] public sealed class Manifest
+        {
+            public string reviewedOn;
+            public Source[] sources;
+            public Particle[] particles;
+            public Entry[] samples;
+        }
+        [Serializable] public sealed class Source
+        {
+            public string id, title, year, url, use;
+        }
+        [Serializable] public sealed class Particle
+        {
+            public string key, name, health, description;
+            public string[] sources;
+        }
+        [Serializable] public sealed class Entry
+        {
+            public int listPosition;
+            public string id, fileName, date, health, listEntry, description;
+            public string[] particles;
+        }
+
+        public static Manifest ReadManifest() => JsonUtility.FromJson<Manifest>(File.ReadAllText(ManifestPath));
+
+        [MenuItem("Capstone 2/Aplicar lista de muestras y fuentes revisadas")]
+        public static void Apply()
+        {
+            if (EditorApplication.isPlaying) throw new InvalidOperationException("Detén Play antes de aplicar el catálogo.");
+            var data = ReadManifest();
+            var repository = AssetDatabase.LoadAssetAtPath<SampleRepository>(DataFolder + "SampleRepository.asset");
+            if (repository == null || data.samples.Length != 31
+                || data.samples.Select(s => s.id).Distinct().Count() != data.samples.Length)
+                throw new InvalidDataException("El catálogo revisado debe contener 31 muestras distintas.");
+            // Verifica todo antes de modificar datos.
+            foreach (var row in data.samples)
+            {
+                var sample = AssetDatabase.LoadAssetAtPath<SampleData>(DataFolder + row.id + ".asset");
+                if (sample == null || !File.Exists("Assets/Imagenes Microscopio Bolaños/" + row.fileName)
+                    || !File.Exists("Assets/Capstone2/Resources/Capstone2Photos/U" + row.id + ".jpg"))
+                    throw new FileNotFoundException("Falta la muestra o su fotografía: " + row.id);
+                DateTime.ParseExact(row.date, "yyyy-MM-dd", CultureInfo.InvariantCulture);
+                foreach (var key in row.particles) data.particles.Single(p => p.key == key);
+            }
+            foreach (var row in data.samples)
+            {
+                var sample = AssetDatabase.LoadAssetAtPath<SampleData>(DataFolder + row.id + ".asset");
+                sample.sampleParticles = string.Join(", ", row.particles.Select(k => data.particles.Single(p => p.key == k).name));
+                sample.sampleDate = FormatDate(row.date);
+                sample.listEntry = row.listEntry;
+                sample.displayName = sample.id + " · " + sample.sampleParticles;
+                sample.description = "Composición indicada en la lista proporcionada por el usuario: " + sample.sampleParticles + ".";
+                sample.category = "Muestra de aire";
+                sample.originalImageFile = "Assets/Imagenes Microscopio Bolaños/" + row.fileName;
+                sample.imageResourcePath = "Capstone2Photos/U" + row.id;
+                sample.microscopyImage = null;
+                sample.documentedHealthEffects = row.health;
+                sample.scientificSource = SourceText(data, row.particles);
+                sample.environmentalInformation = "Identificación y contexto: lista.txt proporcionada por el usuario. La fotografía no mide la concentración en el aire.";
+                sample.validationStatus = row.particles.Contains("spiny") || row.particles.Contains("diatripella")
+                    ? "Composición según lista del usuario; identidad de la espora pendiente de confirmar."
+                    : "Composición según lista del usuario; efectos generales documentados en la bibliografía.";
+                sample.credits = "Identificación: lista.txt del usuario. Fecha extraída del nombre del archivo original.";
+                sample.updatedDate = data.reviewedOn;
+                EditorUtility.SetDirty(sample);
+                AssetDatabase.SaveAssetIfDirty(sample);
+            }
+            repository.SetSamples(data.samples.Select(row => AssetDatabase.LoadAssetAtPath<SampleData>(DataFolder + row.id + ".asset")));
+            EditorUtility.SetDirty(repository);
+            AssetDatabase.SaveAssetIfDirty(repository);
+
+            var active = SceneManager.GetActiveScene();
+            foreach (var path in new[] { "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity", "Assets/Capstone2/Scenes/CapstoneVR_Prototype.unity" })
+            {
+                var scene = SceneManager.GetSceneByPath(path);
+                bool opened = !scene.IsValid() || !scene.isLoaded;
+                if (opened) scene = EditorSceneManager.OpenScene(path, OpenSceneMode.Additive);
+                ConfigureScene(scene, data);
+                EditorSceneManager.MarkSceneDirty(scene);
+                if (!EditorSceneManager.SaveScene(scene)) throw new IOException("No se pudo guardar " + path);
+                if (opened) EditorSceneManager.CloseScene(scene, true);
+            }
+            if (active.IsValid() && active.isLoaded) SceneManager.SetActiveScene(active);
+            Debug.Log("CAPSTONE2: 31 muestras de la lista aplicadas; información del microscopio y coincidencias 3D actualizadas.");
+        }
+
+        public static string FormatDate(string isoDate) => DateTime.ParseExact(isoDate, "yyyy-MM-dd", CultureInfo.InvariantCulture)
+            .ToString("d 'de' MMMM 'de' yyyy", CultureInfo.GetCultureInfo("es-PR"));
+
+        private static string SourceText(Manifest data, string[] keys)
+        {
+            var ids = keys.SelectMany(k => data.particles.Single(p => p.key == k).sources).Distinct();
+            return string.Join("\n\n", ids.Select(id => {
+                var s = data.sources.Single(source => source.id == id);
+                return s.id + " · " + s.title + " (" + s.year + ")\n" + s.url;
+            }));
+        }
+
+        private static void ConfigureScene(Scene scene, Manifest data)
+        {
+            foreach (var viewer in scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<MicroscopeImageViewer>(true)))
+            {
+                if (viewer.image == null || viewer.status == null) continue;
+                SetRect((RectTransform)viewer.image.transform.parent, 40, 135, 780, 555);
+                SetRect(viewer.status.rectTransform, 40, 710, 780, 45);
+                var parent = viewer.status.transform.parent;
+                var details = parent.Find("SampleDetails");
+                if (details == null)
+                {
+                    var go = new GameObject("SampleDetails", typeof(RectTransform), typeof(Text));
+                    go.layer = viewer.status.gameObject.layer;
+                    go.transform.SetParent(parent, false);
+                    details = go.transform;
+                }
+                viewer.details = details.GetComponent<Text>();
+                SetRect(viewer.details.rectTransform, 855, 135, 535, 620);
+                viewer.details.font = viewer.status.font;
+                viewer.details.fontSize = 24;
+                viewer.details.color = Color.white;
+                viewer.details.alignment = TextAnchor.UpperLeft;
+                viewer.details.horizontalOverflow = HorizontalWrapMode.Wrap;
+                viewer.details.verticalOverflow = VerticalWrapMode.Truncate;
+                viewer.details.lineSpacing = 1.05f;
+                viewer.details.raycastTarget = false;
+                viewer.details.text = "";
+            }
+            foreach (var viewer in scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<ParticleModelViewer>(true)))
+            {
+                foreach (var model in viewer.catalog)
+                {
+                    string[] keys;
+                    switch (model.displayName)
+                    {
+                        case "Ascosporas": keys = new[] { "ascospores" }; break;
+                        case "Cristales de sal": keys = new[] { "salt" }; break;
+                        case "Curvularia": keys = new[] { "curvularia" }; break;
+                        case "Espora espinosa": keys = new[] { "spiny" }; break;
+                        case "Hifas": keys = new[] { "hyphae" }; break;
+                        case "Polen": keys = new[] { "pollen", "cecropia", "pinus" }; break;
+                        case "Torula": keys = new[] { "torula" }; break;
+                        default: continue;
+                    }
+                    model.description = model.displayName == "Polen"
+                        ? "El polen transporta las células reproductoras masculinas de las plantas. La lista incluye polen sin identificar, de yagrumo y de pino; este modelo ilustra polen en general y no distingue esas especies."
+                        : string.Join("\n\n", keys.Select(k => data.particles.Single(p => p.key == k).description));
+                    model.healthEffects = string.Join("\n\n", keys.Select(k => data.particles.Single(p => p.key == k).health));
+                    model.sampleReferences = string.Join("\n", data.samples.Where(s => s.particles.Intersect(keys).Any())
+                        .Select(s => s.id + " · " + DateTime.ParseExact(s.date, "yyyy-MM-dd", CultureInfo.InvariantCulture).ToString("dd/MM/yyyy")));
+                    model.source = SourceText(data, keys);
+                    if (string.IsNullOrWhiteSpace(model.source))
+                        model.source = "Identificación morfológica según lista.txt del usuario. Falta identificar el organismo para atribuirle efectos específicos en la salud.";
+                }
+                EditorUtility.SetDirty(viewer);
+            }
+        }
+
+        private static void SetRect(RectTransform rect, float x, float y, float width, float height)
+        {
+            rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(0, 1);
+            rect.anchoredPosition = new Vector2(x, -y);
+            rect.sizeDelta = new Vector2(width, height);
+        }
+    }
+}
+

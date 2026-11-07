@@ -13,20 +13,28 @@ MonoBehaviour:
   m_Name: M-003
   m_EditorClassIdentifier: Assembly-CSharp::Capstone2.SampleData
   id: M-003
-  displayName: Muestra 003
-  category: 
-  description: 
-  scientificSource: 
+  displayName: "M-003 \xB7 Curvularia"
+  sampleParticles: Curvularia
+  sampleDate: 4 de noviembre de 2023
+  listEntry: U23-11-04 Curvalaria / Curvalaria
+  category: Muestra de aire
+  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
+    Curvularia."
+  scientificSource: "S02 \xB7 Allergen detection from 11 fungal species before and
+    after germination (2003)\nhttps://pubmed.ncbi.nlm.nih.gov/12589346/"
   microscopyImage: {fileID: 0}
-  imageResourcePath: Capstone2Photos/M-003
+  imageResourcePath: Capstone2Photos/UM-003
   originalImageAspectRatio: 1.5036764
   particleModel: {fileID: 0}
   modelCorrespondenceVerified: 0
-  environmentalInformation: 
-  documentedHealthEffects: 
-  validationStatus: "Identificaci\xF3n, fuente y autorizaci\xF3n de uso pendientes
-    de validar"
-  credits: 
-  updatedDate: 
-  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/23-11-04 Curvularia
+  environmentalInformation: "Identificaci\xF3n y contexto: lista.txt proporcionada
+    por el usuario. La fotograf\xEDa no mide la concentraci\xF3n en el aire."
+  documentedHealthEffects: "Se han detectado al\xE9rgenos de Curvularia reconocidos
+    por personas con alergia a hongos."
+  validationStatus: "Composici\xF3n seg\xFAn lista del usuario; efectos generales
+    documentados en la bibliograf\xEDa."
+  credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
+    del archivo original."
+  updatedDate: 2026-11-07
+  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U23-11-04 Curvularia
     - Copy - Copy.jpg"

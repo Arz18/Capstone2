@@ -13,19 +13,33 @@ MonoBehaviour:
   m_Name: M-042
   m_EditorClassIdentifier: Assembly-CSharp::Capstone2.SampleData
   id: M-042
-  displayName: Muestra 042
-  category: 
-  description: 
-  scientificSource: 
+  displayName: "M-042 \xB7 Holl\xEDn, Esporas de hongos, Ascosporas"
+  sampleParticles: "Holl\xEDn, Esporas de hongos, Ascosporas"
+  sampleDate: 19 de diciembre de 2023
+  listEntry: U23--12-19- 600 am / San Juan 6:00am contiene hollin, esporas de hongo,
+    ascosporas
+  category: Muestra de aire
+  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
+    Holl\xEDn, Esporas de hongos, Ascosporas."
+  scientificSource: "S04 \xB7 Acute effects of black carbon and PM\u2082.\u2085 on
+    children asthma admissions: a time-series study in a Chinese city (2014)\nhttps://pubmed.ncbi.nlm.nih.gov/24631605/\n\nS12
+    \xB7 Characterizing environmental asthma triggers and healthcare use patterns
+    in Puerto Rico (2020)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8225466/\n\nS01
+    \xB7 Sensitization to Airborne Ascospores, Basidiospores, and Fungal Fragments
+    in Allergic Rhinitis and Asthmatic Subjects in San Juan, Puerto Rico (2011)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3068563/"
   microscopyImage: {fileID: 0}
-  imageResourcePath: Capstone2Photos/M-042
+  imageResourcePath: Capstone2Photos/UM-042
   originalImageAspectRatio: 1.5036764
   particleModel: {fileID: 0}
   modelCorrespondenceVerified: 0
-  environmentalInformation: 
-  documentedHealthEffects: 
-  validationStatus: "Identificaci\xF3n, fuente y autorizaci\xF3n de uso pendientes
-    de validar"
-  credits: 
-  updatedDate: 
-  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/23--12-19- 600 am.jpg"
+  environmentalInformation: "Identificaci\xF3n y contexto: lista.txt proporcionada
+    por el usuario. La fotograf\xEDa no mide la concentraci\xF3n en el aire."
+  documentedHealthEffects: "El holl\xEDn se ha asociado con crisis de asma infantil
+    y las esporas de hongos, incluidas las ascosporas, pueden sensibilizar a personas
+    al\xE9rgicas."
+  validationStatus: "Composici\xF3n seg\xFAn lista del usuario; efectos generales
+    documentados en la bibliograf\xEDa."
+  credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
+    del archivo original."
+  updatedDate: 2026-11-07
+  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U23--12-19- 600 am.jpg"

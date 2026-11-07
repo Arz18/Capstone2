@@ -13,19 +13,32 @@ MonoBehaviour:
   m_Name: M-092
   m_EditorClassIdentifier: Assembly-CSharp::Capstone2.SampleData
   id: M-092
-  displayName: Muestra 092
-  category: 
-  description: 
-  scientificSource: 
+  displayName: "M-092 \xB7 Cristales de sal marina, Ganoderma"
+  sampleParticles: Cristales de sal marina, Ganoderma
+  sampleDate: 11 de febrero de 2024
+  listEntry: U24-02-11 6 am / cristales de sal marina capturadas en la azotea del
+    RCM, espora de Ganoderma.
+  category: Muestra de aire
+  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
+    Cristales de sal marina, Ganoderma."
+  scientificSource: "S08 \xB7 Statement on the differential toxicity of particulate
+    matter according to source or constituents (2022)\nhttps://www.gov.uk/government/publications/particulate-air-pollution-health-effects-of-exposure/statement-on-the-differential-toxicity-of-particulate-matter-according-to-source-or-constituents-2022\n\nS06
+    \xB7 Serological Reactivity and Identification of IgE-Binding Polypeptides of
+    Ganoderma applanatum Crude Spore Cytoplasmic Extract in Puerto Rican Subjects
+    (2017)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5598462/"
   microscopyImage: {fileID: 0}
-  imageResourcePath: Capstone2Photos/M-092
+  imageResourcePath: Capstone2Photos/UM-092
   originalImageAspectRatio: 1.5036764
   particleModel: {fileID: 0}
   modelCorrespondenceVerified: 0
-  environmentalInformation: 
-  documentedHealthEffects: 
-  validationStatus: "Identificaci\xF3n, fuente y autorizaci\xF3n de uso pendientes
-    de validar"
-  credits: 
-  updatedDate: 
-  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/24-02-11 6 am.jpg"
+  environmentalInformation: "Identificaci\xF3n y contexto: lista.txt proporcionada
+    por el usuario. La fotograf\xEDa no mide la concentraci\xF3n en el aire."
+  documentedHealthEffects: "Ganoderma contiene al\xE9rgenos reconocidos por personas
+    estudiadas en Puerto Rico; los efectos espec\xEDficos de la sal marina inhalada
+    siguen poco definidos."
+  validationStatus: "Composici\xF3n seg\xFAn lista del usuario; efectos generales
+    documentados en la bibliograf\xEDa."
+  credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
+    del archivo original."
+  updatedDate: 2026-11-07
+  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U24-02-11 6 am.jpg"

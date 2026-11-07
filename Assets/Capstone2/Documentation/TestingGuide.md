@@ -4,14 +4,18 @@
 
 1. Abrir `Assets/Capstone2/Scenes/CapstoneVR_Prototype.unity`. Si otra escena tiene cambios pendientes, guardarlos o mantenerla abierta de forma aditiva sin perderlos. Para las pruebas de Play Mode usar solo el prototipo, evitando dos cámaras activas.
 2. Iniciar Play. WASD mueve al usuario; botón derecho del mouse mueve la mirada. E abre el microscopio a menos de 3 m. También se puede hacer clic en «Abrir microscopio» en el panel de bienvenida.
-3. Elegir una muestra, cambiar de página, observar la imagen y consultar los campos educativos. M-118 permite probar el caso sin imagen.
+3. Recorrer las seis páginas del catálogo de 31 muestras de `lista.txt`. Comprobar fotografía, partículas, fecha y efectos en la salud; la última página contiene una muestra. M-118 fue retirada del catálogo visible.
 4. «Catálogo 3D» abre representaciones aproximadas sin asociación científica confirmada. Girar, ampliar, reducir, restablecer y cambiar el FBX.
 5. Cerrar o Esc para regresar al laboratorio. Detener Play antes de editar datos.
-6. Con Play activo y el prototipo cargado, ejecutar `Capstone 2 > Verificar flujo en Play Mode`. El resultado se escribe en `Documentation/FunctionalValidation.json`. La prueba utiliza eventos programáticos, raycasts y colisiones; no mide habilidad de una persona ni controles físicos.
+6. Consultar `CuratedCatalogValidation.json` para la comprobación del catálogo revisado y `Fase2-PruebasManuales.md` para las pruebas en Quest. `FunctionalValidation.json` conserva evidencia histórica del catálogo anterior.
 
 ## Incorporar fotografías y datos validados
 
 Cada `ScriptableObjects/M-xxx.asset` es una muestra. Editar ID, nombre, categoría, descripción, fuente, información ambiental, efectos documentados, créditos y fecha solo con datos verificables. Conservar la trazabilidad de `originalImageFile`.
+
+Las fotografías vinculadas al catálogo llevan `U` al inicio del nombre: los originales en `Assets/Imagenes Microscopio Bolaños/U...jpg` y las copias de carga en `Resources/Capstone2Photos/UM-xxx.jpg`. El identificador de muestra sigue siendo `M-xxx`; `originalImageFile` e `imageResourcePath` apuntan a los archivos renombrados. El prefijo señala uso en el catálogo, no que la imagen sea única: también puede aparecer en fotografías repetidas que tengan fichas separadas.
+
+El catálogo activo se define en `Data/MicroscopeCatalog.json`, con 31 muestras en el orden de `ListaMuestrasOriginal.txt`. `Capstone 2 > Aplicar lista de muestras y fuentes revisadas` actualiza las fichas y ambas escenas. Los 86 JPG excluidos y las 87 fichas retiradas (incluida M-118) se conservan en `Archive`, fuera de Resources; sus originales ya no llevan `U`. La bibliografía, las correspondencias de nombres y los pendientes están en `InventarioParticulasYFuentes.md`.
 
 Para sustituir un placeholder se puede asignar una Texture2D en `microscopyImage`; esa referencia tiene prioridad sobre `imageResourcePath`. Para un catálogo grande conviene agregar una copia JPG/JPEG en `Resources/Capstone2Photos`, optimizar su importación y usar su ruta sin extensión. No utilizar TIF en este prototipo. La carga faltante muestra un mensaje en vez de lanzar una excepción.
 
@@ -43,7 +47,7 @@ Agregar la nueva muestra a `SampleRepository` en el Inspector. No es necesario r
 | TEST-07 | Consultar información disponible y estado pendiente | Panel educativo |
 | TEST-08 | Ver un FBX; giro, tamaño y reset | Catálogo técnico, sin equivalencia científica |
 | TEST-09 | Regresar al laboratorio | Cerrar y liberar imagen/modelo |
-| TEST-10 | Elegir M-118 sin imagen | Mensaje de imagen pendiente sin excepción |
+| TEST-10 | Revisar la última página | Solo M-106; sin entradas ajenas a lista.txt |
 | TEST-11 | Cerrar y reabrir; repetir selección | Flujo reproducible |
 | TEST-12 | Compilar, ejecutar y medir en Quest | APK, dispositivo y métricas reales por separado |
 

@@ -13,19 +13,30 @@ MonoBehaviour:
   m_Name: M-065
   m_EditorClassIdentifier: Assembly-CSharp::Capstone2.SampleData
   id: M-065
-  displayName: Muestra 065
-  category: 
-  description: 
-  scientificSource: 
+  displayName: "M-065 \xB7 Esporas de hongos, Cristales de sal marina"
+  sampleParticles: Esporas de hongos, Cristales de sal marina
+  sampleDate: 25 de enero de 2024
+  listEntry: U24-01-25 Caguas / Esporas de Hongos, Cristales de Sal Marina.
+  category: Muestra de aire
+  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
+    Esporas de hongos, Cristales de sal marina."
+  scientificSource: "S12 \xB7 Characterizing environmental asthma triggers and healthcare
+    use patterns in Puerto Rico (2020)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8225466/\n\nS08
+    \xB7 Statement on the differential toxicity of particulate matter according to
+    source or constituents (2022)\nhttps://www.gov.uk/government/publications/particulate-air-pollution-health-effects-of-exposure/statement-on-the-differential-toxicity-of-particulate-matter-according-to-source-or-constituents-2022"
   microscopyImage: {fileID: 0}
-  imageResourcePath: Capstone2Photos/M-065
+  imageResourcePath: Capstone2Photos/UM-065
   originalImageAspectRatio: 1.5036764
   particleModel: {fileID: 0}
   modelCorrespondenceVerified: 0
-  environmentalInformation: 
-  documentedHealthEffects: 
-  validationStatus: "Identificaci\xF3n, fuente y autorizaci\xF3n de uso pendientes
-    de validar"
-  credits: 
-  updatedDate: 
-  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/24-01-25 Caguas.jpg"
+  environmentalInformation: "Identificaci\xF3n y contexto: lista.txt proporcionada
+    por el usuario. La fotograf\xEDa no mide la concentraci\xF3n en el aire."
+  documentedHealthEffects: "Las esporas f\xFAngicas pueden contribuir a la alergia
+    respiratoria; la evidencia sobre efectos espec\xEDficos de la sal marina inhalada
+    es limitada."
+  validationStatus: "Composici\xF3n seg\xFAn lista del usuario; efectos generales
+    documentados en la bibliograf\xEDa."
+  credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
+    del archivo original."
+  updatedDate: 2026-11-07
+  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U24-01-25 Caguas.jpg"

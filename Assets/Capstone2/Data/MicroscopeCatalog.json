@@ -1,0 +1,664 @@
+{
+  "reviewedOn": "2026-11-07",
+  "identificationSource": "lista.txt proporcionada por el usuario",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Sensitization to Airborne Ascospores, Basidiospores, and Fungal Fragments in Allergic Rhinitis and Asthmatic Subjects in San Juan, Puerto Rico",
+      "year": "2011",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3068563/",
+      "use": "Sensibilización a ascosporas, basidioesporas y fragmentos fúngicos; estudio con pacientes de San Juan, sin atribuir causalidad a una fotografía."
+    },
+    {
+      "id": "S02",
+      "title": "Allergen detection from 11 fungal species before and after germination",
+      "year": "2003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12589346/",
+      "use": "Reconocimiento por IgE de alérgenos de Curvularia, Aspergillus, Penicillium e hifas, incluido el cambio tras germinar; ensayo de laboratorio, no prueba de enfermedad en estas muestras."
+    },
+    {
+      "id": "S03",
+      "title": "Fungi and allergic lower respiratory tract diseases",
+      "year": "2012",
+      "url": "https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Fungi-and-allergic-lower-resp-tract-dis-2012.pdf",
+      "use": "Artículo de consenso científico: Torula entre los hongos asociados con alergia de las vías respiratorias; evidencia específica limitada."
+    },
+    {
+      "id": "S04",
+      "title": "Acute effects of black carbon and PM₂.₅ on children asthma admissions: a time-series study in a Chinese city",
+      "year": "2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24631605/",
+      "use": "Asociación entre carbono negro, usado como indicador de partículas de combustión del hollín, e ingresos por asma infantil; no determina la composición química del hollín fotografiado."
+    },
+    {
+      "id": "S05",
+      "title": "African dust clouds are associated with increased paediatric asthma accident and emergency admissions on the Caribbean island of Trinidad",
+      "year": "2005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15692817/",
+      "use": "Asociación de episodios de polvo africano con urgencias por asma infantil en Trinidad; contexto caribeño, no medición de estas muestras."
+    },
+    {
+      "id": "S06",
+      "title": "Serological Reactivity and Identification of IgE-Binding Polypeptides of Ganoderma applanatum Crude Spore Cytoplasmic Extract in Puerto Rican Subjects",
+      "year": "2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5598462/",
+      "use": "Reactividad IgE frente a Ganoderma applanatum en participantes puertorriqueños; no identifica la especie presente en las fotografías."
+    },
+    {
+      "id": "S07",
+      "title": "Basidiospore allergens: analysis of Coprinus quadrifidus spore, cap, and stalk extracts",
+      "year": "1988",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3396195/",
+      "use": "Actividad alergénica y reconocimiento IgE de extractos de Coprinus; no permite asignar una especie a la muestra."
+    },
+    {
+      "id": "S08",
+      "title": "Statement on the differential toxicity of particulate matter according to source or constituents",
+      "year": "2022",
+      "url": "https://www.gov.uk/government/publications/particulate-air-pollution-health-effects-of-exposure/statement-on-the-differential-toxicity-of-particulate-matter-according-to-source-or-constituents-2022",
+      "use": "Informe científico COMEAP: evidencia insuficiente sobre efectos específicos de sal marina; distingue aerosol natural de aerosol envejecido en aire contaminado."
+    },
+    {
+      "id": "S09",
+      "title": "Evaluation of the allergenic capacity of three pollen grains in a tropical region (Medellín, Colombia)",
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41037689/",
+      "use": "Sensibilización y provocación nasal con Cecropia peltata en un grupo pequeño; no generalizar a todas las especies ni afirmar que la fotografía demuestra esa especie."
+    },
+    {
+      "id": "S10",
+      "title": "Allergenicity and cross-reactivity of pine pollen",
+      "year": "2009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19573163/",
+      "use": "Potencial alergénico del polen de Pinus y reactividad cruzada entre especies; grupo seleccionado de pacientes alérgicos."
+    },
+    {
+      "id": "S11",
+      "title": "Utility of additional skin testing in \"nonallergic\" asthma",
+      "year": "1992",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1586003/",
+      "use": "Pruebas cutáneas con Chaetomium en adultos asmáticos; evidencia de sensibilización, no de causalidad individual."
+    },
+    {
+      "id": "S12",
+      "title": "Characterizing environmental asthma triggers and healthcare use patterns in Puerto Rico",
+      "year": "2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8225466/",
+      "use": "Asociación de mohos ambientales y PM10 con consultas por asma en Puerto Rico; no identifica especies ni mide concentración en fotografías."
+    },
+    {
+      "id": "S13",
+      "title": "Pollen exposure and hospitalization due to asthma exacerbations: daily time series in a European city",
+      "year": "2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5643363/",
+      "use": "Contexto del riesgo respiratorio del polen: asociación con asma para gramíneas; resultados no concluyentes para algunos árboles, por lo que no se aplica a todo polen por igual."
+    }
+  ],
+  "particles": [
+    {
+      "key": "curvularia",
+      "name": "Curvularia",
+      "health": "Se han detectado alérgenos de Curvularia reconocidos por IgE de personas con alergia a hongos; la sensibilidad varía entre personas.",
+      "sources": [
+        "S02"
+      ],
+      "description": "Conidios del hongo Curvularia; una de las fotografías de la lista muestra germinación."
+    },
+    {
+      "key": "torula",
+      "name": "Torula",
+      "health": "Torula se ha asociado con alergia respiratoria en personas sensibles, aunque la evidencia clínica específica es limitada.",
+      "sources": [
+        "S03"
+      ],
+      "description": "Esporas de Torula, descritas en la lista tanto aisladas como en conjuntos."
+    },
+    {
+      "key": "fungal",
+      "name": "Esporas de hongos",
+      "health": "La exposición a mohos del aire se ha asociado con más consultas por asma en Puerto Rico.",
+      "sources": [
+        "S12"
+      ],
+      "description": "Esporas de hongos sin identificación de género en la lista."
+    },
+    {
+      "key": "ascospores",
+      "name": "Ascosporas",
+      "health": "Las ascosporas pueden contener alérgenos reconocidos por personas con rinitis alérgica o asma.",
+      "sources": [
+        "S01"
+      ],
+      "description": "Esporas sexuales de hongos ascomicetos; la lista no determina una especie para todas ellas."
+    },
+    {
+      "key": "basidiospores",
+      "name": "Basidioesporas",
+      "health": "Se ha encontrado sensibilización alérgica a basidioesporas en pacientes con rinitis o asma en San Juan.",
+      "sources": [
+        "S01"
+      ],
+      "description": "Esporas de hongos basidiomicetos; algunas muestras nombran además Ganoderma o Coprinus."
+    },
+    {
+      "key": "soot",
+      "name": "Hollín",
+      "health": "La exposición a carbono negro, un componente del hollín, se ha asociado con más ingresos por asma infantil.",
+      "sources": [
+        "S04"
+      ],
+      "description": "Partículas de combustión identificadas como hollín en la lista proporcionada."
+    },
+    {
+      "key": "dust",
+      "name": "Polvo del Sahara",
+      "health": "Los episodios de polvo africano se han asociado con más visitas de niños a urgencias por asma en el Caribe.",
+      "sources": [
+        "S05"
+      ],
+      "description": "Polvo mineral atribuido al Sahara en la lista; su origen no se determina a partir de la imagen sola."
+    },
+    {
+      "key": "spiny",
+      "name": "Espora espinosa",
+      "health": "La forma espinosa no permite atribuir un efecto específico en la salud sin identificar primero el organismo.",
+      "sources": [],
+      "description": "Espora con superficie espinosa; esta descripción indica una forma, no una especie."
+    },
+    {
+      "key": "aspergillus",
+      "name": "Aspergillus",
+      "health": "Aspergillus puede liberar alérgenos reconocidos por personas alérgicas a hongos.",
+      "sources": [
+        "S02"
+      ],
+      "description": "Esporas descritas en cadenas; junto con Penicillium forman el grupo visual Asp/Pen de la lista."
+    },
+    {
+      "key": "penicillium",
+      "name": "Penicillium",
+      "health": "Se ha observado reconocimiento por IgE de alérgenos de Penicillium tras germinar, compatible con sensibilización alérgica.",
+      "sources": [
+        "S02"
+      ],
+      "description": "Género incluido en la descripción de la muestra de cadenas Asp/Pen."
+    },
+    {
+      "key": "pollen",
+      "name": "Polen sin identificar",
+      "health": "Algunos pólenes pueden agravar el asma en personas sensibles; el efecto depende del tipo de polen.",
+      "sources": [
+        "S13"
+      ],
+      "description": "Granos de polen cuyo origen botánico no está especificado en la lista."
+    },
+    {
+      "key": "ganoderma",
+      "name": "Ganoderma",
+      "health": "Las esporas de Ganoderma contienen alérgenos reconocidos por IgE en personas estudiadas en Puerto Rico.",
+      "sources": [
+        "S06"
+      ],
+      "description": "Hongo basidiomiceto señalado en las muestras del 25 de diciembre y el 11 de febrero."
+    },
+    {
+      "key": "coprinus",
+      "name": "Coprinus",
+      "health": "Se ha demostrado actividad alergénica en extractos de esporas de Coprinus en personas sensibilizadas.",
+      "sources": [
+        "S07"
+      ],
+      "description": "Hongo basidiomiceto incluido en la muestra del 25 de diciembre."
+    },
+    {
+      "key": "hyphae",
+      "name": "Hifas",
+      "health": "Las hifas pueden liberar alérgenos reconocidos por personas con alergia a hongos.",
+      "sources": [
+        "S02"
+      ],
+      "description": "Filamentos que forman el cuerpo de los hongos; la lista describe fragmentos grandes."
+    },
+    {
+      "key": "salt",
+      "name": "Cristales de sal marina",
+      "health": "La evidencia sobre efectos específicos de la sal marina inhalada es limitada y no permite considerarla siempre inocua.",
+      "sources": [
+        "S08"
+      ],
+      "description": "Cristales transportados por el aire desde el mar, según la descripción de la lista."
+    },
+    {
+      "key": "cecropia",
+      "name": "Polen de Cecropia (yagrumo)",
+      "health": "El polen de Cecropia peltata ha provocado síntomas nasales en personas sensibilizadas en un estudio pequeño.",
+      "sources": [
+        "S09"
+      ],
+      "description": "Polen atribuido al yagrumo en la lista; la especie exacta de la muestra no está confirmada."
+    },
+    {
+      "key": "chaetomium",
+      "name": "Chaetomium",
+      "health": "Se ha observado sensibilización cutánea a Chaetomium en adultos con asma, sin que esto pruebe que cause síntomas en todas las personas.",
+      "sources": [
+        "S11"
+      ],
+      "description": "Hongo ascomiceto identificado como Chaetomium en la lista."
+    },
+    {
+      "key": "pinus",
+      "name": "Polen de pino (Pinus spp.)",
+      "health": "El polen de pino puede causar alergia en personas sensibilizadas, aunque no todos los pacientes reaccionan igual.",
+      "sources": [
+        "S10"
+      ],
+      "description": "Polen atribuido a Pinus spp.; la lista no precisa la especie."
+    },
+    {
+      "key": "diatripella",
+      "name": "Diatripella (nombre por confirmar)",
+      "health": "No se encontró evidencia clínica específica suficiente para atribuir efectos en la salud a la partícula rotulada Diatripella.",
+      "sources": [],
+      "description": "Ascosporas de un hongo ascomiceto, según la lista; confirmar si el nombre corresponde al género Diatrypella."
+    }
+  ],
+  "samples": [
+    {
+      "listPosition": 1,
+      "health": "Curvularia puede liberar alérgenos reconocidos por personas alérgicas a hongos, también durante la germinación.",
+      "fileName": "U23--11-16 Curvularia germinando.jpg",
+      "particles": [
+        "curvularia"
+      ],
+      "id": "M-018",
+      "date": "2023-11-16",
+      "listEntry": "U23--11-16 / Curvalaria Germinando",
+      "description": "Curvalaria Germinando"
+    },
+    {
+      "listPosition": 2,
+      "health": "El hollín se ha asociado con crisis de asma infantil y las esporas de hongos, incluidas las ascosporas, pueden sensibilizar a personas alérgicas.",
+      "fileName": "U23--12-19- 600 am.jpg",
+      "particles": [
+        "soot",
+        "fungal",
+        "ascospores"
+      ],
+      "id": "M-042",
+      "date": "2023-12-19",
+      "listEntry": "U23--12-19- 600 am / San Juan 6:00am contiene hollin, esporas de hongo, ascosporas",
+      "description": "San Juan 6:00am contiene hollin, esporas de hongo, ascosporas"
+    },
+    {
+      "listPosition": 3,
+      "health": "Las esporas de hongos pueden contribuir a la alergia respiratoria y los episodios de polvo africano se han asociado con más urgencias por asma.",
+      "fileName": "U23-11-03 Caguas.jpg",
+      "particles": [
+        "fungal",
+        "dust"
+      ],
+      "id": "M-002",
+      "date": "2023-11-03",
+      "listEntry": "U23-11-03 Caguas / Esporas de hongo, polvo del Sahara Africa.",
+      "description": "Esporas de hongo, polvo del Sahara Africa."
+    },
+    {
+      "listPosition": 4,
+      "health": "Se han detectado alérgenos de Curvularia reconocidos por personas con alergia a hongos.",
+      "fileName": "U23-11-04 Curvularia - Copy - Copy.jpg",
+      "particles": [
+        "curvularia"
+      ],
+      "id": "M-003",
+      "date": "2023-11-04",
+      "listEntry": "U23-11-04 Curvalaria / Curvalaria",
+      "description": "Curvalaria"
+    },
+    {
+      "listPosition": 5,
+      "health": "Torula se ha asociado con alergia respiratoria en personas sensibles, aunque la evidencia clínica específica es limitada.",
+      "fileName": "U23-11-05 Torula grande.jpg",
+      "particles": [
+        "torula"
+      ],
+      "id": "M-004",
+      "date": "2023-11-05",
+      "listEntry": "U23-11-05 Torula Grande / Torula Grande",
+      "description": "Torula Grande"
+    },
+    {
+      "listPosition": 6,
+      "health": "Las esporas de hongos, incluidas ascosporas y basidioesporas, pueden contener alérgenos reconocidos por personas con rinitis o asma.",
+      "fileName": "U23-11-06 Caguas 600 am.jpg",
+      "particles": [
+        "fungal",
+        "ascospores",
+        "basidiospores"
+      ],
+      "id": "M-006",
+      "date": "2023-11-06",
+      "listEntry": "U23-11-06 Caguas 600 am / Tomada en Caguas contiene altos niveles de esporas de hongo, ascosporas y basidioesporas.",
+      "description": "Tomada en Caguas contiene altos niveles de esporas de hongo, ascosporas y basidioesporas."
+    },
+    {
+      "listPosition": 7,
+      "health": "Se ha encontrado sensibilización a ascosporas y basidioesporas en personas con rinitis alérgica o asma.",
+      "fileName": "U23-11-08 Caguas.jpg",
+      "particles": [
+        "ascospores",
+        "basidiospores"
+      ],
+      "id": "M-008",
+      "date": "2023-11-08",
+      "listEntry": "U23-11-08 Caguas / Ascosporas, basidioesporas",
+      "description": "Ascosporas, basidioesporas"
+    },
+    {
+      "listPosition": 8,
+      "health": "Las ascosporas pueden contener alérgenos reconocidos por personas con rinitis alérgica o asma.",
+      "fileName": "U23-11-08 Caguas Ascosporas.jpg",
+      "particles": [
+        "ascospores"
+      ],
+      "id": "M-007",
+      "date": "2023-11-08",
+      "listEntry": "U23-11-08 Caguas Ascosporas / Ascosporas",
+      "description": "Ascosporas"
+    },
+    {
+      "listPosition": 9,
+      "health": "Las esporas fúngicas pueden sensibilizar a personas alérgicas y el hollín se ha asociado con más ingresos por asma infantil.",
+      "fileName": "U23-11-10 Caguas 6 am - Copy.jpg",
+      "particles": [
+        "fungal",
+        "soot",
+        "ascospores"
+      ],
+      "id": "M-009",
+      "date": "2023-11-10",
+      "listEntry": "U23-11-10 Caguas 6 am - Copy / Contiene Esporas de hongo (circulos marrones), hollin (partivulas negras), ascosporas(ovalos marrones).",
+      "description": "Contiene Esporas de hongo (circulos marrones), hollin (partivulas negras), ascosporas(ovalos marrones)."
+    },
+    {
+      "listPosition": 10,
+      "health": "Se ha encontrado sensibilización a ascosporas y basidioesporas en pacientes con rinitis o asma en San Juan.",
+      "fileName": "U23-11-13 Caguas 600 am.jpg",
+      "particles": [
+        "ascospores",
+        "basidiospores"
+      ],
+      "id": "M-010",
+      "date": "2023-11-13",
+      "listEntry": "U23-11-13 Caguas 600 am / Contiene abundantes ascosporas y basidioesporas.",
+      "description": "Contiene abundantes ascosporas y basidioesporas."
+    },
+    {
+      "listPosition": 11,
+      "health": "Las ascosporas y basidioesporas pueden actuar como fuentes de alérgenos para personas sensibilizadas.",
+      "fileName": "U23-11-14 600 am.jpg",
+      "particles": [
+        "basidiospores",
+        "ascospores"
+      ],
+      "id": "M-012",
+      "date": "2023-11-14",
+      "listEntry": "U23-11-14 600 am / basidioesporas y ascosporas.",
+      "description": "basidioesporas y ascosporas."
+    },
+    {
+      "listPosition": 12,
+      "health": "El hollín se ha asociado con más ingresos por asma infantil; el efecto de la espora espinosa queda por determinar porque no se conoce su identidad.",
+      "fileName": "U23-11-14 Espora Espinosa.jpg",
+      "particles": [
+        "soot",
+        "spiny"
+      ],
+      "id": "M-014",
+      "date": "2023-11-14",
+      "listEntry": "U23-11-14 Espora Espinosa / Contiene hollin y una espora espinosa.",
+      "description": "Contiene hollin y una espora espinosa."
+    },
+    {
+      "listPosition": 13,
+      "health": "Torula puede asociarse con alergia respiratoria y la exposición a carbono negro del hollín se ha relacionado con más ingresos por asma infantil.",
+      "fileName": "U23-11-14 Torulas - Copy.jpg",
+      "particles": [
+        "torula",
+        "soot"
+      ],
+      "id": "M-015",
+      "date": "2023-11-14",
+      "listEntry": "U23-11-14 Torulas - Copy / Contiene un conjunto de Torula y hollin.",
+      "description": "Contiene un conjunto de Torula y hollin."
+    },
+    {
+      "listPosition": 14,
+      "health": "Aspergillus y Penicillium pueden liberar alérgenos reconocidos por personas con alergia a hongos.",
+      "fileName": "U23-11-29 Caguas cadenas de aspen.jpg",
+      "particles": [
+        "aspergillus",
+        "penicillium"
+      ],
+      "id": "M-019",
+      "date": "2023-11-29",
+      "listEntry": "U23-11-29 Caguas cadenas de aspen / Contiene un conjunto de Aspergillus y Penicillium tambien conocido y abreviado en las ciencias como cadena de Asp/pen.",
+      "description": "Contiene un conjunto de Aspergillus y Penicillium tambien conocido y abreviado en las ciencias como cadena de Asp/pen."
+    },
+    {
+      "listPosition": 15,
+      "health": "Algunos tipos de polen pueden agravar el asma en personas sensibles; en esta muestra falta identificar la planta de origen.",
+      "fileName": "U23-11-29 Caguas polen.jpg",
+      "particles": [
+        "pollen"
+      ],
+      "id": "M-020",
+      "date": "2023-11-29",
+      "listEntry": "U23-11-29 Caguas polen / Particula de Polen.",
+      "description": "Particula de Polen."
+    },
+    {
+      "listPosition": 16,
+      "health": "Se ha demostrado sensibilización alérgica a ascosporas y basidioesporas, además de reconocimiento de alérgenos de Ganoderma y Coprinus.",
+      "fileName": "U23-12- 25 600am.jpg",
+      "particles": [
+        "ganoderma",
+        "ascospores",
+        "basidiospores",
+        "coprinus"
+      ],
+      "id": "M-022",
+      "date": "2023-12-25",
+      "listEntry": "U23-12- 25 600am / Muestra de ejemplarse muestra Ganoderma, Ascosporas, Basidoesporas,Coprinus.",
+      "description": "Muestra de ejemplarse muestra Ganoderma, Ascosporas, Basidoesporas,Coprinus."
+    },
+    {
+      "listPosition": 17,
+      "health": "Torula se ha asociado con alergia respiratoria en personas sensibles, aunque la evidencia clínica específica es limitada.",
+      "fileName": "U23-12-03 Torulas.jpg",
+      "particles": [
+        "torula"
+      ],
+      "id": "M-024",
+      "date": "2023-12-03",
+      "listEntry": "U23-12-03 Torulas / Muestra de Torulas.",
+      "description": "Muestra de Torulas."
+    },
+    {
+      "listPosition": 18,
+      "health": "Curvularia puede liberar alérgenos reconocidos por personas con alergia a hongos.",
+      "fileName": "U23-12-05 Caguas Curvularia.jpg",
+      "particles": [
+        "curvularia"
+      ],
+      "id": "M-028",
+      "date": "2023-12-05",
+      "listEntry": "U23-12-05 Caguas Curvalaria / Curvalaria.",
+      "description": "Curvalaria."
+    },
+    {
+      "listPosition": 19,
+      "health": "Las hifas pueden liberar alérgenos reconocidos por personas con alergia a hongos.",
+      "fileName": "U23-12-05 hifas fragmentada grandes.jpg",
+      "particles": [
+        "hyphae"
+      ],
+      "id": "M-030",
+      "date": "2023-12-05",
+      "listEntry": "U23-12-05 Hifas fragmentadas grades / Hifas.",
+      "description": "Hifas."
+    },
+    {
+      "listPosition": 20,
+      "health": "Aspergillus puede liberar alérgenos reconocidos por personas con alergia a hongos.",
+      "fileName": "U23-12-14 Caguas cadenas de Aspergillus.jpg",
+      "particles": [
+        "aspergillus"
+      ],
+      "id": "M-036",
+      "date": "2023-12-14",
+      "listEntry": "U23-12-14 Caguas cadenas de Aspergillus / Cadenas de Aspergillus",
+      "description": "Cadenas de Aspergillus"
+    },
+    {
+      "listPosition": 21,
+      "health": "Las esporas de hongos pueden asociarse con alergia respiratoria y la exposición a carbono negro del hollín se ha relacionado con crisis de asma infantil.",
+      "fileName": "U24-01-09 Caguas holllin y esporas de hongos.jpg",
+      "particles": [
+        "soot",
+        "fungal"
+      ],
+      "id": "M-051",
+      "date": "2024-01-09",
+      "listEntry": "U24-01-09 Caguas hollin y esporas de hongo / Hollin y esporas de hongo.",
+      "description": "Hollin y esporas de hongo."
+    },
+    {
+      "listPosition": 22,
+      "health": "Las esporas fúngicas pueden contribuir a la alergia respiratoria y tanto el polvo africano como el hollín se han asociado con más atención médica por asma.",
+      "fileName": "U24-01-10.jpg",
+      "particles": [
+        "fungal",
+        "dust",
+        "soot"
+      ],
+      "id": "M-055",
+      "date": "2024-01-10",
+      "listEntry": "U24-01-10 / Esporas de hongo, Polvo del Sahara, Hollin.",
+      "description": "Esporas de hongo, Polvo del Sahara, Hollin."
+    },
+    {
+      "listPosition": 23,
+      "health": "Las esporas fúngicas pueden contribuir a la alergia respiratoria; la evidencia sobre efectos específicos de la sal marina inhalada es limitada.",
+      "fileName": "U24-01-25 Caguas.jpg",
+      "particles": [
+        "fungal",
+        "salt"
+      ],
+      "id": "M-065",
+      "date": "2024-01-25",
+      "listEntry": "U24-01-25 Caguas / Esporas de Hongos, Cristales de Sal Marina.",
+      "description": "Esporas de Hongos, Cristales de Sal Marina."
+    },
+    {
+      "listPosition": 24,
+      "health": "La evidencia sobre efectos específicos de la sal marina inhalada es limitada y no permite considerarla siempre inocua.",
+      "fileName": "U24-01-25 cristales de sal.jpg",
+      "particles": [
+        "salt"
+      ],
+      "id": "M-066",
+      "date": "2024-01-25",
+      "listEntry": "U24-01-25 cristales de sal / cristales de sal provenientes de las olas del mar y llevados por el viento a la azotea del RCM.",
+      "description": "cristales de sal provenientes de las olas del mar y llevados por el viento a la azotea del RCM."
+    },
+    {
+      "listPosition": 25,
+      "health": "El polen de Cecropia peltata ha provocado síntomas nasales en personas sensibilizadas en un estudio pequeño; la especie de esta muestra no está confirmada.",
+      "fileName": "U24-01-30 Cecropiia.jpg",
+      "particles": [
+        "cecropia"
+      ],
+      "id": "M-073",
+      "date": "2024-01-30",
+      "listEntry": "U24-01-30 Cecropiia / Contiene granos de polenes de yagrumo hembra, un arbol nativo de Puerto Rico, conocido por su distintiva hoja arriba verde y abajo plateada.",
+      "description": "Contiene granos de polenes de yagrumo hembra, un arbol nativo de Puerto Rico, conocido por su distintiva hoja arriba verde y abajo plateada."
+    },
+    {
+      "listPosition": 26,
+      "health": "Se ha observado sensibilización cutánea a Chaetomium en adultos con asma, sin que esto pruebe que cause síntomas en todas las personas.",
+      "fileName": "U24-02-06 Chaetomium.jpg",
+      "particles": [
+        "chaetomium"
+      ],
+      "id": "M-082",
+      "date": "2024-02-06",
+      "listEntry": "U24-02-06 Chaetomium / Chaetomium",
+      "description": "Chaetomium"
+    },
+    {
+      "listPosition": 27,
+      "health": "La evidencia sobre efectos específicos de la sal marina inhalada es limitada y no permite considerarla siempre inocua.",
+      "fileName": "U24-02-09 Sal marina.jpg",
+      "particles": [
+        "salt"
+      ],
+      "id": "M-090",
+      "date": "2024-02-09",
+      "listEntry": "U24-02-09 Sal marina / Cristales de sal marina.",
+      "description": "Cristales de sal marina."
+    },
+    {
+      "listPosition": 28,
+      "health": "Ganoderma contiene alérgenos reconocidos por personas estudiadas en Puerto Rico; los efectos específicos de la sal marina inhalada siguen poco definidos.",
+      "fileName": "U24-02-11 6 am.jpg",
+      "particles": [
+        "salt",
+        "ganoderma"
+      ],
+      "id": "M-092",
+      "date": "2024-02-11",
+      "listEntry": "U24-02-11 6 am / cristales de sal marina capturadas en la azotea del RCM, espora de Ganoderma.",
+      "description": "cristales de sal marina capturadas en la azotea del RCM, espora de Ganoderma."
+    },
+    {
+      "listPosition": 29,
+      "health": "Las esporas y algunos pólenes pueden afectar a personas alérgicas, mientras que el polvo africano y el hollín se han asociado con más atención médica por asma.",
+      "fileName": "U24-02-15 Caguas.jpg",
+      "particles": [
+        "fungal",
+        "dust",
+        "pollen",
+        "soot"
+      ],
+      "id": "M-096",
+      "date": "2024-02-15",
+      "listEntry": "U24-02-15 Caguas / Muesta ejemplar donde se muestran ejemplos de como identificar esporas de hongo, Polvo del Sahara, Polen, hollin.",
+      "description": "Muesta ejemplar donde se muestran ejemplos de como identificar esporas de hongo, Polvo del Sahara, Polen, hollin."
+    },
+    {
+      "listPosition": 30,
+      "health": "El polen de pino puede causar alergia en personas sensibilizadas, aunque no todos los pacientes reaccionan igual.",
+      "fileName": "U24-02-15 Polen de pino.jpg",
+      "particles": [
+        "pinus"
+      ],
+      "id": "M-097",
+      "date": "2024-02-15",
+      "listEntry": "U24-02-15 Polen de pino / Polen de Pino (pinus spp)",
+      "description": "Polen de Pino (pinus spp)"
+    },
+    {
+      "listPosition": 31,
+      "health": "No se encontró evidencia clínica específica suficiente para atribuir efectos en la salud a la partícula rotulada Diatripella.",
+      "fileName": "U24-02-22 Diatripella.jpg",
+      "particles": [
+        "diatripella"
+      ],
+      "id": "M-106",
+      "date": "2024-02-22",
+      "listEntry": "U24-02-22 Diatripella / Esporas del hongo ascomiceto.",
+      "description": "Esporas del hongo ascomiceto."
+    }
+  ]
+}

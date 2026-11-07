@@ -7874,6 +7874,7 @@ RectTransform:
   - {fileID: 1349298795}
   - {fileID: 166248276}
   - {fileID: 1146768249}
+  - {fileID: 1886872061}
   m_Father: {fileID: 2027472361}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -14249,6 +14250,7 @@ MonoBehaviour:
   image: {fileID: 1190869655}
   aspect: {fileID: 1190869654}
   status: {fileID: 1349298796}
+  details: {fileID: 1886872062}
 --- !u!1 &509073993
 GameObject:
   m_ObjectHideFlags: 0
@@ -17223,7 +17225,7 @@ MonoBehaviour:
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 10
-    m_MaxSize: 84
+    m_MaxSize: 172
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
@@ -29097,6 +29099,8 @@ MonoBehaviour:
     credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
       y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
       para Meta Quest."
+    healthEffects: 
+    sampleReferences: 
   - prefab: {fileID: 6429079194862752360, guid: b0c5a0d3d37d8af41a491babbf82e087, type: 3}
     displayName: Arthroconidias
     description: "Representaci\xF3n tridimensional aproximada de Arthroconidias,
@@ -29107,16 +29111,23 @@ MonoBehaviour:
     credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
       y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
       para Meta Quest."
+    healthEffects: 
+    sampleReferences: 
   - prefab: {fileID: 786885728337430872, guid: fab103b637587954797a8e021aa48b7c, type: 3}
     displayName: Ascosporas
-    description: "Representaci\xF3n tridimensional aproximada de Ascosporas, modelada
-      a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1 pendiente
-      de validar con el especialista."
-    source: "Fotograf\xEDas de referencia: 23-11-08 Caguas Ascosporas; 24-02-22 grumo
-      de ascosporas."
+    description: Esporas sexuales de hongos ascomicetos; la lista no determina una
+      especie para todas ellas.
+    source: "S01 \xB7 Sensitization to Airborne Ascospores, Basidiospores, and Fungal
+      Fragments in Allergic Rhinitis and Asthmatic Subjects in San Juan, Puerto Rico
+      (2011)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3068563/"
     credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
       y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
       para Meta Quest."
+    healthEffects: "Las ascosporas pueden contener al\xE9rgenos reconocidos por personas
+      con rinitis al\xE9rgica o asma."
+    sampleReferences: "M-042 \xB7 19/12/2023\nM-006 \xB7 06/11/2023\nM-008 \xB7 08/11/2023\nM-007
+      \xB7 08/11/2023\nM-009 \xB7 10/11/2023\nM-010 \xB7 13/11/2023\nM-012 \xB7 14/11/2023\nM-022
+      \xB7 25/12/2023"
   - prefab: {fileID: 4494297116418582400, guid: 2dbaf41bcb90be142bfe912c76a85a30, type: 3}
     displayName: Cercospora o Puccinia (por confirmar)
     description: "Representaci\xF3n tridimensional aproximada de Cercospora o Puccinia,
@@ -29128,45 +29139,57 @@ MonoBehaviour:
     credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
       y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
       para Meta Quest."
+    healthEffects: 
+    sampleReferences: 
   - prefab: {fileID: 3125375942448172911, guid: 869878ce5fb163c418a6a0c003135b51, type: 3}
     displayName: Cristales de sal
-    description: "Representaci\xF3n tridimensional aproximada de Cristales de sal,
-      modelada a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1
-      pendiente de validar con el especialista."
-    source: "Fotograf\xEDas de referencia: 24-01-25 cristales de sal; 24-02-09 Sal
-      marina."
+    description: "Cristales transportados por el aire desde el mar, seg\xFAn la descripci\xF3n
+      de la lista."
+    source: "S08 \xB7 Statement on the differential toxicity of particulate matter
+      according to source or constituents (2022)\nhttps://www.gov.uk/government/publications/particulate-air-pollution-health-effects-of-exposure/statement-on-the-differential-toxicity-of-particulate-matter-according-to-source-or-constituents-2022"
     credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
       y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
       para Meta Quest."
+    healthEffects: "La evidencia sobre efectos espec\xEDficos de la sal marina inhalada
+      es limitada y no permite considerarla siempre inocua."
+    sampleReferences: "M-065 \xB7 25/01/2024\nM-066 \xB7 25/01/2024\nM-090 \xB7 09/02/2024\nM-092
+      \xB7 11/02/2024"
   - prefab: {fileID: 3421944757995208142, guid: 596adcc3faffc3b4480c0bde45711929, type: 3}
     displayName: Curvularia
-    description: "Representaci\xF3n tridimensional aproximada de Curvularia, modelada
-      a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1 pendiente
-      de validar con el especialista."
-    source: "Fotograf\xEDas de referencia: 23-11-04 Curvularia; 23-11-16 Curvularia
-      germinando."
+    description: "Conidios del hongo Curvularia; una de las fotograf\xEDas de la
+      lista muestra germinaci\xF3n."
+    source: "S02 \xB7 Allergen detection from 11 fungal species before and after
+      germination (2003)\nhttps://pubmed.ncbi.nlm.nih.gov/12589346/"
     credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
       y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
       para Meta Quest."
+    healthEffects: "Se han detectado al\xE9rgenos de Curvularia reconocidos por IgE
+      de personas con alergia a hongos; la sensibilidad var\xEDa entre personas."
+    sampleReferences: "M-018 \xB7 16/11/2023\nM-003 \xB7 04/11/2023\nM-028 \xB7 05/12/2023"
   - prefab: {fileID: 5518686212210592063, guid: d61c96c21254d05429c6fa52d894c77b, type: 3}
     displayName: Espora espinosa
-    description: "Representaci\xF3n tridimensional aproximada de Espora espinosa,
-      modelada a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1
-      pendiente de validar con el especialista."
-    source: "Fotograf\xEDas de referencia: 23-11-14 Espora Espinosa."
+    description: "Espora con superficie espinosa; esta descripci\xF3n indica una
+      forma, no una especie."
+    source: "Identificaci\xF3n morfol\xF3gica seg\xFAn lista.txt del usuario. Falta
+      identificar el organismo para atribuirle efectos espec\xEDficos en la salud."
     credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
       y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
       para Meta Quest."
+    healthEffects: "La forma espinosa no permite atribuir un efecto espec\xEDfico
+      en la salud sin identificar primero el organismo."
+    sampleReferences: "M-014 \xB7 14/11/2023"
   - prefab: {fileID: 7792908786705687279, guid: 22676ee175a68ed49924e406d71eafe3, type: 3}
     displayName: Hifas
-    description: "Representaci\xF3n tridimensional aproximada de Hifas, modelada
-      a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1 pendiente
-      de validar con el especialista."
-    source: "Fotograf\xEDas de referencia: 23-12-05 hifas fragmentada grandes; 24-01-29
-      hifas pigmentadas."
+    description: Filamentos que forman el cuerpo de los hongos; la lista describe
+      fragmentos grandes.
+    source: "S02 \xB7 Allergen detection from 11 fungal species before and after
+      germination (2003)\nhttps://pubmed.ncbi.nlm.nih.gov/12589346/"
     credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
       y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
       para Meta Quest."
+    healthEffects: "Las hifas pueden liberar al\xE9rgenos reconocidos por personas
+      con alergia a hongos."
+    sampleReferences: "M-030 \xB7 05/12/2023"
   - prefab: {fileID: 2156897148195873539, guid: 8f073f9b1522e3f4cbb2a688066b8d85, type: 3}
     displayName: Nigrosporas
     description: "Representaci\xF3n tridimensional aproximada de Nigrosporas, modelada
@@ -29176,16 +29199,28 @@ MonoBehaviour:
     credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
       y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
       para Meta Quest."
+    healthEffects: 
+    sampleReferences: 
   - prefab: {fileID: 2277699170628252225, guid: 47c2fb17c5190fb4faacc8e5064abc0a, type: 3}
     displayName: Polen
-    description: "Representaci\xF3n tridimensional aproximada de Polen, modelada
-      a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1 pendiente
-      de validar con el especialista."
-    source: "Fotograf\xEDas de referencia: 23-11-29 Caguas polen; 24-02-15 Polen
-      de pino; 24-02-23 Caguas polen explotado."
+    description: "El polen transporta las c\xE9lulas reproductoras masculinas de
+      las plantas. La lista incluye polen sin identificar, de yagrumo y de pino;
+      este modelo ilustra polen en general y no distingue esas especies."
+    source: "S13 \xB7 Pollen exposure and hospitalization due to asthma exacerbations:
+      daily time series in a European city (2017)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5643363/\n\nS09
+      \xB7 Evaluation of the allergenic capacity of three pollen grains in a tropical
+      region (Medell\xEDn, Colombia) (2025)\nhttps://pubmed.ncbi.nlm.nih.gov/41037689/\n\nS10
+      \xB7 Allergenicity and cross-reactivity of pine pollen (2009)\nhttps://pubmed.ncbi.nlm.nih.gov/19573163/"
     credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
       y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
       para Meta Quest."
+    healthEffects: "Algunos p\xF3lenes pueden agravar el asma en personas sensibles;
+      el efecto depende del tipo de polen.\n\nEl polen de Cecropia peltata ha provocado
+      s\xEDntomas nasales en personas sensibilizadas en un estudio peque\xF1o.\n\nEl
+      polen de pino puede causar alergia en personas sensibilizadas, aunque no todos
+      los pacientes reaccionan igual."
+    sampleReferences: "M-020 \xB7 29/11/2023\nM-073 \xB7 30/01/2024\nM-096 \xB7 15/02/2024\nM-097
+      \xB7 15/02/2024"
   - prefab: {fileID: 1812964991914404527, guid: 9c86b2b070608e14dae5e0049c27a123, type: 3}
     displayName: Spegazzinia
     description: "Representaci\xF3n tridimensional aproximada de Spegazzinia, modelada
@@ -29195,6 +29230,8 @@ MonoBehaviour:
     credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
       y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
       para Meta Quest."
+    healthEffects: 
+    sampleReferences: 
   - prefab: {fileID: 4128607413320423162, guid: 06c8909671560144f865b1d02993120e, type: 3}
     displayName: Stemphilium
     description: "Representaci\xF3n tridimensional aproximada de Stemphilium, modelada
@@ -29204,15 +29241,19 @@ MonoBehaviour:
     credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
       y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
       para Meta Quest."
+    healthEffects: 
+    sampleReferences: 
   - prefab: {fileID: 7415059863127390331, guid: 589edf47e7134154c8cd804d048f1219, type: 3}
     displayName: Torula
-    description: "Representaci\xF3n tridimensional aproximada de Torula, modelada
-      a partir de fotograf\xEDas de microscopio. La identificaci\xF3n est\xE1 pendiente
-      de validar con el especialista."
-    source: "Fotograf\xEDas de referencia: 23-11-05 Torula grande; 23-11-14 Torulas."
+    description: Esporas de Torula, descritas en la lista tanto aisladas como en
+      conjuntos.
+    source: "S03 \xB7 Fungi and allergic lower respiratory tract diseases (2012)\nhttps://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Fungi-and-allergic-lower-resp-tract-dis-2012.pdf"
     credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
       y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
       para Meta Quest."
+    healthEffects: "Torula se ha asociado con alergia respiratoria en personas sensibles,
+      aunque la evidencia cl\xEDnica espec\xEDfica es limitada."
+    sampleReferences: "M-004 \xB7 05/11/2023\nM-015 \xB7 14/11/2023\nM-024 \xB7 03/12/2023"
   - prefab: {fileID: 3184994342054280832, guid: 300678530953d81499f61fc6e47fc416, type: 3}
     displayName: Zygosporium
     description: "Representaci\xF3n tridimensional aproximada de Zygosporium, modelada
@@ -29222,6 +29263,8 @@ MonoBehaviour:
     credits: "Modelo 3D generado con Meshy (IA) a partir de fotograf\xEDas de referencia
       y preparado por Marco A. Carrasquillo (octubre 2026). Geometr\xEDa simplificada
       para Meta Quest."
+    healthEffects: 
+    sampleReferences: 
   - prefab: {fileID: 919132149155446097, guid: eacbd996640acd844aa6044dbcc83862, type: 3}
     displayName: Muestra 002
     description: "Representaci\xF3n tridimensional para la exploraci\xF3n visual
@@ -29230,6 +29273,8 @@ MonoBehaviour:
     source: "Colecci\xF3n de modelos 3D del laboratorio Capstone2."
     credits: "Modelo existente en el cat\xE1logo del proyecto. No se le asigna una
       clasificaci\xF3n biol\xF3gica ni una fotograf\xEDa."
+    healthEffects: 
+    sampleReferences: 
   - prefab: {fileID: 919132149155446097, guid: 773cf1e923b08c94e858c41efda5852f, type: 3}
     displayName: "Muestra 005 \xB7 \xC1caro"
     description: "Modelo de \xE1caro. Observa el cuerpo y sus ap\xE9ndices durante
@@ -29237,6 +29282,8 @@ MonoBehaviour:
     source: "Colecci\xF3n de modelos 3D del laboratorio AirQualityVR."
     credits: Modelo y mapas PBR reutilizados del proyecto de referencia proporcionado
       por el usuario.
+    healthEffects: 
+    sampleReferences: 
   information: {fileID: 1078936857}
   status: {fileID: 278057449}
   chamber: {fileID: 1078936858}
@@ -29445,7 +29492,7 @@ MonoBehaviour:
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 10
-    m_MaxSize: 40
+    m_MaxSize: 74
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
@@ -36867,8 +36914,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 230, y: -710}
-  m_SizeDelta: {x: 980, y: 45}
+  m_AnchoredPosition: {x: 40, y: -710}
+  m_SizeDelta: {x: 780, y: 45}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1349298796
 MonoBehaviour:
@@ -51599,8 +51646,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 230, y: -135}
-  m_SizeDelta: {x: 980, y: 555}
+  m_AnchoredPosition: {x: 40, y: -135}
+  m_SizeDelta: {x: 780, y: 555}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1797855801
 MonoBehaviour:
@@ -53322,6 +53369,85 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1876810843}
+  m_CullTransparentMesh: 1
+--- !u!1 &1886872060
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1886872061}
+  - component: {fileID: 1886872063}
+  - component: {fileID: 1886872062}
+  m_Layer: 0
+  m_Name: SampleDetails
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1886872061
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1886872060}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 310244169}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 855, y: -135}
+  m_SizeDelta: {x: 535, y: 620}
+  m_Pivot: {x: 0, y: 1}
+--- !u!114 &1886872062
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1886872060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Text
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 10102, guid: 0000000000000000e000000000000000, type: 0}
+    m_FontSize: 24
+    m_FontStyle: 0
+    m_BestFit: 0
+    m_MinSize: 10
+    m_MaxSize: 40
+    m_Alignment: 0
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 0
+    m_VerticalOverflow: 0
+    m_LineSpacing: 1.05
+  m_Text: 
+--- !u!222 &1886872063
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1886872060}
   m_CullTransparentMesh: 1
 --- !u!1001 &1894819427
 PrefabInstance:

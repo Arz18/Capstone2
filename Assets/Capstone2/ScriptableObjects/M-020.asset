@@ -13,19 +13,27 @@ MonoBehaviour:
   m_Name: M-020
   m_EditorClassIdentifier: Assembly-CSharp::Capstone2.SampleData
   id: M-020
-  displayName: Muestra 020
-  category: 
-  description: 
-  scientificSource: 
+  displayName: "M-020 \xB7 Polen sin identificar"
+  sampleParticles: Polen sin identificar
+  sampleDate: 29 de noviembre de 2023
+  listEntry: U23-11-29 Caguas polen / Particula de Polen.
+  category: Muestra de aire
+  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
+    Polen sin identificar."
+  scientificSource: "S13 \xB7 Pollen exposure and hospitalization due to asthma exacerbations:
+    daily time series in a European city (2017)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5643363/"
   microscopyImage: {fileID: 0}
-  imageResourcePath: Capstone2Photos/M-020
+  imageResourcePath: Capstone2Photos/UM-020
   originalImageAspectRatio: 1.5036764
   particleModel: {fileID: 0}
   modelCorrespondenceVerified: 0
-  environmentalInformation: 
-  documentedHealthEffects: 
-  validationStatus: "Identificaci\xF3n, fuente y autorizaci\xF3n de uso pendientes
-    de validar"
-  credits: 
-  updatedDate: 
-  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/23-11-29 Caguas polen.jpg"
+  environmentalInformation: "Identificaci\xF3n y contexto: lista.txt proporcionada
+    por el usuario. La fotograf\xEDa no mide la concentraci\xF3n en el aire."
+  documentedHealthEffects: Algunos tipos de polen pueden agravar el asma en personas
+    sensibles; en esta muestra falta identificar la planta de origen.
+  validationStatus: "Composici\xF3n seg\xFAn lista del usuario; efectos generales
+    documentados en la bibliograf\xEDa."
+  credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
+    del archivo original."
+  updatedDate: 2026-11-07
+  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U23-11-29 Caguas polen.jpg"

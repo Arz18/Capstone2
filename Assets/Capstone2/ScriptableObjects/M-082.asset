@@ -13,19 +13,27 @@ MonoBehaviour:
   m_Name: M-082
   m_EditorClassIdentifier: Assembly-CSharp::Capstone2.SampleData
   id: M-082
-  displayName: Muestra 082
-  category: 
-  description: 
-  scientificSource: 
+  displayName: "M-082 \xB7 Chaetomium"
+  sampleParticles: Chaetomium
+  sampleDate: 6 de febrero de 2024
+  listEntry: U24-02-06 Chaetomium / Chaetomium
+  category: Muestra de aire
+  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
+    Chaetomium."
+  scientificSource: "S11 \xB7 Utility of additional skin testing in \"nonallergic\"
+    asthma (1992)\nhttps://pubmed.ncbi.nlm.nih.gov/1586003/"
   microscopyImage: {fileID: 0}
-  imageResourcePath: Capstone2Photos/M-082
+  imageResourcePath: Capstone2Photos/UM-082
   originalImageAspectRatio: 1.5036764
   particleModel: {fileID: 0}
   modelCorrespondenceVerified: 0
-  environmentalInformation: 
-  documentedHealthEffects: 
-  validationStatus: "Identificaci\xF3n, fuente y autorizaci\xF3n de uso pendientes
-    de validar"
-  credits: 
-  updatedDate: 
-  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/24-02-06 Chaetomium.jpg"
+  environmentalInformation: "Identificaci\xF3n y contexto: lista.txt proporcionada
+    por el usuario. La fotograf\xEDa no mide la concentraci\xF3n en el aire."
+  documentedHealthEffects: "Se ha observado sensibilizaci\xF3n cut\xE1nea a Chaetomium
+    en adultos con asma, sin que esto pruebe que cause s\xEDntomas en todas las personas."
+  validationStatus: "Composici\xF3n seg\xFAn lista del usuario; efectos generales
+    documentados en la bibliograf\xEDa."
+  credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
+    del archivo original."
+  updatedDate: 2026-11-07
+  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U24-02-06 Chaetomium.jpg"

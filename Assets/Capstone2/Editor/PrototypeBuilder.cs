@@ -292,12 +292,13 @@ namespace Capstone2.Editor
             var observation = Panel(canvas, "Observación microscópica"); ui.observationPanel = observation;
             Label(observation.transform, "Title", "OBSERVACIÓN MICROSCÓPICA", 40, 30, 1360, 65, 36);
             var frame = new GameObject("Marco de fotografía", typeof(RectTransform), typeof(Image)); frame.transform.SetParent(observation.transform, false);
-            SetRect(frame.GetComponent<RectTransform>(), 230, 135, 980, 555); frame.GetComponent<Image>().color = Ink;
+            SetRect(frame.GetComponent<RectTransform>(), 40, 135, 780, 555); frame.GetComponent<Image>().color = Ink;
             var picture = new GameObject("Fotografía microscópica", typeof(RectTransform), typeof(RawImage), typeof(AspectRatioFitter)); picture.transform.SetParent(frame.transform, false);
             var pictureRect = picture.GetComponent<RectTransform>(); pictureRect.anchorMin = Vector2.zero; pictureRect.anchorMax = Vector2.one; pictureRect.offsetMin = pictureRect.offsetMax = Vector2.zero;
             images.image = picture.GetComponent<RawImage>(); images.image.raycastTarget = false;
             images.aspect = picture.GetComponent<AspectRatioFitter>(); images.aspect.aspectMode = AspectRatioFitter.AspectMode.FitInParent;
-            images.status = Label(observation.transform, "ImageStatus", "Selecciona una muestra", 230, 710, 980, 45, 27);
+            images.status = Label(observation.transform, "ImageStatus", "Selecciona una muestra", 40, 710, 780, 45, 27);
+            images.details = Label(observation.transform, "SampleDetails", "", 855, 135, 535, 620, 24);
             ButtonAt(observation.transform, "Back", "Cambiar muestra", 50, 785, 390, 70, ui.OpenSelector);
             ButtonAt(observation.transform, "Close", "Cerrar microscopio", 1010, 785, 380, 70, ui.CloseMicroscope);
 

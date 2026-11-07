@@ -13,20 +13,29 @@ MonoBehaviour:
   m_Name: M-066
   m_EditorClassIdentifier: Assembly-CSharp::Capstone2.SampleData
   id: M-066
-  displayName: Muestra 066
-  category: 
-  description: 
-  scientificSource: 
+  displayName: "M-066 \xB7 Cristales de sal marina"
+  sampleParticles: Cristales de sal marina
+  sampleDate: 25 de enero de 2024
+  listEntry: U24-01-25 cristales de sal / cristales de sal provenientes de las olas
+    del mar y llevados por el viento a la azotea del RCM.
+  category: Muestra de aire
+  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
+    Cristales de sal marina."
+  scientificSource: "S08 \xB7 Statement on the differential toxicity of particulate
+    matter according to source or constituents (2022)\nhttps://www.gov.uk/government/publications/particulate-air-pollution-health-effects-of-exposure/statement-on-the-differential-toxicity-of-particulate-matter-according-to-source-or-constituents-2022"
   microscopyImage: {fileID: 0}
-  imageResourcePath: Capstone2Photos/M-066
+  imageResourcePath: Capstone2Photos/UM-066
   originalImageAspectRatio: 1.5036764
   particleModel: {fileID: 0}
   modelCorrespondenceVerified: 0
-  environmentalInformation: 
-  documentedHealthEffects: 
-  validationStatus: "Identificaci\xF3n, fuente y autorizaci\xF3n de uso pendientes
-    de validar"
-  credits: 
-  updatedDate: 
-  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/24-01-25 cristales de
-    sal.jpg"
+  environmentalInformation: "Identificaci\xF3n y contexto: lista.txt proporcionada
+    por el usuario. La fotograf\xEDa no mide la concentraci\xF3n en el aire."
+  documentedHealthEffects: "La evidencia sobre efectos espec\xEDficos de la sal marina
+    inhalada es limitada y no permite considerarla siempre inocua."
+  validationStatus: "Composici\xF3n seg\xFAn lista del usuario; efectos generales
+    documentados en la bibliograf\xEDa."
+  credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
+    del archivo original."
+  updatedDate: 2026-11-07
+  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U24-01-25 cristales
+    de sal.jpg"

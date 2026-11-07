@@ -18,7 +18,8 @@ namespace Capstone2.Editor
             {
                 var sample = repository.Samples[i];
                 if (sample == null || string.IsNullOrEmpty(sample.originalImageFile) || !File.Exists(sample.originalImageFile)) continue;
-                var path = folder + "/" + sample.id + ".jpg";
+                var resourceName = "U" + sample.id;
+                var path = folder + "/" + resourceName + ".jpg";
                 // Copia binaria auténtica; el importador optimiza la copia y conserva el JPG original.
                 if (!File.Exists(path)) File.Copy(sample.originalImageFile, path);
                 AssetDatabase.ImportAsset(path);
@@ -37,7 +38,7 @@ namespace Capstone2.Editor
                 importer.SaveAndReimport();
                 importer.GetSourceTextureWidthAndHeight(out var width, out var height);
                 sample.originalImageAspectRatio = height > 0 ? (float)width / height : 0;
-                sample.imageResourcePath = "Capstone2Photos/" + sample.id;
+                sample.imageResourcePath = "Capstone2Photos/" + resourceName;
                 sample.microscopyImage = null;
                 EditorUtility.SetDirty(sample);
                 AssetDatabase.SaveAssetIfDirty(sample);

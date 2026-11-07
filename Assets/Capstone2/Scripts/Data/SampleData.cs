@@ -7,6 +7,9 @@ namespace Capstone2
     {
         public string id;
         public string displayName;
+        [TextArea] public string sampleParticles;
+        public string sampleDate;
+        [TextArea] public string listEntry;
         public string category;
         [TextArea] public string description;
         public string scientificSource;

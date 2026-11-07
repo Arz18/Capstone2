@@ -27,9 +27,9 @@ El joystick izquierdo controla caminar en relación con la orientación del viso
 
 10. Selecciona el microscopio con el botón de agarre lateral (Grip), o pulsa `Abrir microscopio` con el gatillo frontal: debe abrir el selector. Cada tarjeta debe mostrar únicamente el identificador de muestra, por ejemplo `M-001`.
 11. Avanza y retrocede por todas las páginas, incluida la última página incompleta. Selecciona muestras de páginas diferentes y confirma que se carga la fotografía correspondiente sin deformarse.
-12. Selecciona la muestra sin imagen: debe mostrar el aviso de imagen no disponible, sin conservar la fotografía anterior.
+12. Comprueba que hay 31 muestras en seis páginas y que la última contiene solo M-106; M-118 y las fotografías fuera de lista.txt no deben aparecer.
 13. Usa `Cambiar muestra` y `Cerrar microscopio`, y vuelve a abrirlo. El catálogo 3D debe conservar el modelo y su información durante estas acciones.
-14. Comprueba que la pantalla de observación contiene la fotografía y su número de muestra; los datos y modelos 3D deben estar en la otra estación.
+14. Comprueba que la pantalla de observación contiene la fotografía, su número, las partículas, la fecha y una oración sobre salud. En el catálogo 3D, las siete coincidencias con la lista deben incluir descripción, salud, muestras relacionadas y fuentes.
 
 ## Partículas 3D y ácaro
 

@@ -13,20 +13,33 @@ MonoBehaviour:
   m_Name: M-009
   m_EditorClassIdentifier: Assembly-CSharp::Capstone2.SampleData
   id: M-009
-  displayName: Muestra 009
-  category: 
-  description: 
-  scientificSource: 
+  displayName: "M-009 \xB7 Esporas de hongos, Holl\xEDn, Ascosporas"
+  sampleParticles: "Esporas de hongos, Holl\xEDn, Ascosporas"
+  sampleDate: 10 de noviembre de 2023
+  listEntry: U23-11-10 Caguas 6 am - Copy / Contiene Esporas de hongo (circulos marrones),
+    hollin (partivulas negras), ascosporas(ovalos marrones).
+  category: Muestra de aire
+  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
+    Esporas de hongos, Holl\xEDn, Ascosporas."
+  scientificSource: "S12 \xB7 Characterizing environmental asthma triggers and healthcare
+    use patterns in Puerto Rico (2020)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8225466/\n\nS04
+    \xB7 Acute effects of black carbon and PM\u2082.\u2085 on children asthma admissions:
+    a time-series study in a Chinese city (2014)\nhttps://pubmed.ncbi.nlm.nih.gov/24631605/\n\nS01
+    \xB7 Sensitization to Airborne Ascospores, Basidiospores, and Fungal Fragments
+    in Allergic Rhinitis and Asthmatic Subjects in San Juan, Puerto Rico (2011)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3068563/"
   microscopyImage: {fileID: 0}
-  imageResourcePath: Capstone2Photos/M-009
+  imageResourcePath: Capstone2Photos/UM-009
   originalImageAspectRatio: 1.5036764
   particleModel: {fileID: 0}
   modelCorrespondenceVerified: 0
-  environmentalInformation: 
-  documentedHealthEffects: 
-  validationStatus: "Identificaci\xF3n, fuente y autorizaci\xF3n de uso pendientes
-    de validar"
-  credits: 
-  updatedDate: 
-  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/23-11-10 Caguas 6 am
+  environmentalInformation: "Identificaci\xF3n y contexto: lista.txt proporcionada
+    por el usuario. La fotograf\xEDa no mide la concentraci\xF3n en el aire."
+  documentedHealthEffects: "Las esporas f\xFAngicas pueden sensibilizar a personas
+    al\xE9rgicas y el holl\xEDn se ha asociado con m\xE1s ingresos por asma infantil."
+  validationStatus: "Composici\xF3n seg\xFAn lista del usuario; efectos generales
+    documentados en la bibliograf\xEDa."
+  credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
+    del archivo original."
+  updatedDate: 2026-11-07
+  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U23-11-10 Caguas 6 am
     - Copy.jpg"

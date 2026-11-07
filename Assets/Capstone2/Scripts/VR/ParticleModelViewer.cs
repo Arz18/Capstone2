@@ -12,6 +12,8 @@ namespace Capstone2
         [TextArea] public string description;
         [TextArea] public string source;
         [TextArea] public string credits;
+        [TextArea] public string healthEffects;
+        [TextArea] public string sampleReferences;
     }
 
     public sealed class ParticleModelViewer : MonoBehaviour

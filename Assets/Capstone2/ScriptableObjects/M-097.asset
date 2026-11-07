@@ -13,19 +13,26 @@ MonoBehaviour:
   m_Name: M-097
   m_EditorClassIdentifier: Assembly-CSharp::Capstone2.SampleData
   id: M-097
-  displayName: Muestra 097
-  category: 
-  description: 
-  scientificSource: 
+  displayName: "M-097 \xB7 Polen de pino (Pinus spp.)"
+  sampleParticles: Polen de pino (Pinus spp.)
+  sampleDate: 15 de febrero de 2024
+  listEntry: U24-02-15 Polen de pino / Polen de Pino (pinus spp)
+  category: Muestra de aire
+  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
+    Polen de pino (Pinus spp.)."
+  scientificSource: "S10 \xB7 Allergenicity and cross-reactivity of pine pollen (2009)\nhttps://pubmed.ncbi.nlm.nih.gov/19573163/"
   microscopyImage: {fileID: 0}
-  imageResourcePath: Capstone2Photos/M-097
+  imageResourcePath: Capstone2Photos/UM-097
   originalImageAspectRatio: 1.5036764
   particleModel: {fileID: 0}
   modelCorrespondenceVerified: 0
-  environmentalInformation: 
-  documentedHealthEffects: 
-  validationStatus: "Identificaci\xF3n, fuente y autorizaci\xF3n de uso pendientes
-    de validar"
-  credits: 
-  updatedDate: 
-  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/24-02-15 Polen de pino.jpg"
+  environmentalInformation: "Identificaci\xF3n y contexto: lista.txt proporcionada
+    por el usuario. La fotograf\xEDa no mide la concentraci\xF3n en el aire."
+  documentedHealthEffects: El polen de pino puede causar alergia en personas sensibilizadas,
+    aunque no todos los pacientes reaccionan igual.
+  validationStatus: "Composici\xF3n seg\xFAn lista del usuario; efectos generales
+    documentados en la bibliograf\xEDa."
+  credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
+    del archivo original."
+  updatedDate: 2026-11-07
+  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U24-02-15 Polen de pino.jpg"

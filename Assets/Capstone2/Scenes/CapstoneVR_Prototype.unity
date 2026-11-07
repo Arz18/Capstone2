@@ -29240,6 +29240,7 @@ RectTransform:
   - {fileID: 1305256726}
   - {fileID: 564201987}
   - {fileID: 368121748}
+  - {fileID: 1518364923}
   m_Father: {fileID: 1358650851}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -61779,8 +61780,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 230, y: -710}
-  m_SizeDelta: {x: 980, y: 45}
+  m_AnchoredPosition: {x: 40, y: -710}
+  m_SizeDelta: {x: 780, y: 45}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1305256727
 MonoBehaviour:
@@ -68205,8 +68206,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 230, y: -135}
-  m_SizeDelta: {x: 980, y: 555}
+  m_AnchoredPosition: {x: 40, y: -135}
+  m_SizeDelta: {x: 780, y: 555}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1445665927
 MonoBehaviour:
@@ -71187,6 +71188,85 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.24510765, y: 4.2540393, z: 4.25404}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &1518364920
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1518364923}
+  - component: {fileID: 1518364922}
+  - component: {fileID: 1518364921}
+  m_Layer: 0
+  m_Name: SampleDetails
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1518364921
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1518364920}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Text
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 10102, guid: 0000000000000000e000000000000000, type: 0}
+    m_FontSize: 24
+    m_FontStyle: 0
+    m_BestFit: 0
+    m_MinSize: 10
+    m_MaxSize: 40
+    m_Alignment: 0
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 0
+    m_VerticalOverflow: 0
+    m_LineSpacing: 1.05
+  m_Text: 
+--- !u!222 &1518364922
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1518364920}
+  m_CullTransparentMesh: 1
+--- !u!224 &1518364923
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1518364920}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 611498191}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 855, y: -135}
+  m_SizeDelta: {x: 535, y: 620}
+  m_Pivot: {x: 0, y: 1}
 --- !u!1 &1518907609
 GameObject:
   m_ObjectHideFlags: 0
@@ -87937,6 +88017,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Capstone2.ParticleModelViewer
   displayRoot: {fileID: 840955748}
+  displaySize: 0.65
   catalog:
   - prefab: {fileID: 919132149155446097, guid: e965ed245b005b74a9cde99d35184944, type: 3}
     displayName: Muestra 001
@@ -87946,6 +88027,8 @@ MonoBehaviour:
     source: "Colecci\xF3n de modelos 3D del laboratorio Capstone2."
     credits: "Modelo existente en el cat\xE1logo del proyecto. No se le asigna una
       clasificaci\xF3n biol\xF3gica ni una fotograf\xEDa."
+    healthEffects: 
+    sampleReferences: 
   - prefab: {fileID: 919132149155446097, guid: eacbd996640acd844aa6044dbcc83862, type: 3}
     displayName: Muestra 002
     description: "Representaci\xF3n tridimensional para la exploraci\xF3n visual
@@ -87954,6 +88037,8 @@ MonoBehaviour:
     source: "Colecci\xF3n de modelos 3D del laboratorio Capstone2."
     credits: "Modelo existente en el cat\xE1logo del proyecto. No se le asigna una
       clasificaci\xF3n biol\xF3gica ni una fotograf\xEDa."
+    healthEffects: 
+    sampleReferences: 
   - prefab: {fileID: 919132149155446097, guid: eab3773bb2227844c8323a5ab9c30042, type: 3}
     displayName: Muestra 003
     description: "Representaci\xF3n tridimensional para la exploraci\xF3n visual
@@ -87962,6 +88047,8 @@ MonoBehaviour:
     source: "Colecci\xF3n de modelos 3D del laboratorio Capstone2."
     credits: "Modelo existente en el cat\xE1logo del proyecto. No se le asigna una
       clasificaci\xF3n biol\xF3gica ni una fotograf\xEDa."
+    healthEffects: 
+    sampleReferences: 
   - prefab: {fileID: 919132149155446097, guid: 69f35c80e6e15134aac5f05d907987b7, type: 3}
     displayName: Muestra 004
     description: "Representaci\xF3n tridimensional para la exploraci\xF3n visual
@@ -87970,6 +88057,8 @@ MonoBehaviour:
     source: "Colecci\xF3n de modelos 3D del laboratorio Capstone2."
     credits: "Modelo existente en el cat\xE1logo del proyecto. No se le asigna una
       clasificaci\xF3n biol\xF3gica ni una fotograf\xEDa."
+    healthEffects: 
+    sampleReferences: 
   - prefab: {fileID: 919132149155446097, guid: 773cf1e923b08c94e858c41efda5852f, type: 3}
     displayName: "Muestra 005 \xB7 \xC1caro"
     description: "Modelo de \xE1caro. Observa el cuerpo y sus ap\xE9ndices durante
@@ -87977,8 +88066,11 @@ MonoBehaviour:
     source: "Colecci\xF3n de modelos 3D del laboratorio AirQualityVR."
     credits: Modelo y mapas PBR reutilizados del proyecto de referencia proporcionado
       por el usuario.
+    healthEffects: 
+    sampleReferences: 
   information: {fileID: 1916278914}
   status: {fileID: 1926804114}
+  chamber: {fileID: 0}
 --- !u!114 &1916278913
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -88031,6 +88123,7 @@ MonoBehaviour:
   image: {fileID: 2138306678}
   aspect: {fileID: 2138306677}
   status: {fileID: 1305256727}
+  details: {fileID: 1518364921}
 --- !u!114 &1916278916
 MonoBehaviour:
   m_ObjectHideFlags: 0

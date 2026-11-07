@@ -13,19 +13,36 @@ MonoBehaviour:
   m_Name: M-096
   m_EditorClassIdentifier: Assembly-CSharp::Capstone2.SampleData
   id: M-096
-  displayName: Muestra 096
-  category: 
-  description: 
-  scientificSource: 
+  displayName: "M-096 \xB7 Esporas de hongos, Polvo del Sahara, Polen sin identificar,
+    Holl\xEDn"
+  sampleParticles: "Esporas de hongos, Polvo del Sahara, Polen sin identificar, Holl\xEDn"
+  sampleDate: 15 de febrero de 2024
+  listEntry: U24-02-15 Caguas / Muesta ejemplar donde se muestran ejemplos de como
+    identificar esporas de hongo, Polvo del Sahara, Polen, hollin.
+  category: Muestra de aire
+  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
+    Esporas de hongos, Polvo del Sahara, Polen sin identificar, Holl\xEDn."
+  scientificSource: "S12 \xB7 Characterizing environmental asthma triggers and healthcare
+    use patterns in Puerto Rico (2020)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8225466/\n\nS05
+    \xB7 African dust clouds are associated with increased paediatric asthma accident
+    and emergency admissions on the Caribbean island of Trinidad (2005)\nhttps://pubmed.ncbi.nlm.nih.gov/15692817/\n\nS13
+    \xB7 Pollen exposure and hospitalization due to asthma exacerbations: daily time
+    series in a European city (2017)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5643363/\n\nS04
+    \xB7 Acute effects of black carbon and PM\u2082.\u2085 on children asthma admissions:
+    a time-series study in a Chinese city (2014)\nhttps://pubmed.ncbi.nlm.nih.gov/24631605/"
   microscopyImage: {fileID: 0}
-  imageResourcePath: Capstone2Photos/M-096
+  imageResourcePath: Capstone2Photos/UM-096
   originalImageAspectRatio: 1.5036764
   particleModel: {fileID: 0}
   modelCorrespondenceVerified: 0
-  environmentalInformation: 
-  documentedHealthEffects: 
-  validationStatus: "Identificaci\xF3n, fuente y autorizaci\xF3n de uso pendientes
-    de validar"
-  credits: 
-  updatedDate: 
-  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/24-02-15 Caguas.jpg"
+  environmentalInformation: "Identificaci\xF3n y contexto: lista.txt proporcionada
+    por el usuario. La fotograf\xEDa no mide la concentraci\xF3n en el aire."
+  documentedHealthEffects: "Las esporas y algunos p\xF3lenes pueden afectar a personas
+    al\xE9rgicas, mientras que el polvo africano y el holl\xEDn se han asociado con
+    m\xE1s atenci\xF3n m\xE9dica por asma."
+  validationStatus: "Composici\xF3n seg\xFAn lista del usuario; efectos generales
+    documentados en la bibliograf\xEDa."
+  credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
+    del archivo original."
+  updatedDate: 2026-11-07
+  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U24-02-15 Caguas.jpg"

@@ -13,19 +13,30 @@ MonoBehaviour:
   m_Name: M-073
   m_EditorClassIdentifier: Assembly-CSharp::Capstone2.SampleData
   id: M-073
-  displayName: Muestra 073
-  category: 
-  description: 
-  scientificSource: 
+  displayName: "M-073 \xB7 Polen de Cecropia (yagrumo)"
+  sampleParticles: Polen de Cecropia (yagrumo)
+  sampleDate: 30 de enero de 2024
+  listEntry: U24-01-30 Cecropiia / Contiene granos de polenes de yagrumo hembra,
+    un arbol nativo de Puerto Rico, conocido por su distintiva hoja arriba verde
+    y abajo plateada.
+  category: Muestra de aire
+  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
+    Polen de Cecropia (yagrumo)."
+  scientificSource: "S09 \xB7 Evaluation of the allergenic capacity of three pollen
+    grains in a tropical region (Medell\xEDn, Colombia) (2025)\nhttps://pubmed.ncbi.nlm.nih.gov/41037689/"
   microscopyImage: {fileID: 0}
-  imageResourcePath: Capstone2Photos/M-073
+  imageResourcePath: Capstone2Photos/UM-073
   originalImageAspectRatio: 1.5036764
   particleModel: {fileID: 0}
   modelCorrespondenceVerified: 0
-  environmentalInformation: 
-  documentedHealthEffects: 
-  validationStatus: "Identificaci\xF3n, fuente y autorizaci\xF3n de uso pendientes
-    de validar"
-  credits: 
-  updatedDate: 
-  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/24-01-30 Cecropiia.jpg"
+  environmentalInformation: "Identificaci\xF3n y contexto: lista.txt proporcionada
+    por el usuario. La fotograf\xEDa no mide la concentraci\xF3n en el aire."
+  documentedHealthEffects: "El polen de Cecropia peltata ha provocado s\xEDntomas
+    nasales en personas sensibilizadas en un estudio peque\xF1o; la especie de esta
+    muestra no est\xE1 confirmada."
+  validationStatus: "Composici\xF3n seg\xFAn lista del usuario; efectos generales
+    documentados en la bibliograf\xEDa."
+  credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
+    del archivo original."
+  updatedDate: 2026-11-07
+  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U24-01-30 Cecropiia.jpg"
