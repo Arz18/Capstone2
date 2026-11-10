@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-11-07",
+  "reviewedOn": "2026-11-09",
   "identificationSource": "lista.txt proporcionada por el usuario",
   "sources": [
     {
@@ -92,6 +92,104 @@
       "year": "2017",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5643363/",
       "use": "Contexto del riesgo respiratorio del polen: asociación con asma para gramíneas; resultados no concluyentes para algunos árboles, por lo que no se aplica a todo polen por igual."
+    },
+    {
+      "id": "S14",
+      "title": "Alternaria as an Inducer of Allergic Sensitization (J Fungi 7(10):838)",
+      "year": "2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8539034/",
+      "use": "Revisión: Alternaria alternata como aeroalérgeno potente; Alt a 1 como alérgeno principal y marcador de sensibilización; asociación con mayor riesgo de asma."
+    },
+    {
+      "id": "S15",
+      "title": "Mycology Online, University of Adelaide: Alternaria",
+      "year": "2026",
+      "url": "https://mycology.adelaide.edu.au/fungal-descriptions-and-antifungal-susceptibility/hyphomycetes-conidial-moulds/alternaria",
+      "use": "Descripción morfológica de los conidios y del hábitat; no aporta datos de salud."
+    },
+    {
+      "id": "S16",
+      "title": "Mycology Online, University of Adelaide: Stemphylium",
+      "year": "2026",
+      "url": "https://mycology.adelaide.edu.au/fungal-descriptions-and-antifungal-susceptibility/hyphomycetes-conidial-moulds/stemphylium",
+      "use": "Descripción morfológica de los conidios y del hábitat; no aporta datos de salud."
+    },
+    {
+      "id": "S17",
+      "title": "Mycology Online, University of Adelaide: Glossary (arthroconidium)",
+      "year": "2026",
+      "url": "https://mycology.adelaide.edu.au/index%2ephp/glossary",
+      "use": "Definición de artroconidio; no identifica el organismo de la fotografía."
+    },
+    {
+      "id": "S18",
+      "title": "Identification of allergens homologous to Alt a 1 from Stemphylium botryosum and Ulocladium botrytis (Med Mycol 49(8):892-896)",
+      "year": "2011",
+      "url": "https://doi.org/10.3109/13693786.2011.576350",
+      "use": "Alérgenos de Stemphylium homólogos a Alt a 1 de Alternaria; respalda la reactividad cruzada, no la especie de la fotografía."
+    },
+    {
+      "id": "S19",
+      "title": "A Brief Survey of Fungi as Allergen in Respiratory Allergic Patients by Intradermal Skin Sensitivity Test in Terai Area (J Appl Biol Biotechnol 1(3):21-23)",
+      "year": "2013",
+      "url": "https://www.jabonline.in/admin/php/uploads/12_pdf.pdf",
+      "use": "Prueba intradérmica en pacientes con alergia respiratoria en India: 8 % reaccionó a Nigrospora; estudio pequeño y regional."
+    },
+    {
+      "id": "S20",
+      "title": "EMLab P&K (Eurofins) Fungal Library: Nigrospora",
+      "year": "2026",
+      "url": "https://eurofinsus.com/environment-testing/built-environment/technical-support/fungal-library/nigrospora-sp",
+      "use": "Referencia de laboratorio ambiental: morfología, hábitat y alergia tipo I reportada."
+    },
+    {
+      "id": "S21",
+      "title": "EMLab P&K (Eurofins) Fungal Library: Rusts (Uredinales)",
+      "year": "2026",
+      "url": "https://eurofinsus.com/environment-testing/built-environment/technical-support/fungal-library/rusts",
+      "use": "Referencia de laboratorio ambiental sobre royas (orden que incluye Puccinia): hábitat y alergia tipo I reportada."
+    },
+    {
+      "id": "S22",
+      "title": "EMLab P&K (Eurofins) Fungal Library: Cercospora",
+      "year": "2026",
+      "url": "https://eurofinsus.com/environment-testing/built-environment/technical-support/fungal-library/cercospora-sp",
+      "use": "Referencia de laboratorio ambiental: hábitat; efectos en la salud no estudiados."
+    },
+    {
+      "id": "S23",
+      "title": "EMLab P&K (Eurofins) Fungal Library: Spegazzinia",
+      "year": "2026",
+      "url": "https://eurofinsus.com/environment-testing/built-environment/technical-support/fungal-library/spegazzinia-sp",
+      "use": "Referencia de laboratorio ambiental: hábitat; alergenicidad no estudiada."
+    },
+    {
+      "id": "S24",
+      "title": "EMLab P&K (Eurofins) Fungal Library: Zygosporium",
+      "year": "2026",
+      "url": "https://eurofinsus.com/environment-testing/built-environment/technical-support/fungal-library/zygosporium-sp",
+      "use": "Referencia de laboratorio ambiental: hábitat; alergenicidad no estudiada."
+    },
+    {
+      "id": "S25",
+      "title": "EMLab P&K (Eurofins) Fungal Library: Stemphylium",
+      "year": "2026",
+      "url": "https://eurofinsus.com/environment-testing/built-environment/technical-support/fungal-library/stemphylium-sp",
+      "use": "Referencia de laboratorio ambiental: alérgeno conocido que comparte alérgenos con Alternaria."
+    },
+    {
+      "id": "S26",
+      "title": "Respiratory allergy caused by house dust mites: What do we really know? (J Allergy Clin Immunol 136(1):38-48)",
+      "year": "2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25457152/",
+      "use": "Revisión: los ácaros del polvo son fuente de alérgenos todo el año y causa importante de rinitis y asma alérgicas."
+    },
+    {
+      "id": "S27",
+      "title": "Allergy to House Dust Mites and Asthma (P R Health Sci J 23(1))",
+      "year": "2004",
+      "url": "https://prhsj.rcm.upr.edu/index.php/prhsj/article/download/419/307",
+      "use": "Revisión puertorriqueña: Dermatophagoides pteronyssinus y Blomia tropicalis entre los ácaros más comunes en Puerto Rico."
     }
   ],
   "particles": [
@@ -261,6 +359,116 @@
       "health": "No se encontró evidencia clínica específica suficiente para atribuir efectos en la salud a la partícula rotulada Diatripella.",
       "sources": [],
       "description": "Ascosporas de un hongo ascomiceto, según la lista; confirmar si el nombre corresponde al género Diatrypella."
+    },
+    {
+      "key": "alternaria",
+      "name": "Alternaria",
+      "health": "Alternaria alternata es un aeroalérgeno potente. Su alérgeno principal, Alt a 1, marca la sensibilización y se asocia con mayor riesgo de asma.",
+      "description": "Hongo muy común en el suelo, en restos de plantas y en el aire. Sus conidios son pardos, de varias células y con forma de pera alargada terminada en un pico; suelen formar cadenas.",
+      "sources": [
+        "S14",
+        "S15"
+      ],
+      "photos": [
+        "2023-12-30",
+        "2024-02-17"
+      ]
+    },
+    {
+      "key": "arthroconidia",
+      "name": "Arthroconidias",
+      "health": "Sin identificar el organismo que las produjo no se puede atribuir un efecto específico en la salud.",
+      "description": "Esporas que se forman cuando una hifa se fragmenta en segmentos. El término describe una forma de reproducción, no un género; en la fotografía de referencia se ven negras.",
+      "sources": [
+        "S17"
+      ],
+      "photos": [
+        "2023-11-10"
+      ]
+    },
+    {
+      "key": "cercospora_puccinia",
+      "name": "Cercospora o Puccinia",
+      "health": "Las esporas de las royas, grupo que incluye Puccinia, se han asociado con alergias tipo I (rinitis y asma).\n\nPara Cercospora no hay estudios sobre efectos en la salud.",
+      "description": "Las colecciones de Cercospora y de Puccinia produjeron el mismo modelo; falta confirmar a cuál corresponde. Cercospora causa manchas en las hojas; Puccinia es un hongo de la roya de las plantas. Ambos dispersan sus esporas por el viento.",
+      "sources": [
+        "S21",
+        "S22"
+      ],
+      "photos": [
+        "2024-02-12",
+        "2024-02-16"
+      ]
+    },
+    {
+      "key": "nigrospora",
+      "name": "Nigrospora",
+      "health": "Se reporta como causante de alergias tipo I (rinitis y asma). En un estudio en India, el 8 % de los pacientes con alergia respiratoria reaccionó a su extracto.",
+      "description": "Hongo de restos vegetales y del suelo, abundante en climas cálidos. Su espora es grande, redonda y casi negra, fácil de reconocer en las trampas de esporas.",
+      "sources": [
+        "S20",
+        "S19"
+      ],
+      "photos": [
+        "2024-02-09"
+      ]
+    },
+    {
+      "key": "spegazzinia",
+      "name": "Spegazzinia",
+      "health": "No hay estudios sobre su alergenicidad ni sobre sus efectos en la salud.",
+      "description": "Hongo del suelo y de árboles y plantas. Sus esporas tienen una forma lobulada y ornamentada muy característica.",
+      "sources": [
+        "S23"
+      ],
+      "photos": [
+        "2023-11-07"
+      ]
+    },
+    {
+      "key": "stemphylium",
+      "name": "Stemphylium",
+      "health": "Es un alérgeno conocido (rinitis y asma) y comparte alérgenos con Alternaria, entre ellos proteínas homólogas a Alt a 1.",
+      "description": "Hongo que en su mayoría ataca plantas. Sus conidios son pardos, de varias células, alargados y de extremos redondeados; se forman solos, no en cadenas.",
+      "sources": [
+        "S16",
+        "S18",
+        "S25"
+      ],
+      "photos": [
+        "2024-01-30"
+      ]
+    },
+    {
+      "key": "zygosporium",
+      "name": "Zygosporium",
+      "health": "No hay estudios sobre su alergenicidad ni sobre sus efectos en la salud.",
+      "description": "Hongo que crece sobre todo en hojas muertas; ocasionalmente aparece en el suelo y en paredes húmedas.",
+      "sources": [
+        "S24"
+      ],
+      "photos": [
+        "2024-01-18"
+      ]
+    },
+    {
+      "key": "mite",
+      "name": "Ácaro",
+      "health": "Los ácaros del polvo son una causa importante de rinitis y asma alérgicas durante todo el año.\n\nEn Puerto Rico, Dermatophagoides pteronyssinus y Blomia tropicalis están entre los ácaros más comunes.",
+      "description": "Arácnido microscópico. Los ácaros del polvo viven en colchones, alfombras y muebles, y sus alérgenos se dispersan en el aire con el polvo. Falta confirmar el tipo de ácaro que representa este modelo.",
+      "sources": [
+        "S26",
+        "S27"
+      ],
+      "photos": []
+    },
+    {
+      "key": "unidentified002",
+      "name": "Muestra 002",
+      "health": "",
+      "description": "Modelo sin identificar: falta confirmar qué partícula representa.",
+      "sources": [],
+      "photos": []
     }
   ],
   "samples": [

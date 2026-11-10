@@ -201,3 +201,23 @@ No se inventaron fuentes para la espora sin identificar ni para Diatripella. La 
 ## Igualdad binaria entre fotografías seleccionadas
 
 Se compararon los SHA-256 de las 31 fotografías activas. No hay archivos idénticos byte por byte entre las 31 seleccionadas; esto no descarta similitud visual o recortes de una misma escena.
+
+## Ampliación del catálogo 3D (9 de noviembre de 2026)
+
+Se completaron con fuentes las nueve entradas 3D que no estaban en lista.txt. Los datos están en `Data/MicroscopeCatalog.json` (claves `alternaria`, `arthroconidia`, `cercospora_puccinia`, `nigrospora`, `spegazzinia`, `stemphylium`, `zygosporium`, `mite`, `unidentified002`) y se aplican con el mismo menú *Capstone 2 > Aplicar lista de muestras y fuentes revisadas*. Las fechas que se muestran son las de las fotografías de referencia de cada modelo (nombre de archivo, año-mes-día), no muestras del microscopio.
+
+| Entrada 3D | Salud (resumen) | Fuentes | Límite |
+|---|---|---|---|
+| Alternaria | Aeroalérgeno potente; Alt a 1 asociado a sensibilización y asma. | S14, S15 | No se confirmó la especie de las fotografías. |
+| Arthroconidias | Sin organismo identificado no se atribuye efecto. | S17 | Es una forma de espora, no un género. |
+| Cercospora o Puccinia | Royas: alergias tipo I. Cercospora: no estudiado. | S21, S22 | Falta confirmar a cuál corresponde el modelo. |
+| Nigrospora | Alergias tipo I; 8 % de pacientes reactivos en un estudio en India. | S20, S19 | Estudio pequeño y regional. |
+| Spegazzinia | Alergenicidad no estudiada. | S23 | — |
+| Stemphylium (antes "Stemphilium") | Alérgeno conocido; comparte alérgenos con Alternaria (homólogos de Alt a 1). | S16, S18, S25 | No se confirmó la especie. |
+| Zygosporium | Alergenicidad no estudiada. | S24 | — |
+| Ácaro | Ácaros del polvo: rinitis y asma alérgicas; en PR abundan D. pteronyssinus y B. tropicalis. | S26, S27 | Falta confirmar el tipo de ácaro del modelo. |
+| Muestra 002 | Sin datos. | — | Falta identificar la partícula. |
+
+S20–S25 son la biblioteca de hongos de un laboratorio ambiental (EMLab P&K, Eurofins), no publicaciones revisadas por pares; se usan para morfología, hábitat y para indicar cuándo la alergenicidad no se ha estudiado. S18 se citó por su título y datos bibliográficos; no se pudo leer el resumen completo durante la revisión.
+
+También: se quitó del panel 3D la página "Lectura del modelo" y el crédito quedó en una línea al final ("Modelo 3D: Marco A. Carrasquillo, a partir de fotografías de microscopio (Meshy)."). Los ocho modelos casi planos (Alternaria, Ascosporas, Cercospora/Puccinia, Curvularia, Hifas, Nigrospora, Stemphylium, Torula) recibieron volumen por contorno (sección redondeada según la silueta); su forma vista de frente no cambia.

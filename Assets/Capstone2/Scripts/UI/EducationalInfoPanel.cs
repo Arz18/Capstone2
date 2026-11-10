@@ -29,9 +29,9 @@ namespace Capstone2
                 }
                 foreach (var source in (model.source ?? "").Split(new[] { "\n\n" }, System.StringSplitOptions.RemoveEmptyEntries))
                     contentPages.Add("FUENTES\n\n" + source);
-                contentPages.Add("PROCEDENCIA DEL MODELO\n\n" + model.credits);
-                contentPages.Add("LECTURA DEL MODELO\n\nModelo educativo ampliado; su escala no representa el tamaño real. "
-                    + "Las fotografías relacionadas comparten el tipo de partícula y no validan por sí solas su geometría.");
+                // Crédito del modelo en una sola línea al final de la última página.
+                if (!string.IsNullOrWhiteSpace(model.credits))
+                    contentPages[contentPages.Count - 1] += "\n\n" + model.credits;
             }
             pages = contentPages.ToArray();
             Refresh();

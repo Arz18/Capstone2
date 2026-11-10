@@ -30,6 +30,8 @@ namespace Capstone2.Editor
         {
             public string key, name, health, description;
             public string[] sources;
+            // Fechas (yyyy-MM-dd) de las fotografías de referencia de modelos 3D que no están en la lista del microscopio.
+            public string[] photos;
         }
         [Serializable] public sealed class Entry
         {
@@ -101,6 +103,16 @@ namespace Capstone2.Editor
             Debug.Log("CAPSTONE2: 31 muestras de la lista aplicadas; información del microscopio y coincidencias 3D actualizadas.");
         }
 
+        // Partículas que solo tienen modelo 3D (no están en la lista del microscopio); sus datos vienen del manifiesto.
+        private static readonly string[] ModelOnlyKeys = { "alternaria", "arthroconidia", "cercospora_puccinia", "nigrospora", "spegazzinia", "stemphylium", "zygosporium", "mite", "unidentified002" };
+
+        // Crédito de una línea al final del panel 3D.
+        private static string ModelCredit(string displayName) => displayName == "Ácaro"
+            ? "Modelo 3D reutilizado del proyecto AirQualityVR (Capstone 1)."
+            : displayName == "Muestra 002"
+                ? "Modelo 3D del catálogo anterior del proyecto (Meshy)."
+                : "Modelo 3D: Marco A. Carrasquillo, a partir de fotografías de microscopio (Meshy).";
+
         public static string FormatDate(string isoDate) => DateTime.ParseExact(isoDate, "yyyy-MM-dd", CultureInfo.InvariantCulture)
             .ToString("d 'de' MMMM 'de' yyyy", CultureInfo.GetCultureInfo("es-PR"));
 
@@ -155,7 +167,29 @@ namespace Capstone2.Editor
                         case "Hifas": keys = new[] { "hyphae" }; break;
                         case "Polen": keys = new[] { "pollen", "cecropia", "pinus" }; break;
                         case "Torula": keys = new[] { "torula" }; break;
+                        case "Alternaria": keys = new[] { "alternaria" }; break;
+                        case "Arthroconidias": keys = new[] { "arthroconidia" }; break;
+                        case "Cercospora o Puccinia (por confirmar)": keys = new[] { "cercospora_puccinia" }; break;
+                        case "Nigrosporas": case "Nigrospora": keys = new[] { "nigrospora" }; break;
+                        case "Spegazzinia": keys = new[] { "spegazzinia" }; break;
+                        case "Stemphilium": case "Stemphylium": keys = new[] { "stemphylium" }; break;
+                        case "Zygosporium": keys = new[] { "zygosporium" }; break;
+                        case "Muestra 005 · Ácaro": case "Ácaro": keys = new[] { "mite" }; break;
+                        case "Muestra 002": keys = new[] { "unidentified002" }; break;
                         default: continue;
+                    }
+                    if (keys.Length == 1 && ModelOnlyKeys.Contains(keys[0]))
+                    {
+                        // Modelos 3D fuera de la lista del microscopio: nombre corregido y fechas de sus fotografías de referencia.
+                        var particle = data.particles.Single(p => p.key == keys[0]);
+                        if (particle.key != "cercospora_puccinia") model.displayName = particle.name;
+                        model.description = particle.description;
+                        model.healthEffects = particle.health;
+                        model.sampleReferences = string.Join("\n", (particle.photos ?? new string[0]).Select(iso => "Fotografía de referencia · "
+                            + DateTime.ParseExact(iso, "yyyy-MM-dd", CultureInfo.InvariantCulture).ToString("dd/MM/yyyy")));
+                        model.source = SourceText(data, keys);
+                        model.credits = ModelCredit(model.displayName);
+                        continue;
                     }
                     model.description = model.displayName == "Polen"
                         ? "El polen transporta las células reproductoras masculinas de las plantas. La lista incluye polen sin identificar, de yagrumo y de pino; este modelo ilustra polen en general y no distingue esas especies."
@@ -166,6 +200,7 @@ namespace Capstone2.Editor
                     model.source = SourceText(data, keys);
                     if (string.IsNullOrWhiteSpace(model.source))
                         model.source = "Identificación morfológica según lista.txt del usuario. Falta identificar el organismo para atribuirle efectos específicos en la salud.";
+                    model.credits = ModelCredit(model.displayName);
                 }
                 EditorUtility.SetDirty(viewer);
             }
