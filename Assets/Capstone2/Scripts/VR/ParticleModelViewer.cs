@@ -37,9 +37,11 @@ namespace Capstone2
 
         public void ShowTechnical(int index)
         {
+            if (catalog == null || catalog.Length == 0) { Clear(); return; }
+            int nextIndex = (index % catalog.Length + catalog.Length) % catalog.Length;
+            bool changedModel = current != null && nextIndex != technicalIndex;
             Clear();
-            if (catalog == null || catalog.Length == 0) return;
-            technicalIndex = (index % catalog.Length + catalog.Length) % catalog.Length;
+            technicalIndex = nextIndex;
             var entry = catalog[technicalIndex];
             if (status != null) status.text = entry != null ? entry.displayName : "Modelo no disponible";
             if (information != null) information.ShowModel(entry);
@@ -58,6 +60,7 @@ namespace Capstone2
             foreach (var renderer in renderers) bounds.Encapsulate(renderer.bounds);
             current.transform.position += displayRoot.position - bounds.center;
             if (chamber != null) current = chamber.Present(current);
+            if (changedModel) InteractionAudio.PlayModelChange();
         }
 
         public void Open() => ShowTechnical(technicalIndex);

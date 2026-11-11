@@ -399,6 +399,7 @@ MonoBehaviour:
   - {fileID: -894741101757696337}
   - {fileID: 3928281122387218049}
   - {fileID: 1293942729539731501}
+  - {fileID: 9049913625093284901}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 1
@@ -1112,6 +1113,28 @@ MonoBehaviour:
   featureIdInternal: com.unity.openxr.feature.input.handinteractionposes
   openxrExtensionStrings: XR_EXT_hand_interaction
   company: Unity
+  priority: 0
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
+--- !u!114 &9049913625093284901
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 302f9fcc96fd2f34b8f2dba3845ec68f, type: 3}
+  m_Name: CapstonePassthroughFeature Android
+  m_EditorClassIdentifier: Assembly-CSharp::Capstone2.CapstonePassthroughFeature
+  m_enabled: 1
+  nameUi: Capstone Room Passthrough
+  version: 1.0.0
+  featureIdInternal: edu.capstone2.openxr.room-passthrough
+  openxrExtensionStrings: XR_FB_passthrough
+  company: Capstone 2
   priority: 0
   targetOpenXRApiVersion: 
   required: 0

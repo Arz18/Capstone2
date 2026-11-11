@@ -11,6 +11,8 @@ namespace Capstone2
         public Renderer feedback;
         private XRSimpleInteractable interaction;
         private MaterialPropertyBlock block;
+        private Color restingColor = Color.white;
+        private bool hasRestingColor;
         public int ActivationCount { get; private set; }
         private void Awake() { interaction = GetComponent<XRSimpleInteractable>(); block = new MaterialPropertyBlock(); }
         private void OnEnable()
@@ -34,7 +36,14 @@ namespace Capstone2
         {
             if (feedback == null) return;
             if (block == null) block = new MaterialPropertyBlock();
-            block.SetColor("_BaseColor", hovering ? new Color(0.25f, 0.85f, 1f) : new Color(0.12f, 0.55f, 0.75f));
+            if (!hasRestingColor)
+            {
+                var material = feedback.sharedMaterial;
+                if (material != null && material.HasProperty("_BaseColor")) restingColor = material.GetColor("_BaseColor");
+                hasRestingColor = true;
+            }
+            feedback.GetPropertyBlock(block);
+            block.SetColor("_BaseColor", hovering ? Color.Lerp(restingColor, new Color(0.25f, 0.85f, 1f), 0.3f) : restingColor);
             feedback.SetPropertyBlock(block);
         }
         public void Activate()
