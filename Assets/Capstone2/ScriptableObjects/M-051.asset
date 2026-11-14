@@ -18,8 +18,7 @@ MonoBehaviour:
   sampleDate: 9 de enero de 2024
   listEntry: U24-01-09 Caguas hollin y esporas de hongo / Hollin y esporas de hongo.
   category: Muestra de aire
-  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
-    Holl\xEDn, Esporas de hongos."
+  description: Hollin y esporas de hongo.
   scientificSource: "S04 \xB7 Acute effects of black carbon and PM\u2082.\u2085 on
     children asthma admissions: a time-series study in a Chinese city (2014)\nhttps://pubmed.ncbi.nlm.nih.gov/24631605/\n\nS12
     \xB7 Characterizing environmental asthma triggers and healthcare use patterns
@@ -38,6 +37,6 @@ MonoBehaviour:
     documentados en la bibliograf\xEDa."
   credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
     del archivo original."
-  updatedDate: 2026-11-09
+  updatedDate: 2026-11-14
   originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U24-01-09 Caguas holllin
     y esporas de hongos.jpg"

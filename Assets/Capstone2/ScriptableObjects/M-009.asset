@@ -19,8 +19,8 @@ MonoBehaviour:
   listEntry: U23-11-10 Caguas 6 am - Copy / Contiene Esporas de hongo (circulos marrones),
     hollin (partivulas negras), ascosporas(ovalos marrones).
   category: Muestra de aire
-  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
-    Esporas de hongos, Holl\xEDn, Ascosporas."
+  description: Contiene Esporas de hongo (circulos marrones), hollin (partivulas
+    negras), ascosporas(ovalos marrones).
   scientificSource: "S12 \xB7 Characterizing environmental asthma triggers and healthcare
     use patterns in Puerto Rico (2020)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8225466/\n\nS04
     \xB7 Acute effects of black carbon and PM\u2082.\u2085 on children asthma admissions:
@@ -40,6 +40,6 @@ MonoBehaviour:
     documentados en la bibliograf\xEDa."
   credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
     del archivo original."
-  updatedDate: 2026-11-09
+  updatedDate: 2026-11-14
   originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U23-11-10 Caguas 6 am
     - Copy.jpg"

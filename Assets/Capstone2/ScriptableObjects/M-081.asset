@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 970f5764cbc5ff245816bacab4b9b435, type: 3}
+  m_Name: M-081
+  m_EditorClassIdentifier: Assembly-CSharp::Capstone2.SampleData
+  id: M-081
+  displayName: "M-081 \xB7 Alternaria"
+  sampleParticles: Alternaria
+  sampleDate: 6 de febrero de 2024
+  listEntry: 24-02-06 Caguas Alternarias / Alternaria.
+  category: Muestra de aire
+  description: "Alternaria, seg\xFAn la identificaci\xF3n del archivo original proporcionado
+    para el proyecto."
+  scientificSource: "S14 \xB7 Alternaria as an Inducer of Allergic Sensitization
+    (J Fungi 7(10):838) (2021)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8539034/\n\nS15
+    \xB7 Mycology Online, University of Adelaide: Alternaria (2026)\nhttps://mycology.adelaide.edu.au/fungal-descriptions-and-antifungal-susceptibility/hyphomycetes-conidial-moulds/alternaria"
+  microscopyImage: {fileID: 0}
+  imageResourcePath: Capstone2Photos/UM-081
+  originalImageAspectRatio: 1.5036764
+  particleModel: {fileID: 0}
+  modelCorrespondenceVerified: 0
+  environmentalInformation: "Identificaci\xF3n y contexto: lista.txt proporcionada
+    por el usuario. La fotograf\xEDa no mide la concentraci\xF3n en el aire."
+  documentedHealthEffects: "Alternaria contiene al\xE9rgenos que pueden desencadenar
+    rinitis y s\xEDntomas de asma en personas sensibilizadas; una fotograf\xEDa no
+    determina el riesgo individual."
+  validationStatus: "Composici\xF3n seg\xFAn lista del usuario; efectos generales
+    documentados en la bibliograf\xEDa."
+  credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
+    del archivo original."
+  updatedDate: 2026-11-14
+  originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/24-02-06 Caguas Alternarias.jpg"

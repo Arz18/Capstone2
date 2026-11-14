@@ -48,9 +48,9 @@ namespace Capstone2.Editor
             if (EditorApplication.isPlaying) throw new InvalidOperationException("Detén Play antes de aplicar el catálogo.");
             var data = ReadManifest();
             var repository = AssetDatabase.LoadAssetAtPath<SampleRepository>(DataFolder + "SampleRepository.asset");
-            if (repository == null || data.samples.Length != 31
+            if (repository == null || data.samples == null || data.samples.Length == 0
                 || data.samples.Select(s => s.id).Distinct().Count() != data.samples.Length)
-                throw new InvalidDataException("El catálogo revisado debe contener 31 muestras distintas.");
+                throw new InvalidDataException("El catálogo revisado debe contener muestras con identificadores distintos.");
             // Verifica todo antes de modificar datos.
             foreach (var row in data.samples)
             {
@@ -68,7 +68,9 @@ namespace Capstone2.Editor
                 sample.sampleDate = FormatDate(row.date);
                 sample.listEntry = row.listEntry;
                 sample.displayName = sample.id + " · " + sample.sampleParticles;
-                sample.description = "Composición indicada en la lista proporcionada por el usuario: " + sample.sampleParticles + ".";
+                sample.description = string.IsNullOrWhiteSpace(row.description)
+                    ? "Composición indicada en la lista proporcionada por el usuario: " + sample.sampleParticles + "."
+                    : row.description;
                 sample.category = "Muestra de aire";
                 sample.originalImageFile = "Assets/Imagenes Microscopio Bolaños/" + row.fileName;
                 sample.imageResourcePath = "Capstone2Photos/U" + row.id;
@@ -100,18 +102,16 @@ namespace Capstone2.Editor
                 if (opened) EditorSceneManager.CloseScene(scene, true);
             }
             if (active.IsValid() && active.isLoaded) SceneManager.SetActiveScene(active);
-            Debug.Log("CAPSTONE2: 31 muestras de la lista aplicadas; información del microscopio y coincidencias 3D actualizadas.");
+            Debug.Log($"CAPSTONE2: {data.samples.Length} muestras aplicadas; información del microscopio y coincidencias 3D actualizadas.");
         }
 
         // Partículas que solo tienen modelo 3D (no están en la lista del microscopio); sus datos vienen del manifiesto.
-        private static readonly string[] ModelOnlyKeys = { "alternaria", "arthroconidia", "cercospora_puccinia", "nigrospora", "spegazzinia", "stemphylium", "zygosporium", "mite", "unidentified002" };
+        private static readonly string[] ModelOnlyKeys = { "arthroconidia", "cercospora_puccinia", "spegazzinia", "stemphylium", "zygosporium", "mite" };
 
         // Crédito de una línea al final del panel 3D.
         private static string ModelCredit(string displayName) => displayName == "Ácaro"
-            ? "Modelo 3D reutilizado del proyecto AirQualityVR (Capstone 1)."
-            : displayName == "Muestra 002"
-                ? "Modelo 3D del catálogo anterior del proyecto (Meshy)."
-                : "Modelo 3D: Marco A. Carrasquillo, a partir de fotografías de microscopio (Meshy).";
+            ? "Modelo 3D reutilizado del proyecto Air Quality VR (Software Engineering)."
+            : "Modelo 3D: Marco A. Carrasquillo, a partir de fotografías de microscopio (Meshy).";
 
         public static string FormatDate(string isoDate) => DateTime.ParseExact(isoDate, "yyyy-MM-dd", CultureInfo.InvariantCulture)
             .ToString("d 'de' MMMM 'de' yyyy", CultureInfo.GetCultureInfo("es-PR"));
@@ -155,6 +155,8 @@ namespace Capstone2.Editor
             }
             foreach (var viewer in scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<ParticleModelViewer>(true)))
             {
+                // El modelo sin identificar se excluye de la cámara y del catálogo compartido con AR.
+                viewer.catalog = viewer.catalog.Where(model => model != null && model.displayName != "Muestra 002").ToArray();
                 foreach (var model in viewer.catalog)
                 {
                     string[] keys;
@@ -169,20 +171,19 @@ namespace Capstone2.Editor
                         case "Torula": keys = new[] { "torula" }; break;
                         case "Alternaria": keys = new[] { "alternaria" }; break;
                         case "Arthroconidias": keys = new[] { "arthroconidia" }; break;
-                        case "Cercospora o Puccinia (por confirmar)": keys = new[] { "cercospora_puccinia" }; break;
+                        case "Cercospora": case "Cercospora o Puccinia (por confirmar)": keys = new[] { "cercospora_puccinia" }; break;
                         case "Nigrosporas": case "Nigrospora": keys = new[] { "nigrospora" }; break;
                         case "Spegazzinia": keys = new[] { "spegazzinia" }; break;
                         case "Stemphilium": case "Stemphylium": keys = new[] { "stemphylium" }; break;
                         case "Zygosporium": keys = new[] { "zygosporium" }; break;
                         case "Muestra 005 · Ácaro": case "Ácaro": keys = new[] { "mite" }; break;
-                        case "Muestra 002": keys = new[] { "unidentified002" }; break;
                         default: continue;
                     }
                     if (keys.Length == 1 && ModelOnlyKeys.Contains(keys[0]))
                     {
                         // Modelos 3D fuera de la lista del microscopio: nombre corregido y fechas de sus fotografías de referencia.
                         var particle = data.particles.Single(p => p.key == keys[0]);
-                        if (particle.key != "cercospora_puccinia") model.displayName = particle.name;
+                        model.displayName = particle.name;
                         model.description = particle.description;
                         model.healthEffects = particle.health;
                         model.sampleReferences = string.Join("\n", (particle.photos ?? new string[0]).Select(iso => "Fotografía de referencia · "
@@ -194,6 +195,7 @@ namespace Capstone2.Editor
                     model.description = model.displayName == "Polen"
                         ? "El polen transporta las células reproductoras masculinas de las plantas. La lista incluye polen sin identificar, de yagrumo y de pino; este modelo ilustra polen en general y no distingue esas especies."
                         : string.Join("\n\n", keys.Select(k => data.particles.Single(p => p.key == k).description));
+                    if (keys.Length == 1 && keys[0] == "nigrospora") model.displayName = "Nigrospora";
                     model.healthEffects = string.Join("\n\n", keys.Select(k => data.particles.Single(p => p.key == k).health));
                     model.sampleReferences = string.Join("\n", data.samples.Where(s => s.particles.Intersect(keys).Any())
                         .Select(s => s.id + " · " + DateTime.ParseExact(s.date, "yyyy-MM-dd", CultureInfo.InvariantCulture).ToString("dd/MM/yyyy")));

@@ -55,7 +55,7 @@ PrefabInstance:
     - target: {fileID: -7635826562936255635, guid: 644f12251c5c1e9479660fa4b2004d7d, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 6afe8ae4d22134d4db4bd1588a4be33c, type: 2}
+      objectReference: {fileID: 2100000, guid: 4336a4d2b21fb3340b9a199d22f44f71, type: 2}
     - target: {fileID: 919132149155446097, guid: 644f12251c5c1e9479660fa4b2004d7d, type: 3}
       propertyPath: m_Name
       value: Particula_Polen

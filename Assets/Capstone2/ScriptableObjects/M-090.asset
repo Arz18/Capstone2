@@ -18,8 +18,7 @@ MonoBehaviour:
   sampleDate: 9 de febrero de 2024
   listEntry: U24-02-09 Sal marina / Cristales de sal marina.
   category: Muestra de aire
-  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
-    Cristales de sal marina."
+  description: Cristales de sal marina.
   scientificSource: "S08 \xB7 Statement on the differential toxicity of particulate
     matter according to source or constituents (2022)\nhttps://www.gov.uk/government/publications/particulate-air-pollution-health-effects-of-exposure/statement-on-the-differential-toxicity-of-particulate-matter-according-to-source-or-constituents-2022"
   microscopyImage: {fileID: 0}
@@ -35,5 +34,5 @@ MonoBehaviour:
     documentados en la bibliograf\xEDa."
   credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
     del archivo original."
-  updatedDate: 2026-11-09
+  updatedDate: 2026-11-14
   originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U24-02-09 Sal marina.jpg"

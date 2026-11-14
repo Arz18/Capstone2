@@ -39,12 +39,16 @@ namespace Capstone2
         private Quaternion focusRotation;
         private bool returning;
         private bool shuttingDown;
+        private bool keepHorizontalOrientation;
 
         public void Initialize(MixedRealityExperience experience, ParticleModelEntry entry, Vector3 center,
             Vector3 forward, float angle, float height, float phase)
         {
             owner = experience;
             Entry = entry;
+            // El FBX del ácaro ya incluye la conversión de ejes que lo deja apoyado
+            // sobre sus patas. Su postura natural se conserva también al flotar.
+            keepHorizontalOrientation = entry.prefab.name == "base_basic_pbr";
             motionCenter = center;
             motionForward = forward;
             motionRight = Vector3.Cross(Vector3.up, forward).normalized;
@@ -52,7 +56,7 @@ namespace Capstone2
             float initialRadius = owner.orbitRadius * Random.Range(0.87f, 1.12f);
             floatingPosition = center + (motionForward * Mathf.Cos(initialAngle) + motionRight * Mathf.Sin(initialAngle)) * initialRadius
                 + Vector3.up * (height + Random.Range(-0.07f, 0.07f));
-            spinAxis = Random.onUnitSphere;
+            spinAxis = keepHorizontalOrientation ? Vector3.up : Random.onUnitSphere;
             targetSpinAxis = spinAxis;
             spinMultiplier = Random.Range(0.55f, 1.2f);
             ChooseDriftTarget();
@@ -60,7 +64,8 @@ namespace Capstone2
             var model = Instantiate(entry.prefab, transform);
             model.name = entry.displayName;
             model.transform.localPosition = Vector3.zero;
-            model.transform.localRotation = Quaternion.identity;
+            model.transform.localRotation = keepHorizontalOrientation
+                ? entry.prefab.transform.localRotation : Quaternion.identity;
             foreach (var collider in model.GetComponentsInChildren<Collider>(true)) collider.enabled = false;
             foreach (var body in model.GetComponentsInChildren<Rigidbody>(true))
             {
@@ -76,7 +81,8 @@ namespace Capstone2
             if (largest > 0.0001f) model.transform.localScale *= owner.floatingSize / largest;
             bounds = LocalBounds(model);
             model.transform.localPosition -= bounds.center;
-            if (bounds.size.y < Mathf.Min(bounds.size.x, bounds.size.z) && bounds.size.y < owner.floatingSize * 0.35f)
+            if (!keepHorizontalOrientation && bounds.size.y < Mathf.Min(bounds.size.x, bounds.size.z)
+                && bounds.size.y < owner.floatingSize * 0.35f)
             {
                 model.transform.Rotate(90f, 0f, 0f, Space.Self);
                 bounds = LocalBounds(model);
@@ -118,7 +124,8 @@ namespace Capstone2
 
             baseScale = 1f;
             transform.position = floatingPosition;
-            transform.rotation = Random.rotation;
+            transform.rotation = keepHorizontalOrientation
+                ? Quaternion.Euler(0f, Random.Range(0f, 360f), 0f) : Random.rotation;
         }
 
         public void Select()
@@ -151,6 +158,7 @@ namespace Capstone2
             Grab.enabled = false;
             grabCollider.enabled = false;
             BeginTransition();
+            if (keepHorizontalOrientation) focusRotation = Quaternion.Euler(0f, transform.eulerAngles.y, 0f);
         }
 
         internal void Shutdown()
@@ -215,6 +223,7 @@ namespace Capstone2
                 float t = Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(transitionTime / Mathf.Max(0.1f, owner.approachDuration)));
                 transform.position = Vector3.Lerp(transitionFrom, floatingPosition, t);
                 transform.localScale = Vector3.one * Mathf.Lerp(baseScale, 1f, t);
+                if (keepHorizontalOrientation) transform.rotation = Quaternion.Slerp(rotationFrom, focusRotation, t);
                 if (t >= 1f)
                 {
                     returning = false;
@@ -293,7 +302,7 @@ namespace Capstone2
                 if (clearance > bestClearance) { bestClearance = clearance; driftTarget = candidate; }
             }
             directionTimeLeft = Random.Range(6f, 13f);
-            targetSpinAxis = Random.onUnitSphere;
+            targetSpinAxis = keepHorizontalOrientation ? Vector3.up : Random.onUnitSphere;
         }
 
         private Bounds LocalBounds(GameObject model)

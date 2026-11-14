@@ -55,7 +55,7 @@ PrefabInstance:
     - target: {fileID: -7635826562936255635, guid: 044b7d0307104d146a31721ffa512a4d, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 6afe8ae4d22134d4db4bd1588a4be33c, type: 2}
+      objectReference: {fileID: 2100000, guid: 4b620e1b17db0a040be51db1705b1cc8, type: 2}
     - target: {fileID: 919132149155446097, guid: 044b7d0307104d146a31721ffa512a4d, type: 3}
       propertyPath: m_Name
       value: Particula_Stemphilium

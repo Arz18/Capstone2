@@ -18,8 +18,7 @@ MonoBehaviour:
   sampleDate: 14 de diciembre de 2023
   listEntry: U23-12-14 Caguas cadenas de Aspergillus / Cadenas de Aspergillus
   category: Muestra de aire
-  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
-    Aspergillus."
+  description: Cadenas de Aspergillus
   scientificSource: "S02 \xB7 Allergen detection from 11 fungal species before and
     after germination (2003)\nhttps://pubmed.ncbi.nlm.nih.gov/12589346/"
   microscopyImage: {fileID: 0}
@@ -35,6 +34,6 @@ MonoBehaviour:
     documentados en la bibliograf\xEDa."
   credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
     del archivo original."
-  updatedDate: 2026-11-09
+  updatedDate: 2026-11-14
   originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U23-12-14 Caguas cadenas
     de Aspergillus.jpg"

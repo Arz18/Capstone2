@@ -20,8 +20,8 @@ MonoBehaviour:
     un arbol nativo de Puerto Rico, conocido por su distintiva hoja arriba verde
     y abajo plateada.
   category: Muestra de aire
-  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
-    Polen de Cecropia (yagrumo)."
+  description: Contiene granos de polenes de yagrumo hembra, un arbol nativo de Puerto
+    Rico, conocido por su distintiva hoja arriba verde y abajo plateada.
   scientificSource: "S09 \xB7 Evaluation of the allergenic capacity of three pollen
     grains in a tropical region (Medell\xEDn, Colombia) (2025)\nhttps://pubmed.ncbi.nlm.nih.gov/41037689/"
   microscopyImage: {fileID: 0}
@@ -38,5 +38,5 @@ MonoBehaviour:
     documentados en la bibliograf\xEDa."
   credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
     del archivo original."
-  updatedDate: 2026-11-09
+  updatedDate: 2026-11-14
   originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U24-01-30 Cecropiia.jpg"

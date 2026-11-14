@@ -18,8 +18,7 @@ MonoBehaviour:
   sampleDate: 25 de enero de 2024
   listEntry: U24-01-25 Caguas / Esporas de Hongos, Cristales de Sal Marina.
   category: Muestra de aire
-  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
-    Esporas de hongos, Cristales de sal marina."
+  description: Esporas de Hongos, Cristales de Sal Marina.
   scientificSource: "S12 \xB7 Characterizing environmental asthma triggers and healthcare
     use patterns in Puerto Rico (2020)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8225466/\n\nS08
     \xB7 Statement on the differential toxicity of particulate matter according to
@@ -38,5 +37,5 @@ MonoBehaviour:
     documentados en la bibliograf\xEDa."
   credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
     del archivo original."
-  updatedDate: 2026-11-09
+  updatedDate: 2026-11-14
   originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U24-01-25 Caguas.jpg"

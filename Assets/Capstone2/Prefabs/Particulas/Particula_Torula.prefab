@@ -55,7 +55,7 @@ PrefabInstance:
     - target: {fileID: -7635826562936255635, guid: 9b12d2d4243bb024f97d54df42394253, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 6afe8ae4d22134d4db4bd1588a4be33c, type: 2}
+      objectReference: {fileID: 2100000, guid: 49e361e6ff00b46418159314ff054c23, type: 2}
     - target: {fileID: 919132149155446097, guid: 9b12d2d4243bb024f97d54df42394253, type: 3}
       propertyPath: m_Name
       value: Particula_Torula

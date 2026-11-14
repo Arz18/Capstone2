@@ -20,8 +20,8 @@ MonoBehaviour:
   listEntry: U24-02-15 Caguas / Muesta ejemplar donde se muestran ejemplos de como
     identificar esporas de hongo, Polvo del Sahara, Polen, hollin.
   category: Muestra de aire
-  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
-    Esporas de hongos, Polvo del Sahara, Polen sin identificar, Holl\xEDn."
+  description: Muesta ejemplar donde se muestran ejemplos de como identificar esporas
+    de hongo, Polvo del Sahara, Polen, hollin.
   scientificSource: "S12 \xB7 Characterizing environmental asthma triggers and healthcare
     use patterns in Puerto Rico (2020)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8225466/\n\nS05
     \xB7 African dust clouds are associated with increased paediatric asthma accident
@@ -44,5 +44,5 @@ MonoBehaviour:
     documentados en la bibliograf\xEDa."
   credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
     del archivo original."
-  updatedDate: 2026-11-09
+  updatedDate: 2026-11-14
   originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U24-02-15 Caguas.jpg"

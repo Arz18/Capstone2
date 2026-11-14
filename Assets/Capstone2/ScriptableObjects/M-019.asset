@@ -19,8 +19,8 @@ MonoBehaviour:
   listEntry: U23-11-29 Caguas cadenas de aspen / Contiene un conjunto de Aspergillus
     y Penicillium tambien conocido y abreviado en las ciencias como cadena de Asp/pen.
   category: Muestra de aire
-  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
-    Aspergillus, Penicillium."
+  description: Contiene un conjunto de Aspergillus y Penicillium tambien conocido
+    y abreviado en las ciencias como cadena de Asp/pen.
   scientificSource: "S02 \xB7 Allergen detection from 11 fungal species before and
     after germination (2003)\nhttps://pubmed.ncbi.nlm.nih.gov/12589346/"
   microscopyImage: {fileID: 0}
@@ -36,6 +36,6 @@ MonoBehaviour:
     documentados en la bibliograf\xEDa."
   credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
     del archivo original."
-  updatedDate: 2026-11-09
+  updatedDate: 2026-11-14
   originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U23-11-29 Caguas cadenas
     de aspen.jpg"

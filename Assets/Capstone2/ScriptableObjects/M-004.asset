@@ -18,8 +18,7 @@ MonoBehaviour:
   sampleDate: 5 de noviembre de 2023
   listEntry: U23-11-05 Torula Grande / Torula Grande
   category: Muestra de aire
-  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
-    Torula."
+  description: Torula Grande
   scientificSource: "S03 \xB7 Fungi and allergic lower respiratory tract diseases
     (2012)\nhttps://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Fungi-and-allergic-lower-resp-tract-dis-2012.pdf"
   microscopyImage: {fileID: 0}
@@ -35,5 +34,5 @@ MonoBehaviour:
     documentados en la bibliograf\xEDa."
   credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
     del archivo original."
-  updatedDate: 2026-11-09
+  updatedDate: 2026-11-14
   originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U23-11-05 Torula grande.jpg"

@@ -89,8 +89,7 @@ namespace Capstone2.Editor
             var sign = CanvasAt(chamber.transform, "Rótulo de la cámara AR", new Vector2(1900, 300), 0.002f);
             sign.localPosition = new Vector3(0, 3.65f, -2.8f);
             var signPanel = Panel(sign, "Rótulo azul");
-            Label(signPanel, "ChamberTitle", ChamberName, 35, 25, 1830, 130, 76, TextAnchor.MiddleCenter);
-            Label(signPanel, "ChamberSubtitle", "03   /   EXPLORA LAS PARTÍCULAS EN TU HABITACIÓN", 35, 172, 1830, 85, 37, TextAnchor.MiddleCenter);
+            Label(signPanel, "ChamberTitle", "CÁMARA DE REALIDAD AUMENTADA", 35, 60, 1830, 180, 76, TextAnchor.MiddleCenter);
 
             var contents = new GameObject("Contenido AR").transform;
             contents.SetParent(systems.transform, false);
@@ -141,9 +140,11 @@ namespace Capstone2.Editor
             var welcome = GameObject.Find("Bienvenida e instrucciones");
             if (welcome == null) return;
             var label = welcome.GetComponentsInChildren<Text>(true).FirstOrDefault(text => text.name == "Instructions");
-            if (label != null && !label.text.Contains("realidad aumentada"))
+            if (label != null)
             {
-                label.text += "\n\nRealidad aumentada: entra al cuarto contiguo, busca la cámara azul y activa el pedestal.";
+                int previous = label.text.IndexOf("Realidad aumentada:", StringComparison.OrdinalIgnoreCase);
+                if (previous >= 0) label.text = label.text.Substring(0, previous).TrimEnd();
+                label.text += "\n\n" + LaboratoryContentRevisions.ARDirections;
                 label.resizeTextForBestFit = true;
                 label.resizeTextMinSize = 18;
                 label.resizeTextMaxSize = label.fontSize;

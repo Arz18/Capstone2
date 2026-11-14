@@ -18,8 +18,7 @@ MonoBehaviour:
   sampleDate: 29 de noviembre de 2023
   listEntry: U23-11-29 Caguas polen / Particula de Polen.
   category: Muestra de aire
-  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
-    Polen sin identificar."
+  description: Particula de Polen.
   scientificSource: "S13 \xB7 Pollen exposure and hospitalization due to asthma exacerbations:
     daily time series in a European city (2017)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5643363/"
   microscopyImage: {fileID: 0}
@@ -35,5 +34,5 @@ MonoBehaviour:
     documentados en la bibliograf\xEDa."
   credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
     del archivo original."
-  updatedDate: 2026-11-09
+  updatedDate: 2026-11-14
   originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U23-11-29 Caguas polen.jpg"

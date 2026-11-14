@@ -55,7 +55,7 @@ PrefabInstance:
     - target: {fileID: -7635826562936255635, guid: 93a63e61844780a44ad689e2513c8989, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 6afe8ae4d22134d4db4bd1588a4be33c, type: 2}
+      objectReference: {fileID: 2100000, guid: 9a48f440163c76a49b6896e664431a11, type: 2}
     - target: {fileID: 919132149155446097, guid: 93a63e61844780a44ad689e2513c8989, type: 3}
       propertyPath: m_Name
       value: Particula_Curvularia

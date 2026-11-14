@@ -18,10 +18,17 @@ MonoBehaviour:
   sampleDate: 14 de noviembre de 2023
   listEntry: U23-11-14 Espora Espinosa / Contiene hollin y una espora espinosa.
   category: Muestra de aire
-  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
-    Holl\xEDn, Espora espinosa."
+  description: Contiene hollin y una espora espinosa.
   scientificSource: "S04 \xB7 Acute effects of black carbon and PM\u2082.\u2085 on
-    children asthma admissions: a time-series study in a Chinese city (2014)\nhttps://pubmed.ncbi.nlm.nih.gov/24631605/"
+    children asthma admissions: a time-series study in a Chinese city (2014)\nhttps://pubmed.ncbi.nlm.nih.gov/24631605/\n\nS30
+    \xB7 Electron microscopy of the uredinial and telial stages of the rust fungus,
+    Puccinia imperatae (2023)\nhttps://pubmed.ncbi.nlm.nih.gov/36753798/\n\nS31 \xB7
+    Spines vs. microspines: an overview of the sculpture exine in selected basal
+    and derived Asteraceae with focus on Asteroideae (2017)\nhttps://pubmed.ncbi.nlm.nih.gov/28534179/\n\nS01
+    \xB7 Sensitization to Airborne Ascospores, Basidiospores, and Fungal Fragments
+    in Allergic Rhinitis and Asthmatic Subjects in San Juan, Puerto Rico (2011)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3068563/\n\nS13
+    \xB7 Pollen exposure and hospitalization due to asthma exacerbations: daily time
+    series in a European city (2017)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5643363/"
   microscopyImage: {fileID: 0}
   imageResourcePath: Capstone2Photos/UM-014
   originalImageAspectRatio: 1.5036764
@@ -36,5 +43,5 @@ MonoBehaviour:
     pendiente de confirmar."
   credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
     del archivo original."
-  updatedDate: 2026-11-09
+  updatedDate: 2026-11-14
   originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U23-11-14 Espora Espinosa.jpg"

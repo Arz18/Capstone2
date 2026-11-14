@@ -19,8 +19,8 @@ MonoBehaviour:
   listEntry: U23-11-06 Caguas 600 am / Tomada en Caguas contiene altos niveles de
     esporas de hongo, ascosporas y basidioesporas.
   category: Muestra de aire
-  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
-    Esporas de hongos, Ascosporas, Basidioesporas."
+  description: Tomada en Caguas contiene altos niveles de esporas de hongo, ascosporas
+    y basidioesporas.
   scientificSource: "S12 \xB7 Characterizing environmental asthma triggers and healthcare
     use patterns in Puerto Rico (2020)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8225466/\n\nS01
     \xB7 Sensitization to Airborne Ascospores, Basidiospores, and Fungal Fragments
@@ -38,6 +38,6 @@ MonoBehaviour:
     documentados en la bibliograf\xEDa."
   credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
     del archivo original."
-  updatedDate: 2026-11-09
+  updatedDate: 2026-11-14
   originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U23-11-06 Caguas 600
     am.jpg"

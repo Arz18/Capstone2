@@ -18,8 +18,7 @@ MonoBehaviour:
   sampleDate: 8 de noviembre de 2023
   listEntry: U23-11-08 Caguas / Ascosporas, basidioesporas
   category: Muestra de aire
-  description: "Composici\xF3n indicada en la lista proporcionada por el usuario:
-    Ascosporas, Basidioesporas."
+  description: Ascosporas, basidioesporas
   scientificSource: "S01 \xB7 Sensitization to Airborne Ascospores, Basidiospores,
     and Fungal Fragments in Allergic Rhinitis and Asthmatic Subjects in San Juan,
     Puerto Rico (2011)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3068563/"
@@ -36,5 +35,5 @@ MonoBehaviour:
     documentados en la bibliograf\xEDa."
   credits: "Identificaci\xF3n: lista.txt del usuario. Fecha extra\xEDda del nombre
     del archivo original."
-  updatedDate: 2026-11-09
+  updatedDate: 2026-11-14
   originalImageFile: "Assets/Imagenes Microscopio Bola\xF1os/U23-11-08 Caguas.jpg"

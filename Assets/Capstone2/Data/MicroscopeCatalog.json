@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-11-09",
+  "reviewedOn": "2026-11-14",
   "identificationSource": "lista.txt proporcionada por el usuario",
   "sources": [
     {
@@ -132,8 +132,8 @@
       "id": "S19",
       "title": "A Brief Survey of Fungi as Allergen in Respiratory Allergic Patients by Intradermal Skin Sensitivity Test in Terai Area (J Appl Biol Biotechnol 1(3):21-23)",
       "year": "2013",
-      "url": "https://www.jabonline.in/admin/php/uploads/12_pdf.pdf",
-      "use": "Prueba intradérmica en pacientes con alergia respiratoria en India: 8 % reaccionó a Nigrospora; estudio pequeño y regional."
+      "url": "https://jabonline.in/abstract.php?article_id=12",
+      "use": "Prueba intradérmica en pacientes con alergia respiratoria en India: una minoría reaccionó a Nigrospora; evidencia de sensibilización en un estudio pequeño y regional."
     },
     {
       "id": "S20",
@@ -160,7 +160,7 @@
       "id": "S23",
       "title": "EMLab P&K (Eurofins) Fungal Library: Spegazzinia",
       "year": "2026",
-      "url": "https://eurofinsus.com/environment-testing/built-environment/technical-support/fungal-library/spegazzinia-sp",
+      "url": "https://www.eurofins.com/en-us/environment-testing/built-environment-testing/resources/fungal-library/spegazzinia-sp/",
       "use": "Referencia de laboratorio ambiental: hábitat; alergenicidad no estudiada."
     },
     {
@@ -190,6 +190,48 @@
       "year": "2004",
       "url": "https://prhsj.rcm.upr.edu/index.php/prhsj/article/download/419/307",
       "use": "Revisión puertorriqueña: Dermatophagoides pteronyssinus y Blomia tropicalis entre los ácaros más comunes en Puerto Rico."
+    },
+    {
+      "id": "S28",
+      "title": "Analysis of Trichosporon isolates obtained from the houses of patients with summer-type hypersensitivity pneumonitis",
+      "year": "2004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15583267/",
+      "use": "Estudio de aislamientos de viviendas de pacientes: ejemplo de efectos respiratorios por artroconidias de Trichosporon; no identifica el organismo de la muestra del proyecto."
+    },
+    {
+      "id": "S29",
+      "title": "Novel primers improve species delimitation in Cercospora",
+      "year": "2018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6317581/",
+      "use": "Investigación taxonómica y descripciones de conidios de Cercospora; no demuestra efectos clínicos humanos."
+    },
+    {
+      "id": "S30",
+      "title": "Electron microscopy of the uredinial and telial stages of the rust fungus, Puccinia imperatae",
+      "year": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36753798/",
+      "use": "La microscopía electrónica documenta urediniosporas con espinas; ejemplo comparativo, no identificación de M-014."
+    },
+    {
+      "id": "S31",
+      "title": "Spines vs. microspines: an overview of the sculpture exine in selected basal and derived Asteraceae with focus on Asteroideae",
+      "year": "2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28534179/",
+      "use": "Estudio de ornamentación espinosa del polen de Asteraceae; muestra que las espinas no distinguen por sí solas una espora fúngica de un grano de polen."
+    },
+    {
+      "id": "S32",
+      "title": "House dust mite allergens on different types of mattresses",
+      "year": "1991",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1863898/",
+      "use": "Estudio de polvo de colchones en uso que documenta acumulación de alérgenos de ácaros en camas."
+    },
+    {
+      "id": "S33",
+      "title": "Colección de imágenes de aire de Puerto Rico proporcionada por el Dr. Benjamín Bolaños: Spegazzinia, 07/11/2023",
+      "year": "2023",
+      "url": "",
+      "use": "Registro de procedencia de la muestra del proyecto; su presencia en la colección no es evidencia de alergenicidad ni un estudio clínico."
     }
   ],
   "particles": [
@@ -223,11 +265,11 @@
     {
       "key": "ascospores",
       "name": "Ascosporas",
-      "health": "Las ascosporas pueden contener alérgenos reconocidos por personas con rinitis alérgica o asma.",
+      "health": "En un estudio de San Juan, con participación del Dr. Bolaños, se detectó reconocimiento por IgE de ascosporas del aire en personas con alergias respiratorias. Su inhalación podría contribuir a rinitis o a síntomas de asma en personas sensibilizadas.\n\nEl estudio demuestra sensibilización, no que todas las ascosporas causen síntomas. El efecto depende del hongo, de la exposición y de la sensibilidad de cada persona.",
       "sources": [
         "S01"
       ],
-      "description": "Esporas sexuales de hongos ascomicetos; la lista no determina una especie para todas ellas."
+      "description": "Esporas sexuales de los hongos del grupo Ascomycota. Se forman dentro de estructuras microscópicas llamadas ascas y pueden liberarse desde hongos que crecen en hojas, madera o materia orgánica. Las que llegan al aire varían en tamaño, color y número de células; el nombre ascosporas agrupa muchos organismos y no designa una sola especie."
     },
     {
       "key": "basidiospores",
@@ -259,9 +301,14 @@
     {
       "key": "spiny",
       "name": "Espora espinosa",
-      "health": "La forma espinosa no permite atribuir un efecto específico en la salud sin identificar primero el organismo.",
-      "sources": [],
-      "description": "Espora con superficie espinosa; esta descripción indica una forma, no una especie."
+      "health": "Algunas esporas fúngicas y algunos pólenes contienen alérgenos que pueden desencadenar rinitis o síntomas de asma en personas sensibilizadas. Es una posibilidad general, no un efecto demostrado para esta partícula sin identificar.\n\nLa fotografía M-014 no permite asignar a esta partícula los efectos de Puccinia, de una planta ni de otro organismo concreto. Tampoco demuestra que sea tóxica o infecciosa.",
+      "sources": [
+        "S30",
+        "S31",
+        "S01",
+        "S13"
+      ],
+      "description": "Partícula del aire con ornamentación espinosa, conservada como espora espinosa en la muestra M-014. Ese aspecto también aparece en urediniosporas de ciertas royas, como Puccinia, y en polen de Asteraceae. Son ejemplos para comparar, no una identificación de esta muestra. Para distinguirlos se necesitan medidas de tamaño, aperturas, pared y otros rasgos microscópicos."
     },
     {
       "key": "aspergillus",
@@ -356,31 +403,35 @@
     {
       "key": "diatripella",
       "name": "Diatripella (nombre por confirmar)",
-      "health": "No se encontró evidencia clínica específica suficiente para atribuir efectos en la salud a la partícula rotulada Diatripella.",
-      "sources": [],
+      "health": "Aunque no existe evidencia científica específica suficiente para esta partícula rotulada Diatripella, estas esporas podrían desencadenar síntomas de asma o reacciones alérgicas en personas sensibles. Esta posibilidad se basa en la evidencia general sobre ascosporas y no confirma un efecto clínico propio de la muestra M-106.",
+      "sources": [
+        "S01"
+      ],
       "description": "Ascosporas de un hongo ascomiceto, según la lista; confirmar si el nombre corresponde al género Diatrypella."
     },
     {
       "key": "alternaria",
       "name": "Alternaria",
       "health": "Alternaria alternata es un aeroalérgeno potente. Su alérgeno principal, Alt a 1, marca la sensibilización y se asocia con mayor riesgo de asma.",
-      "description": "Hongo muy común en el suelo, en restos de plantas y en el aire. Sus conidios son pardos, de varias células y con forma de pera alargada terminada en un pico; suelen formar cadenas.",
+      "description": "Hongo común en el suelo, en restos de plantas y en el aire. Sus conidios tienen varias células y forma de pera alargada terminada en un pico; suelen formar cadenas. El modelo educativo presenta una coloración marrón clara para apreciar su forma y sus divisiones.",
       "sources": [
         "S14",
         "S15"
       ],
       "photos": [
         "2023-12-30",
+        "2024-02-06",
         "2024-02-17"
       ]
     },
     {
       "key": "arthroconidia",
       "name": "Arthroconidias",
-      "health": "Sin identificar el organismo que las produjo no se puede atribuir un efecto específico en la salud.",
-      "description": "Esporas que se forman cuando una hifa se fragmenta en segmentos. El término describe una forma de reproducción, no un género; en la fotografía de referencia se ven negras.",
+      "health": "Las artroconidias son esporas de diversos hongos. Su efecto respiratorio depende del organismo que las produce y de la sensibilidad de la persona; la ausencia de una identificación de género no equivale a ausencia de riesgo.\n\nUn ejemplo documentado es la neumonitis por hipersensibilidad asociada con la inhalación repetida de artroconidias de Trichosporon en viviendas de pacientes. Este hallazgo no demuestra que la muestra del proyecto contenga Trichosporon ni permite atribuirle esa enfermedad.",
+      "description": "Esporas que se forman cuando una hifa se fragmenta en segmentos. El término describe una forma de reproducción, no un género. El modelo conserva su acabado original claro, de tono beige, para observar los segmentos y sus uniones; ese acabado no establece por sí solo la identidad del organismo.",
       "sources": [
-        "S17"
+        "S17",
+        "S28"
       ],
       "photos": [
         "2023-11-10"
@@ -388,12 +439,11 @@
     },
     {
       "key": "cercospora_puccinia",
-      "name": "Cercospora o Puccinia",
-      "health": "Las esporas de las royas, grupo que incluye Puccinia, se han asociado con alergias tipo I (rinitis y asma).\n\nPara Cercospora no hay estudios sobre efectos en la salud.",
-      "description": "Las colecciones de Cercospora y de Puccinia produjeron el mismo modelo; falta confirmar a cuál corresponde. Cercospora causa manchas en las hojas; Puccinia es un hongo de la roya de las plantas. Ambos dispersan sus esporas por el viento.",
+      "name": "Cercospora",
+      "health": "En la bibliografía revisada para este catálogo no se encontró evidencia clínica suficiente para establecer la alergenicidad respiratoria específica de Cercospora. Esto expresa una limitación de la evidencia, no demuestra que carezca de posibles efectos en personas sensibles.\n\nCercospora incluye hongos que causan enfermedades de plantas; esa actividad no demuestra infección humana ni permite atribuirle los efectos alergénicos de Puccinia, que es otro género.",
+      "description": "Hongo asociado principalmente con plantas, donde numerosas especies causan manchas en las hojas. Produce conidios alargados y estrechos, a menudo con varios septos transversales; pueden ser rectos o ligeramente curvos y dispersarse desde el material vegetal. La identificación de la partícula del proyecto corresponde a Cercospora.",
       "sources": [
-        "S21",
-        "S22"
+        "S29"
       ],
       "photos": [
         "2024-02-12",
@@ -403,7 +453,7 @@
     {
       "key": "nigrospora",
       "name": "Nigrospora",
-      "health": "Se reporta como causante de alergias tipo I (rinitis y asma). En un estudio en India, el 8 % de los pacientes con alergia respiratoria reaccionó a su extracto.",
+      "health": "En un estudio de pacientes con alergia respiratoria en India se observó respuesta cutánea a extractos de Nigrospora en una minoría de los participantes. El resultado es compatible con sensibilización; no prueba que toda persona expuesta presente síntomas ni permite estimar el riesgo de esta muestra. Es un estudio pequeño y regional.",
       "description": "Hongo de restos vegetales y del suelo, abundante en climas cálidos. Su espora es grande, redonda y casi negra, fácil de reconocer en las trampas de esporas.",
       "sources": [
         "S20",
@@ -416,10 +466,11 @@
     {
       "key": "spegazzinia",
       "name": "Spegazzinia",
-      "health": "No hay estudios sobre su alergenicidad ni sobre sus efectos en la salud.",
+      "health": "La alergenicidad y los efectos específicos de Spegazzinia en la salud no cuentan con estudios suficientes en las fuentes consultadas. Sus esporas se han encontrado en el aire de Puerto Rico, según la colección de muestras del proyecto proporcionada por el Dr. Bolaños. Esa presencia no demuestra que causen alergia.",
       "description": "Hongo del suelo y de árboles y plantas. Sus esporas tienen una forma lobulada y ornamentada muy característica.",
       "sources": [
-        "S23"
+        "S23",
+        "S33"
       ],
       "photos": [
         "2023-11-07"
@@ -455,19 +506,12 @@
       "key": "mite",
       "name": "Ácaro",
       "health": "Los ácaros del polvo son una causa importante de rinitis y asma alérgicas durante todo el año.\n\nEn Puerto Rico, Dermatophagoides pteronyssinus y Blomia tropicalis están entre los ácaros más comunes.",
-      "description": "Arácnido microscópico. Los ácaros del polvo viven en colchones, alfombras y muebles, y sus alérgenos se dispersan en el aire con el polvo. Falta confirmar el tipo de ácaro que representa este modelo.",
+      "description": "Arácnido microscópico representativo de los ácaros del polvo doméstico. Puede encontrarse en espacios cotidianos como camas, colchones, almohadas, sábanas, alfombras y muebles donde se acumula polvo. Sus restos y partículas fecales pueden mezclarse con ese polvo y transportar alérgenos; el modelo no identifica una especie concreta.",
       "sources": [
         "S26",
-        "S27"
+        "S27",
+        "S32"
       ],
-      "photos": []
-    },
-    {
-      "key": "unidentified002",
-      "name": "Muestra 002",
-      "health": "",
-      "description": "Modelo sin identificar: falta confirmar qué partícula representa.",
-      "sources": [],
       "photos": []
     }
   ],
@@ -858,7 +902,7 @@
     },
     {
       "listPosition": 31,
-      "health": "No se encontró evidencia clínica específica suficiente para atribuir efectos en la salud a la partícula rotulada Diatripella.",
+      "health": "Aunque no existe evidencia científica específica suficiente para esta partícula rotulada Diatripella, estas esporas podrían desencadenar síntomas de asma o reacciones alérgicas en personas sensibles. Esta posibilidad se basa en la evidencia general sobre ascosporas y no confirma un efecto clínico propio de la muestra M-106.",
       "fileName": "U24-02-22 Diatripella.jpg",
       "particles": [
         "diatripella"
@@ -867,6 +911,54 @@
       "date": "2024-02-22",
       "listEntry": "U24-02-22 Diatripella / Esporas del hongo ascomiceto.",
       "description": "Esporas del hongo ascomiceto."
+    },
+    {
+      "listPosition": 32,
+      "health": "Alternaria contiene alérgenos que pueden desencadenar rinitis y síntomas de asma en personas sensibilizadas; una fotografía no determina el riesgo individual.",
+      "fileName": "23-12-30 Alternaria.jpg",
+      "particles": [
+        "alternaria"
+      ],
+      "id": "M-044",
+      "date": "2023-12-30",
+      "listEntry": "23-12-30 Alternaria / Alternaria.",
+      "description": "Alternaria, según la identificación del archivo original proporcionado para el proyecto."
+    },
+    {
+      "listPosition": 33,
+      "health": "Alternaria contiene alérgenos que pueden desencadenar rinitis y síntomas de asma en personas sensibilizadas; una fotografía no determina el riesgo individual.",
+      "fileName": "24-02-06 Caguas Alternarias.jpg",
+      "particles": [
+        "alternaria"
+      ],
+      "id": "M-081",
+      "date": "2024-02-06",
+      "listEntry": "24-02-06 Caguas Alternarias / Alternaria.",
+      "description": "Alternaria, según la identificación del archivo original proporcionado para el proyecto."
+    },
+    {
+      "listPosition": 34,
+      "health": "Alternaria contiene alérgenos que pueden desencadenar rinitis y síntomas de asma en personas sensibilizadas; una fotografía no determina el riesgo individual.",
+      "fileName": "24-02-17 alternaria inmundura.jpg",
+      "particles": [
+        "alternaria"
+      ],
+      "id": "M-102",
+      "date": "2024-02-17",
+      "listEntry": "24-02-17 alternaria inmundura / Alternaria.",
+      "description": "Alternaria, según la identificación del archivo original proporcionado para el proyecto; no se asigna una especie."
+    },
+    {
+      "listPosition": 35,
+      "health": "Se ha documentado reactividad alérgica a extractos de Nigrospora en algunos pacientes con alergia respiratoria. Esto indica posible sensibilización y no prueba un efecto clínico en toda persona expuesta.",
+      "fileName": "24-02-09 Nigrosporas raros.jpg",
+      "particles": [
+        "nigrospora"
+      ],
+      "id": "M-089",
+      "date": "2024-02-09",
+      "listEntry": "24-02-09 Nigrosporas raros / Nigrospora.",
+      "description": "Nigrospora, según la identificación del archivo original proporcionado para el proyecto."
     }
   ]
 }

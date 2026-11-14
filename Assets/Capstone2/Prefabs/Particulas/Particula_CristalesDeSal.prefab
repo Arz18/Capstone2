@@ -55,7 +55,11 @@ PrefabInstance:
     - target: {fileID: -7635826562936255635, guid: 67509ac0ff602b44397c129317d87965, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 6afe8ae4d22134d4db4bd1588a4be33c, type: 2}
+      objectReference: {fileID: 2100000, guid: d477666d249d4624997988cbd17b7993, type: 2}
+    - target: {fileID: -6400281290468069383, guid: 67509ac0ff602b44397c129317d87965, type: 3}
+      propertyPath: m_Mesh
+      value:
+      objectReference: {fileID: 4300000, guid: 2b4ec2c389d83bb419a2594c045f1598, type: 2}
     - target: {fileID: 919132149155446097, guid: 67509ac0ff602b44397c129317d87965, type: 3}
       propertyPath: m_Name
       value: Particula_CristalesDeSal

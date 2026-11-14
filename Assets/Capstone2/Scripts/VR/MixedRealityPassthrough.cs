@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.Rendering.Universal;
 using UnityEngine.XR.OpenXR;
 
 namespace Capstone2
@@ -14,8 +13,7 @@ namespace Capstone2
         private CameraClearFlags originalClearFlags;
         private Color originalBackground;
         private bool originalHdr;
-        private UniversalAdditionalCameraData additionalCamera;
-        private bool originalPostProcessing;
+        private bool postProcessingAcquired;
         private CapstonePassthroughFeature feature;
         private bool running;
 
@@ -58,12 +56,7 @@ namespace Capstone2
             originalClearFlags = camera.clearFlags;
             originalBackground = camera.backgroundColor;
             originalHdr = camera.allowHDR;
-            additionalCamera = camera.GetComponent<UniversalAdditionalCameraData>();
-            if (additionalCamera != null)
-            {
-                originalPostProcessing = additionalCamera.renderPostProcessing;
-                additionalCamera.renderPostProcessing = false;
-            }
+            postProcessingAcquired = CameraPostProcessingSuppression.Acquire(camera, this);
             camera.clearFlags = CameraClearFlags.SolidColor;
             camera.backgroundColor = Color.clear;
             camera.allowHDR = false;
@@ -80,10 +73,10 @@ namespace Capstone2
                 activeCamera.clearFlags = originalClearFlags;
                 activeCamera.backgroundColor = originalBackground;
                 activeCamera.allowHDR = originalHdr;
-                if (additionalCamera != null) additionalCamera.renderPostProcessing = originalPostProcessing;
             }
+            if (postProcessingAcquired) CameraPostProcessingSuppression.Release(activeCamera, this);
+            postProcessingAcquired = false;
             activeCamera = null;
-            additionalCamera = null;
             running = false;
             IsSimulated = false;
         }
