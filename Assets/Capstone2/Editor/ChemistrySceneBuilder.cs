@@ -14,7 +14,7 @@ namespace Capstone2.Editor
 {
     public static class ChemistrySceneBuilder
     {
-        public const string ScenePath = "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity";
+        public const string ScenePath = "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity";
         private const string PackScene = "Assets/Scenes/SampleScene.unity";
 
         [MenuItem("Capstone 2/Crear escena Chemistry Lab")]

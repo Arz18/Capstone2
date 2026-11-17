@@ -1,6 +1,6 @@
 {
   "utc": "2026-10-31T22:58:39.9199275Z",
-  "scene": "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity",
+  "scene": "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity",
   "passed": 35,
   "checks": {
     "left_stick_walks_forward": true,

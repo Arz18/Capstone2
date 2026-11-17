@@ -1,6 +1,6 @@
 # Laboratorio Chemistry Lab de Capstone2
 
-Escena: `Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity`.
+Escena: `Assets/Capstone2/Scenes/Capstone2- Main Scene.unity`.
 
 La escena reutiliza la demostración URP del Chemistry Lab Environment Pack, importada en `Assets/Scenes/SampleScene.unity`. Se revisó el README de tres páginas en `Assets/Chemistry Lab Environment Pack/Documentation/Read Me.pdf`. El prefab `Chemistry Environment Base` contiene la estructura y ventanas; el montaje completo de muebles, luces, volumen de postprocesado, reflection probe y cuatro mapas de luz procede de la escena de demostración.
 
