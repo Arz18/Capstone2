@@ -43,7 +43,7 @@ namespace Capstone2.Editor
             if (EditorApplication.isPlaying || EditorApplication.isCompiling)
                 throw new InvalidOperationException("Detén Play Mode y espera la compilación antes de probar realidad mixta.");
             if (UnityEngine.SceneManagement.SceneManager.GetActiveScene().path != ChemistrySceneBuilder.ScenePath)
-                throw new InvalidOperationException("Abre CapstoneVR_ChemistryLab con la cámara AR configurada.");
+                throw new InvalidOperationException("Abre Capstone2- Main Scene con la cámara AR configurada.");
             if (UnityEngine.Object.FindFirstObjectByType<MixedRealityExperience>() == null)
                 throw new InvalidOperationException("Configura la cámara de realidad aumentada antes de probarla.");
             SessionState.SetBool(Pending, true);

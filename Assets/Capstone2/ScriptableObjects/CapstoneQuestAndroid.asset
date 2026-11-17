@@ -21,7 +21,7 @@ MonoBehaviour:
   m_OverrideGlobalSceneList: 1
   m_Scenes:
   - m_enabled: 1
-    m_path: Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity
+    m_path: Assets/Capstone2/Scenes/Capstone2- Main Scene.unity
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:
     m_Settings: []

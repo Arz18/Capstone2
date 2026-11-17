@@ -91,7 +91,7 @@ namespace Capstone2.Editor
             AssetDatabase.SaveAssetIfDirty(repository);
 
             var active = SceneManager.GetActiveScene();
-            foreach (var path in new[] { "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity", "Assets/Capstone2/Scenes/CapstoneVR_Prototype.unity" })
+            foreach (var path in new[] { "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity", "Assets/Capstone2/Scenes/CapstoneVR_Prototype.unity" })
             {
                 var scene = SceneManager.GetSceneByPath(path);
                 bool opened = !scene.IsValid() || !scene.isLoaded;

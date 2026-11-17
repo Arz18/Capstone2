@@ -1,6 +1,6 @@
 # Cámara de realidad aumentada
 
-El módulo está integrado en `Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity`. La cámara azul **Camara Realidad Aumentada** ocupa el cuarto que estaba vacío, con centro en `(-12, 0.24, 10)` y entrada desde el sur. El marcador **Acceso a realidad aumentada** está en `(-12, 0.24, 6.7)`. La carcasa reutiliza la cámara azul del laboratorio y contiene un pedestal con el botón **INICIAR AR**.
+El módulo está integrado en `Assets/Capstone2/Scenes/Capstone2- Main Scene.unity`. La cámara azul **Camara Realidad Aumentada** ocupa el cuarto que estaba vacío, con centro en `(-12, 0.24, 10)` y entrada desde el sur. El marcador **Acceso a realidad aumentada** está en `(-12, 0.24, 6.7)`. La carcasa reutiliza la cámara azul del laboratorio y contiene un pedestal con el botón **INICIAR AR**.
 
 ## Uso con controles Quest
 
@@ -53,7 +53,7 @@ En el **Editor no hay cámara física de la habitación**. `MixedRealityPassthro
 
 ## Configuración y verificación
 
-Con `CapstoneVR_ChemistryLab` abierta y fuera de Play Mode:
+Con `Capstone2- Main Scene` abierta y fuera de Play Mode:
 
 1. Si falta la configuración base de la plataforma, ejecuta **Capstone 2 → Configurar Android Quest**.
 2. Ejecuta **Capstone 2 → Configurar cámara de realidad aumentada** para instalar la cámara, pedestal, interfaces y referencias. Si la cámara ya existe, el menú conserva la escena y actualiza la configuración de passthrough.
