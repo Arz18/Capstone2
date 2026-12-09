@@ -11,23 +11,26 @@ Aplicación educativa de realidad virtual y realidad aumentada para explorar el 
 ## Requisitos para usar la app
 
 - Un visor **Meta Quest** con sus dos controles. El proyecto está orientado a Quest 2 y Quest 3, con perfiles Touch y Touch Plus.
-- Un equipo con **Unity Hub**, **Unity 6000.2.10f1** y los módulos **Android Build Support**, **Android SDK & NDK Tools** y **OpenJDK**.
+- El archivo **`apkfinal.apk`**, ubicado en la carpeta raíz del proyecto.
+- Un equipo con **Meta VR Developer Hub** instalado para cargar el APK en el visor.
 - Para la realidad aumentada, un visor y una sesión OpenXR compatibles con **passthrough**, la función que muestra el entorno real detrás de los objetos virtuales.
 - Un cable USB para conectar el visor al equipo y el modo desarrollador habilitado en el visor.
 
-## Instalar y abrir desde Unity
+## Instalar y abrir con apkfinal.apk
+
+**`apkfinal.apk` es el instalador de la aplicación.** Puedes usar ese mismo archivo en otros Meta Quest compatibles sin instalar Unity ni volver a compilar el proyecto.
 
 Si la aplicación ya está instalada, ábrela desde el visor y continúa con la tabla de controles.
 
-1. Abre el proyecto en **Unity 6000.2.10f1**, siguiendo la sección [Abrir el proyecto en Unity](#abrir-el-proyecto-en-unity).
-2. Conecta el visor al equipo por USB y acepta la autorización de depuración USB dentro del visor.
-3. En Unity, abre **File > Build Profiles** y activa el perfil Android `Assets/Capstone2/ScriptableObjects/CapstoneQuestAndroid.asset`.
-4. Comprueba que **Capstone2- Main Scene** está habilitada como escena de inicio. Revisa los ajustes de la sección [Configuración Android para Meta Quest](#configuración-android-para-meta-quest).
-5. En **Run Device**, selecciona tu visor. Si no aparece, actualiza la lista con **Refresh** y comprueba la conexión USB y la autorización del visor.
-6. Pulsa **Build And Run** y elige dónde guardar el APK, por ejemplo, `Builds/Capstone-AR.apk`. Unity compilará el proyecto, instalará la aplicación en el visor y la iniciará.
-7. Ponte el visor y toma ambos controles. La experiencia comienza en el laboratorio virtual.
+1. Localiza **`apkfinal.apk`** en la carpeta raíz del proyecto o copia ese archivo al equipo que usarás para instalar la app.
+2. Habilita el **modo desarrollador** del visor desde la aplicación móvil **Meta Horizon**. Si aún no lo has configurado, sigue la [guía oficial de Meta](https://developers.meta.com/vr/documentation/android-apps/enable-developer-mode/).
+3. Abre **Meta VR Developer Hub** en el equipo e inicia sesión con tu cuenta de desarrollador de Meta.
+4. Conecta el visor al equipo mediante un cable USB de datos y acepta la autorización de **depuración USB** dentro del visor.
+5. En **Device Manager**, selecciona el visor conectado. En la sección **Apps**, arrastra **`apkfinal.apk`** o pulsa **Add Build** y selecciona ese archivo. Espera a que termine la instalación. Puedes consultar la [guía oficial de instalación de APK](https://developers.meta.com/vr/documentation/unity/ts-mqdh-deploy-build/).
+6. En el visor, abre la **Biblioteca** y entra en **Orígenes desconocidos / Unknown Sources** para localizar y abrir la aplicación.
+7. Toma ambos controles. La experiencia comienza en el laboratorio virtual.
 
-Para instalar los cambios posteriores del proyecto, vuelve a ejecutar **Build And Run** desde Unity.
+Para instalar la app en otro Meta Quest compatible, repite estos pasos con el mismo **`apkfinal.apk`**. El archivo contiene la versión de la app del momento en que se compiló; si se modifica el proyecto, será necesario generar un APK nuevo para distribuir esos cambios.
 
 ## Controles
 
