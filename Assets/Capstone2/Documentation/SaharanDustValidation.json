@@ -1,0 +1,136 @@
+{
+  "utc": "2026-12-03T18:19:06.6837717Z",
+  "scene": "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity",
+  "passed": 56,
+  "checks": {
+    "experience_and_xr_camera_wired": true,
+    "native_passthrough_provider_wired": true,
+    "sahara_catalog_button_numbered_16": true,
+    "sahara_catalog_button_reachable_with_controller": true,
+    "sahara_catalog_button_displays_model": true,
+    "sahara_magnification_granular_face_up": true,
+    "sahara_magnification_stays_horizontal_while_rotating": true,
+    "sahara_has_granular_nonmetallic_material": true,
+    "entry_controller_ray_hits_button": true,
+    "entry_hover_shows_requested_prompt": true,
+    "entry_trigger_starts_mixed_reality": true,
+    "editor_passthrough_simulation_is_explicit": true,
+    "laboratory_hidden_in_ar": true,
+    "virtual_locomotion_disabled_in_ar": true,
+    "camera_background_transparent_in_ar": true,
+    "all_existing_particle_models_spawned": true,
+    "each_particle_has_ray_selection_and_grab": true,
+    "floating_particles_move_slowly": true,
+    "floating_particles_are_not_grabbed_before_inspection": true,
+    "sahara_floats_horizontally": true,
+    "controller_selects_Polvo del Sahara": true,
+    "sahara_selected_horizontally": true,
+    "selection_approaches_user": true,
+    "selected_particle_has_information": true,
+    "sahara_description_pages_preserve_original": true,
+    "sahara_information_page_1_fits": true,
+    "sahara_information_page_2_fits": true,
+    "sahara_information_page_3_fits": true,
+    "sahara_information_page_4_fits": true,
+    "sahara_original_health_and_provenance_visible": true,
+    "selected_particle_can_be_grabbed": true,
+    "information_card_is_small_beside_particle": true,
+    "selected_particle_rotates_full_360": true,
+    "sahara_remains_horizontal_during_rotation": true,
+    "real_grip_holds_selected_particle": true,
+    "held_particle_follows_controller": true,
+    "released_particle_returns_to_front": true,
+    "sahara_returns_horizontal_after_release": true,
+    "close_model_button_reachable": true,
+    "sahara_returns_horizontal_to_orbit": true,
+    "close_returns_to_floating_choices": true,
+    "controller_selects_Arthroconidias": true,
+    "another_floating_particle_can_be_selected": true,
+    "second_particle_can_be_held_before_exit": true,
+    "exit_button_reachable_while_holding": true,
+    "exit_button_returns_to_laboratory": true,
+    "laboratory_active_states_restored": true,
+    "locomotion_states_restored": true,
+    "camera_render_state_restored": true,
+    "laboratory_pose_restored": true,
+    "exit_releases_and_removes_ar_models": true,
+    "exit_deactivates_ar_content_root": true,
+    "exit_deactivates_ar_fill_light": true,
+    "reenter_is_idempotent": true,
+    "unsupported_passthrough_does_not_hide_laboratory": true,
+    "unsupported_passthrough_does_not_spawn_particles": true
+  },
+  "error": null,
+  "observedRotationDegrees": 360.890442,
+  "rotationObservationSeconds": 24.0368023,
+  "rotationSamples": 174,
+  "input": "Simulated Oculus Touch controllers through production UI and XRI actions",
+  "passthrough": "Explicit Editor simulation; native room passthrough requires physical Quest validation",
+  "physicalQuestTest": false,
+  "particle": "Polvo del Sahara",
+  "sourceVerification": {
+    "modelSHA256": "c0270697c50dda0a0236776a935c32751259680df1b3e7709e307e732c881429",
+    "modelBytesMatchSource": true,
+    "descriptionMatchesOriginalScene": true,
+    "healthEffectsMatchOriginalScene": true,
+    "descriptionPagesPreserveFullText": true,
+    "originalMaterial": "Trunk; PR-3d.fbx, local file ID 6849546283596164469",
+    "originalMaterialHasTextures": false
+  },
+  "savedScenes": {
+    "Capstone2- Main Scene": {
+      "models": 16,
+      "saharaEntries": 1
+    },
+    "CapstoneVR_Prototype": {
+      "models": 5,
+      "saharaEntries": 1
+    }
+  },
+  "magnification": {
+    "modelVisible": true,
+    "grabAndColliderPresent": true,
+    "informationPageCharacters": [
+      425,
+      243,
+      379,
+      186
+    ],
+    "allPageCharactersVisible": true,
+    "horizontal": true,
+    "granularFaceUp": true,
+    "matchesAROrientation": true
+  },
+  "catalogButton": {
+    "label": "16. Polvo del Sahara",
+    "argument": 15,
+    "controllerTriggerTest": true
+  },
+  "appearance": {
+    "material": "PolvoSahara_Mineral",
+    "palette": "Arena, ocre, arcillas rojizas y granos claros de cuarzo",
+    "metallic": 0,
+    "smoothness": 0.14,
+    "normalStrength": 0.55,
+    "textureSize": 512,
+    "maps": [
+      "PolvoSahara_BaseColor.png",
+      "PolvoSahara_Normal.png",
+      "PolvoSahara_MineralMask.png"
+    ]
+  },
+  "orientation": {
+    "keepHorizontalInAR": true,
+    "arModelEulerAngles": {
+      "x": -90,
+      "y": 0,
+      "z": 0
+    },
+    "granularFaceUp": true
+  },
+  "captures": [
+    ".utmp/SaharanDustCorrections/Catalogo16.png",
+    ".utmp/SaharanDustCorrections/AR_HorizontalMineral-1.png",
+    ".utmp/SaharanDustCorrections/MagnificacionHorizontal.png"
+  ]
+}

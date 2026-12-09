@@ -1,0 +1,29 @@
+{
+  "displayName": "Polvo del Sahara",
+  "description": "El polvo del Sahara es un fenómeno aerobiológico de gran escala que impacta a Puerto Rico anualmente, principalmente en verano, a través de la Capa de Aire Sahariana (SAL). Es una matriz compleja de partículas, cuyo componente mayoritario es silicatos y arcillas (illita, caolinita), cuarzo y óxidos de hierro (que le dan el tono rojizo). Estas partículas varían en tamaño desde PM10 hasta fracciones ultrafinas. Es también un importante vector biológico, ya que las partículas minerales transportan y protegen de la radiación ultravioleta a microorganismos, incluyendo bacterias y esporas de hongos, que sobreviven la travesía transatlántica.",
+  "healthEffects": "El impacto en la salud es profundo y multifacético, con una correlación epidemiológica robusta entre la llegada del polvo y el aumento de visitas a salas de emergencia y hospitalizaciones por asma. El mecanismo es doble: irritación mecánica directa por las partículas angulares y una respuesta inmunológica a los componentes biológicos adheridos (patógenos).",
+  "source": "Contenido reutilizado de AirQualityVR-Collab.\nEscena: Assets/AirQualityVR-scene.unity.\nFicha: Polvo de Sahara UI gaze.",
+  "credits": "Modelo 3D reutilizado del proyecto Air Quality VR Collab.",
+  "sampleReferences": "",
+  "provenance": {
+    "sourceProject": "AirQualityVR-Collab",
+    "sourceScene": "Assets/AirQualityVR-scene.unity",
+    "descriptionPrefabInstance": "968568974",
+    "healthPrefabInstance": "499811318",
+    "originalModel": "Assets/Modelos/Polvo.fbx",
+    "originalModelSHA256": "C0270697C50DDA0A0236776A935C32751259680DF1B3E7709E307E732C881429",
+    "originalMaterial": "Assets/Assets 3d proyecto/PR-3d.fbx",
+    "originalMaterialLocalFileID": "6849546283596164469",
+    "importedOn": "2026-12-03"
+  },
+  "descriptionPages": [
+    "El polvo del Sahara es un fenómeno aerobiológico de gran escala que impacta a Puerto Rico anualmente, principalmente en verano, a través de la Capa de Aire Sahariana (SAL). Es una matriz compleja de partículas, cuyo componente mayoritario es silicatos y arcillas (illita, caolinita), cuarzo y óxidos de hierro (que le dan el tono rojizo). Estas partículas varían en tamaño desde PM10 hasta fracciones ultrafinas.",
+    "Es también un importante vector biológico, ya que las partículas minerales transportan y protegen de la radiación ultravioleta a microorganismos, incluyendo bacterias y esporas de hongos, que sobreviven la travesía transatlántica."
+  ],
+  "keepHorizontalInAR": true,
+  "arModelEulerAngles": {
+    "x": -90,
+    "y": 0,
+    "z": 0
+  }
+}

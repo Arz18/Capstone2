@@ -88024,31 +88024,40 @@ MonoBehaviour:
     description: "Representaci\xF3n tridimensional para la exploraci\xF3n visual
       de part\xEDculas. Utiliza las p\xE1ginas para consultar su procedencia y las
       indicaciones de lectura."
+    descriptionPages: []
     source: "Colecci\xF3n de modelos 3D del laboratorio Capstone2."
     credits: "Modelo existente en el cat\xE1logo del proyecto. No se le asigna una
       clasificaci\xF3n biol\xF3gica ni una fotograf\xEDa."
     healthEffects: 
     sampleReferences: 
+    keepHorizontalInAR: 0
+    arModelEulerAngles: {x: 0, y: 0, z: 0}
   - prefab: {fileID: 919132149155446097, guid: eab3773bb2227844c8323a5ab9c30042, type: 3}
     displayName: Muestra 003
     description: "Representaci\xF3n tridimensional para la exploraci\xF3n visual
       de part\xEDculas. Utiliza las p\xE1ginas para consultar su procedencia y las
       indicaciones de lectura."
+    descriptionPages: []
     source: "Colecci\xF3n de modelos 3D del laboratorio Capstone2."
     credits: "Modelo existente en el cat\xE1logo del proyecto. No se le asigna una
       clasificaci\xF3n biol\xF3gica ni una fotograf\xEDa."
     healthEffects: 
     sampleReferences: 
+    keepHorizontalInAR: 0
+    arModelEulerAngles: {x: 0, y: 0, z: 0}
   - prefab: {fileID: 919132149155446097, guid: 69f35c80e6e15134aac5f05d907987b7, type: 3}
     displayName: Muestra 004
     description: "Representaci\xF3n tridimensional para la exploraci\xF3n visual
       de part\xEDculas. Utiliza las p\xE1ginas para consultar su procedencia y las
       indicaciones de lectura."
+    descriptionPages: []
     source: "Colecci\xF3n de modelos 3D del laboratorio Capstone2."
     credits: "Modelo existente en el cat\xE1logo del proyecto. No se le asigna una
       clasificaci\xF3n biol\xF3gica ni una fotograf\xEDa."
     healthEffects: 
     sampleReferences: 
+    keepHorizontalInAR: 0
+    arModelEulerAngles: {x: 0, y: 0, z: 0}
   - prefab: {fileID: 919132149155446097, guid: 773cf1e923b08c94e858c41efda5852f, type: 3}
     displayName: "\xC1caro"
     description: "Ar\xE1cnido microsc\xF3pico representativo de los \xE1caros del
@@ -88056,6 +88065,7 @@ MonoBehaviour:
       almohadas, s\xE1banas, alfombras y muebles donde se acumula polvo. Sus restos
       y part\xEDculas fecales pueden mezclarse con ese polvo y transportar al\xE9rgenos;
       el modelo no identifica una especie concreta."
+    descriptionPages: []
     source: "S26 \xB7 Respiratory allergy caused by house dust mites: What do we
       really know? (J Allergy Clin Immunol 136(1):38-48) (2015)\nhttps://pubmed.ncbi.nlm.nih.gov/25457152/\n\nS27
       \xB7 Allergy to House Dust Mites and Asthma (P R Health Sci J 23(1)) (2004)\nhttps://prhsj.rcm.upr.edu/index.php/prhsj/article/download/419/307\n\nS32
@@ -88065,6 +88075,44 @@ MonoBehaviour:
       asma al\xE9rgicas durante todo el a\xF1o.\n\nEn Puerto Rico, Dermatophagoides
       pteronyssinus y Blomia tropicalis est\xE1n entre los \xE1caros m\xE1s comunes."
     sampleReferences: 
+    keepHorizontalInAR: 0
+    arModelEulerAngles: {x: 0, y: 0, z: 0}
+  - prefab: {fileID: 7778252997476046739, guid: 0a9fc4ca3a3470c488e456fbc3226e6e, type: 3}
+    displayName: Polvo del Sahara
+    description: "El polvo del Sahara es un fen\xF3meno aerobiol\xF3gico de gran
+      escala que impacta a Puerto Rico anualmente, principalmente en verano, a trav\xE9s
+      de la Capa de Aire Sahariana (SAL). Es una matriz compleja de part\xEDculas,
+      cuyo componente mayoritario es silicatos y arcillas (illita, caolinita), cuarzo
+      y \xF3xidos de hierro (que le dan el tono rojizo). Estas part\xEDculas var\xEDan
+      en tama\xF1o desde PM10 hasta fracciones ultrafinas. Es tambi\xE9n un importante
+      vector biol\xF3gico, ya que las part\xEDculas minerales transportan y protegen
+      de la radiaci\xF3n ultravioleta a microorganismos, incluyendo bacterias y esporas
+      de hongos, que sobreviven la traves\xEDa transatl\xE1ntica."
+    descriptionPages:
+    - "El polvo del Sahara es un fen\xF3meno aerobiol\xF3gico de gran escala que
+      impacta a Puerto Rico anualmente, principalmente en verano, a trav\xE9s de
+      la Capa de Aire Sahariana (SAL). Es una matriz compleja de part\xEDculas, cuyo
+      componente mayoritario es silicatos y arcillas (illita, caolinita), cuarzo
+      y \xF3xidos de hierro (que le dan el tono rojizo). Estas part\xEDculas var\xEDan
+      en tama\xF1o desde PM10 hasta fracciones ultrafinas."
+    - "Es tambi\xE9n un importante vector biol\xF3gico, ya que las part\xEDculas
+      minerales transportan y protegen de la radiaci\xF3n ultravioleta a microorganismos,
+      incluyendo bacterias y esporas de hongos, que sobreviven la traves\xEDa transatl\xE1ntica."
+    source: 'Contenido reutilizado de AirQualityVR-Collab.
+
+      Escena: Assets/AirQualityVR-scene.unity.
+
+      Ficha:
+      Polvo de Sahara UI gaze.'
+    credits: Modelo 3D reutilizado del proyecto Air Quality VR Collab.
+    healthEffects: "El impacto en la salud es profundo y multifac\xE9tico, con una
+      correlaci\xF3n epidemiol\xF3gica robusta entre la llegada del polvo y el aumento
+      de visitas a salas de emergencia y hospitalizaciones por asma. El mecanismo
+      es doble: irritaci\xF3n mec\xE1nica directa por las part\xEDculas angulares
+      y una respuesta inmunol\xF3gica a los componentes biol\xF3gicos adheridos (pat\xF3genos)."
+    sampleReferences:
+    keepHorizontalInAR: 1
+    arModelEulerAngles: {x: -90, y: 0, z: 0}
   information: {fileID: 1916278914}
   status: {fileID: 1926804114}
   chamber: {fileID: 0}

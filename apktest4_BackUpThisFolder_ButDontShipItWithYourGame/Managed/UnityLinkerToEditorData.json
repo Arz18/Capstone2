@@ -11,7 +11,7 @@
           {
             "name": "AnimationClip",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -19,7 +19,7 @@
           {
             "name": "Animator",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -27,7 +27,7 @@
           {
             "name": "AnimatorController",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -64,7 +64,7 @@
           {
             "name": "AudioBehaviour",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -72,7 +72,7 @@
           {
             "name": "AudioClip",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -80,7 +80,7 @@
           {
             "name": "AudioListener",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -94,7 +94,7 @@
           {
             "name": "AudioResource",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -102,7 +102,7 @@
           {
             "name": "AudioSource",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -139,7 +139,7 @@
           {
             "name": "Camera",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -159,7 +159,7 @@
           {
             "name": "Cubemap",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -179,7 +179,7 @@
           {
             "name": "EditorExtension",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -193,7 +193,7 @@
           {
             "name": "GameObject",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -225,7 +225,7 @@
           {
             "name": "LevelGameManager",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -233,7 +233,7 @@
           {
             "name": "Light",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -247,7 +247,7 @@
           {
             "name": "LightProbes",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -255,7 +255,7 @@
           {
             "name": "LightingSettings",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -263,7 +263,7 @@
           {
             "name": "LightmapSettings",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -271,7 +271,7 @@
           {
             "name": "LineRenderer",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -285,7 +285,7 @@
           {
             "name": "Material",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -293,7 +293,7 @@
           {
             "name": "Mesh",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -301,7 +301,7 @@
           {
             "name": "MeshFilter",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -309,7 +309,7 @@
           {
             "name": "MeshRenderer",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -317,7 +317,7 @@
           {
             "name": "MonoBehaviour",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -331,7 +331,7 @@
           {
             "name": "MonoScript",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -339,7 +339,7 @@
           {
             "name": "NamedObject",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -377,7 +377,7 @@
           {
             "name": "RectTransform",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -385,7 +385,7 @@
           {
             "name": "ReflectionProbe",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -393,7 +393,7 @@
           {
             "name": "RenderSettings",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -425,7 +425,7 @@
           {
             "name": "Shader",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -439,7 +439,7 @@
           {
             "name": "SkinnedMeshRenderer",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -453,7 +453,7 @@
           {
             "name": "SortingGroup",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -461,7 +461,7 @@
           {
             "name": "Sprite",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -755,7 +755,7 @@
           {
             "name": "PlayableDirector",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -957,7 +957,7 @@
           {
             "name": "ParticleSystem",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -965,7 +965,7 @@
           {
             "name": "ParticleSystemRenderer",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -978,7 +978,7 @@
           {
             "name": "BoxCollider",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -986,7 +986,7 @@
           {
             "name": "CapsuleCollider",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -994,7 +994,7 @@
           {
             "name": "CharacterController",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1008,7 +1008,7 @@
           {
             "name": "MeshCollider",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1402,7 +1402,7 @@
           {
             "name": "Font",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1445,7 +1445,7 @@
           {
             "name": "Canvas",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1459,7 +1459,7 @@
           {
             "name": "CanvasRenderer",
             "scenes": [
-              "Assets/Capstone2/Scenes/CapstoneVR_ChemistryLab.unity"
+              "Assets/Capstone2/Scenes/Capstone2- Main Scene.unity"
             ],
             "dependencyType": 0,
             "icon": null

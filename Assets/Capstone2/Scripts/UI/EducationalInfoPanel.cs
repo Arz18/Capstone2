@@ -17,7 +17,10 @@ namespace Capstone2
             if (model == null) contentPages.Add("Selecciona un modelo.");
             else
             {
-                contentPages.Add("DESCRIPCIÓN\n\n" + model.description);
+                if (model.descriptionPages != null && model.descriptionPages.Length > 0)
+                    foreach (var description in model.descriptionPages)
+                        contentPages.Add("DESCRIPCIÓN\n\n" + description);
+                else contentPages.Add("DESCRIPCIÓN\n\n" + model.description);
                 if (!string.IsNullOrWhiteSpace(model.healthEffects))
                     foreach (var effect in model.healthEffects.Split(new[] { "\n\n" }, System.StringSplitOptions.RemoveEmptyEntries))
                         contentPages.Add("EFECTOS EN LA SALUD\n\n" + effect);

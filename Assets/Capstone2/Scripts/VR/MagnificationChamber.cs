@@ -63,7 +63,7 @@ namespace Capstone2
         }
 
         // Envuelve el modelo ya escalado y centrado en un "asa" agarrable y lo materializa.
-        public GameObject Present(GameObject model)
+        public GameObject Present(GameObject model, bool preserveOrientation = false)
         {
             if (model == null) return null;
             var parent = model.transform.parent;
@@ -72,7 +72,7 @@ namespace Capstone2
             handle.transform.localPosition = Vector3.zero;
             handle.transform.localRotation = Quaternion.identity;
             model.transform.SetParent(handle.transform, true);
-            StandUpIfFlat(handle.transform, model);
+            if (!preserveOrientation) StandUpIfFlat(handle.transform, model);
 
             var collider = handle.AddComponent<BoxCollider>();
             FitCollider(handle.transform, model, collider);

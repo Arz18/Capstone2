@@ -23,19 +23,23 @@ El módulo reutiliza directamente `ParticleModelViewer.catalog`; no mantiene una
 - Alternaria
 - Arthroconidias
 - Ascosporas
-- Cercospora o Puccinia (por confirmar)
+- Cercospora
 - Cristales de sal
 - Curvularia
 - Espora espinosa
 - Hifas
 - Nigrospora
 - Polen
+- Polvo del Sahara
 - Spegazzinia
 - Stemphylium
 - Torula
 - Zygosporium
-- Muestra 002
 - Ácaro
+
+El polvo del Sahara reutiliza `Modelos/Polvo.fbx` y la ficha de `AirQualityVR-Collab`. Su descripción original se divide en dos páginas para que pueda leerse completa en la tarjeta AR; los efectos en la salud también conservan el texto original. La procedencia y el contenido están en `Data/SaharanDust.json`. `Capstone 2 > Añadir polvo del Sahara original` actualiza ambas escenas y el botón **16. Polvo del Sahara** sin duplicar la entrada.
+
+En AR se conserva horizontal al flotar, presentarse, girar y regresar tras soltarlo. La cámara de magnificación usa esa misma orientación, con la cara granulada hacia arriba, y la conserva durante el giro sobre el pedestal. El material `PolvoSahara_Mineral` usa textura ocre/arena con variaciones rojizas por los óxidos descritos, pequeños granos claros y relieve fino. Su acabado es mate y no metálico. `SaharanDustAppearance` genera los mapas de color, normales y máscara mineral de 512 px; el material marrón de origen se conserva como referencia. Los colores ilustran la descripción y no representan porcentajes químicos medidos.
 
 Los modelos se distribuyen alrededor de la posición inicial del usuario y después siguen recorridos aleatorios suaves, variando su altura, dirección y distancia. Cada partícula cambia de objetivo a su propio ritmo, mantiene una velocidad máxima inicial de **5 cm/s** y gira sobre ejes distintos. El movimiento queda acotado fuera del centro ocupado por el usuario y procura mantener separación entre modelos. Al apuntar, ese modelo detiene su desplazamiento y giro para facilitar la selección. El tamaño flotante es 29 cm, el tamaño de inspección 46 cm y el acercamiento dura 0.8 s. La presentación gira a **16°/s**, una vuelta completa cada 22.5 s. Estos valores pueden ajustarse en `MixedRealityExperience` desde el Inspector.
 

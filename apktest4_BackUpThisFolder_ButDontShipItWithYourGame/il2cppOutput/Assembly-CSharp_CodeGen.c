@@ -110,7 +110,7 @@ extern void MagnificationChamber_get_IsHeld_m63665AED61EBBE28A42482142D91E9C687E
 extern void MagnificationChamber_Awake_m7EE4002C3C2D7A80CC9BB1D8D43FED9742578A4F (void);
 extern void MagnificationChamber_Start_m06A08DFF52B77EC911DBD20CA28E9C664F7DC493 (void);
 extern void MagnificationChamber_Update_m044C5451B8041AFCF90917BA191FDE357147D5D5 (void);
-extern void MagnificationChamber_Present_m872A7A774B75B5081762FAEDFA739FC1A1952376 (void);
+extern void MagnificationChamber_Present_m6BF210D501DB9DDAC11793E1714804E1BB1EDDDB (void);
 extern void MagnificationChamber_SetHeld_mA6E25D18303160C6DF46F9B312B4A9FEA6AD141B (void);
 extern void MagnificationChamber_StandUpIfFlat_m52ED8520001610753704C88A174D79BDD788E208 (void);
 extern void MagnificationChamber_LocalBounds_m13D8B39484A2F06E046021DB177F4B1A7A1B2CF5 (void);
@@ -221,7 +221,19 @@ extern void TeleportCancellation_CancelLeft_m342C0BAE044EBFEFD6536BFAC4A90D8E623
 extern void TeleportCancellation_CancelRight_mADF36BD1B3F69F5CDAD6F8A61E1E1BCBFE1D48E2 (void);
 extern void TeleportCancellation_Cancel_m255BB2C3F2990009E7959C4EA9CEE2D7230C0F09 (void);
 extern void TeleportCancellation__ctor_m070D12171B9175F6AA95998E1003920998152155 (void);
-static Il2CppMethodPointer s_methodPointers[216] = 
+extern void XRInitialPlacement_get_HasPlaced_mE64BF0695187A43E0A2963E3FF5DC5562F2B38BA (void);
+extern void XRInitialPlacement_set_HasPlaced_mF92E5F8A0EF1FFDA2D69068036C672B6496CC57C (void);
+extern void XRInitialPlacement_Start_m19EBEA662A234A2BBA2FFFFEA44E7FEC3BB641C1 (void);
+extern void XRInitialPlacement_HeadIsTracked_mD77EBEDB6491223D125BBF2ADFE6242F31C1478A (void);
+extern void XRInitialPlacement_PlaceAtStart_mDB371F9DFF6CB2EA2A8FBC6A620E6CF5CE5D00A8 (void);
+extern void XRInitialPlacement__ctor_mFEE307917A0E807B1F71D0AEBC008B9892DFA9F2 (void);
+extern void U3CStartU3Ed__6__ctor_m49E16A445AC599CFF4F059669490B339E9BBFAB2 (void);
+extern void U3CStartU3Ed__6_System_IDisposable_Dispose_m5C35CE0E1E100523B52F3F125291E793F82AACB5 (void);
+extern void U3CStartU3Ed__6_MoveNext_mCA5D0821E03EDE471E477A97B463B96C76B08197 (void);
+extern void U3CStartU3Ed__6_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m2299B143544EABB726E75903C689957970ABE2A5 (void);
+extern void U3CStartU3Ed__6_System_Collections_IEnumerator_Reset_m2A602DBC8817046F1947E3BEB0BA1E6812FE06CE (void);
+extern void U3CStartU3Ed__6_System_Collections_IEnumerator_get_Current_m08DFF9F1677E33BB2674D3BD475A448A14C17875 (void);
+static Il2CppMethodPointer s_methodPointers[228] = 
 {
 	Rotationz_Update_mB30808E1492A6C72007950A65AA7E72D437850E6,
 	Rotationz__ctor_mB7F0AF07A496B3C5773D01E4418D6790E77CEA2E,
@@ -328,7 +340,7 @@ static Il2CppMethodPointer s_methodPointers[216] =
 	MagnificationChamber_Awake_m7EE4002C3C2D7A80CC9BB1D8D43FED9742578A4F,
 	MagnificationChamber_Start_m06A08DFF52B77EC911DBD20CA28E9C664F7DC493,
 	MagnificationChamber_Update_m044C5451B8041AFCF90917BA191FDE357147D5D5,
-	MagnificationChamber_Present_m872A7A774B75B5081762FAEDFA739FC1A1952376,
+	MagnificationChamber_Present_m6BF210D501DB9DDAC11793E1714804E1BB1EDDDB,
 	MagnificationChamber_SetHeld_mA6E25D18303160C6DF46F9B312B4A9FEA6AD141B,
 	MagnificationChamber_StandUpIfFlat_m52ED8520001610753704C88A174D79BDD788E208,
 	MagnificationChamber_LocalBounds_m13D8B39484A2F06E046021DB177F4B1A7A1B2CF5,
@@ -439,8 +451,20 @@ static Il2CppMethodPointer s_methodPointers[216] =
 	TeleportCancellation_CancelRight_mADF36BD1B3F69F5CDAD6F8A61E1E1BCBFE1D48E2,
 	TeleportCancellation_Cancel_m255BB2C3F2990009E7959C4EA9CEE2D7230C0F09,
 	TeleportCancellation__ctor_m070D12171B9175F6AA95998E1003920998152155,
+	XRInitialPlacement_get_HasPlaced_mE64BF0695187A43E0A2963E3FF5DC5562F2B38BA,
+	XRInitialPlacement_set_HasPlaced_mF92E5F8A0EF1FFDA2D69068036C672B6496CC57C,
+	XRInitialPlacement_Start_m19EBEA662A234A2BBA2FFFFEA44E7FEC3BB641C1,
+	XRInitialPlacement_HeadIsTracked_mD77EBEDB6491223D125BBF2ADFE6242F31C1478A,
+	XRInitialPlacement_PlaceAtStart_mDB371F9DFF6CB2EA2A8FBC6A620E6CF5CE5D00A8,
+	XRInitialPlacement__ctor_mFEE307917A0E807B1F71D0AEBC008B9892DFA9F2,
+	U3CStartU3Ed__6__ctor_m49E16A445AC599CFF4F059669490B339E9BBFAB2,
+	U3CStartU3Ed__6_System_IDisposable_Dispose_m5C35CE0E1E100523B52F3F125291E793F82AACB5,
+	U3CStartU3Ed__6_MoveNext_mCA5D0821E03EDE471E477A97B463B96C76B08197,
+	U3CStartU3Ed__6_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m2299B143544EABB726E75903C689957970ABE2A5,
+	U3CStartU3Ed__6_System_Collections_IEnumerator_Reset_m2A602DBC8817046F1947E3BEB0BA1E6812FE06CE,
+	U3CStartU3Ed__6_System_Collections_IEnumerator_get_Current_m08DFF9F1677E33BB2674D3BD475A448A14C17875,
 };
-static const int32_t s_InvokerIndices[216] = 
+static const int32_t s_InvokerIndices[228] = 
 {
 	14173,
 	14173,
@@ -547,7 +571,7 @@ static const int32_t s_InvokerIndices[216] =
 	14173,
 	14173,
 	14173,
-	9245,
+	4132,
 	10595,
 	5500,
 	18892,
@@ -658,12 +682,24 @@ static const int32_t s_InvokerIndices[216] =
 	11110,
 	23212,
 	14173,
+	13789,
+	10595,
+	13980,
+	24285,
+	13789,
+	14173,
+	10721,
+	14173,
+	13789,
+	13980,
+	14173,
+	13980,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
 const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
 {
 	"Assembly-CSharp.dll",
-	216,
+	228,
 	s_methodPointers,
 	0,
 	NULL,

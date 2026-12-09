@@ -15,10 +15,11 @@ namespace Capstone2.Editor
 {
     public static class TeleportSetup
     {
-        public const string InstructionsText = "1. Camina con el joystick izquierdo.\n\n"
-            + "2. Apunta al suelo con el control derecho. Empuja su joystick hacia delante y suéltalo para teletransportarte.\n\n"
-            + "3. Inclina el joystick derecho a los lados para girar por pasos.\n\n"
-            + "4. Selecciona el microscopio con el agarre lateral. Usa el gatillo frontal para los botones.";
+        public const string InstructionsText = "1. Caminar: mueve el joystick izquierdo.\n\n"
+            + "2. Teletransportarte: apunta al suelo con el control derecho, empuja el joystick derecho hacia delante y suéltalo.\n\n"
+            + "3. Girar: mueve el joystick derecho a los lados.\n\n"
+            + "4. Tomar modelos o seleccionar el microscopio: usa el botón lateral derecho o el botón lateral izquierdo, según la mano. Mantén para tomar; suelta para dejar.\n\n"
+            + "5. Elegir botones: apunta y pulsa el gatillo frontal.";
 
         [MenuItem("Capstone 2/Configurar locomoción de controles")]
         public static void ApplyToPrototype()
@@ -41,7 +42,8 @@ namespace Capstone2.Editor
             {
                 if (label.name != "Instructions") continue;
                 Undo.RecordObject(label, "Actualizar instrucciones del gaze");
-                label.text = InstructionsText;
+                bool hasAR = label.text.Contains("Realidad aumentada:");
+                label.text = InstructionsText + (hasAR ? "\n\n" + LaboratoryContentRevisions.ARDirections : "");
                 EditorUtility.SetDirty(label);
             }
             EditorSceneManager.MarkSceneDirty(scene);

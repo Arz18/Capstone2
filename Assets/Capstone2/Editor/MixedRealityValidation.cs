@@ -105,6 +105,33 @@ namespace Capstone2.Editor
             origin.CameraFloorOffsetObject.transform.localPosition = new Vector3(0, 1.65f, 0);
             origin.Camera.transform.localPosition = Vector3.zero;
             origin.Camera.transform.localRotation = Quaternion.identity;
+            var saharaButton = UnityEngine.Object.FindObjectsByType<UnityEngine.UI.Button>(FindObjectsInactive.Include, FindObjectsSortMode.None)
+                .FirstOrDefault(button => button.name == "Partícula - Polvo del Sahara");
+            if (saharaButton != null)
+            {
+                Check("sahara_catalog_button_numbered_16", saharaButton.GetComponentInChildren<Text>().text == "16. Polvo del Sahara");
+                var target = Center(saharaButton);
+                var cameraPosition = target - saharaButton.transform.forward * 1.1f + Vector3.up * 0.5f;
+                origin.transform.SetPositionAndRotation(cameraPosition - Vector3.up * 1.65f,
+                    Quaternion.LookRotation(Vector3.ProjectOnPlane(target - cameraPosition, Vector3.up)));
+                modality.leftController.transform.localPosition = new Vector3(-0.25f, -0.35f, 0.1f);
+                modality.rightController.transform.localPosition = new Vector3(0.25f, -0.35f, 0.1f);
+                yield return Frames(8);
+                yield return ClickUI(modality.rightController, right, saharaButton, "sahara_catalog_button_reachable_with_controller");
+                yield return Settle(1.25f);
+                var viewer = experience.catalogSource;
+                Check("sahara_catalog_button_displays_model", viewer.HasModel && viewer.status.text == "Polvo del Sahara");
+                var chamberModel = viewer.displayRoot.GetComponentInChildren<MeshFilter>().transform;
+                Check("sahara_magnification_granular_face_up", Vector3.Dot(chamberModel.forward, Vector3.up) > 0.995f);
+                var rotationBefore = chamberModel.rotation;
+                yield return Settle(0.6f);
+                Check("sahara_magnification_stays_horizontal_while_rotating", Vector3.Dot(chamberModel.forward, Vector3.up) > 0.995f
+                    && Quaternion.Angle(rotationBefore, chamberModel.rotation) > 2f);
+                var material = viewer.catalog.Single(item => item.displayName == "Polvo del Sahara").prefab.GetComponentInChildren<Renderer>().sharedMaterial;
+                Check("sahara_has_granular_nonmetallic_material", material.GetTexture("_BaseMap") != null
+                    && material.GetTexture("_BumpMap") != null && material.GetTexture("_MetallicGlossMap") != null
+                    && material.GetFloat("_Metallic") == 0f && material.GetFloat("_Smoothness") <= 0.15f);
+            }
             var enter = FindButton("EnterAR");
             var entry = GameObject.Find("Acceso a realidad aumentada");
             if (entry != null) origin.transform.SetPositionAndRotation(entry.transform.position, entry.transform.rotation);
@@ -151,14 +178,35 @@ namespace Capstone2.Editor
             Check("floating_particles_move_slowly", floating.Select((item, i) => Vector3.Distance(item.transform.position, floatPositions[i])).All(distance => distance < 0.2f));
             Check("floating_particles_are_not_grabbed_before_inspection", floating.All(item => !item.IsHeld && !item.IsPresented));
 
-            var first = floating[0];
+            // Incluye el modelo importado del Sahara en selección, lectura, giro y agarre.
+            var first = floating.FirstOrDefault(item => item.Entry.displayName == "Polvo del Sahara") ?? floating[0];
+            if (first.Entry.keepHorizontalInAR) Check("sahara_floats_horizontally", IsHorizontal(first));
             yield return Select(first);
+            if (first.Entry.keepHorizontalInAR) Check("sahara_selected_horizontally", IsHorizontal(first));
             Check("selection_approaches_user", experience.SelectedParticle == first && first.IsPresented
                 && Vector3.Distance(first.transform.position, origin.Camera.transform.position) > 0.35f
                 && Vector3.Distance(first.transform.position, origin.Camera.transform.position) < 1.6f
                 && Vector3.Dot((first.transform.position - origin.Camera.transform.position).normalized, origin.Camera.transform.forward) > 0.65f);
             Check("selected_particle_has_information", experience.infoCanvas.activeInHierarchy
-                && experience.infoPanel.content.text.Contains(first.Entry.description));
+                && experience.infoPanel.content.text.Contains(first.Entry.descriptionPages != null && first.Entry.descriptionPages.Length > 0
+                    ? first.Entry.descriptionPages[0] : first.Entry.description));
+            if (first.Entry.displayName == "Polvo del Sahara")
+            {
+                Check("sahara_description_pages_preserve_original", string.Join(" ", first.Entry.descriptionPages) == first.Entry.description);
+                int pageCount = int.Parse(experience.infoPanel.pageLabel.text.Split('/')[1].Trim());
+                var pages = new List<string>();
+                for (int i = 0; i < pageCount; i++)
+                {
+                    var text = experience.infoPanel.content;
+                    pages.Add(text.text);
+                    var generator = new TextGenerator();
+                    generator.Populate(text.text, text.GetGenerationSettings(text.rectTransform.rect.size));
+                    Check("sahara_information_page_" + (i + 1) + "_fits", generator.characterCountVisible == text.text.Length);
+                    experience.infoPanel.NextPage();
+                }
+                Check("sahara_original_health_and_provenance_visible", pages.Any(page => page.Contains(first.Entry.healthEffects))
+                    && pages.Any(page => page.Contains(first.Entry.source) && page.Contains(first.Entry.credits)));
+            }
             Check("selected_particle_can_be_grabbed", first.Grab.enabled);
             var card = experience.infoCanvas.GetComponent<RectTransform>();
             Check("information_card_is_small_beside_particle", card != null
@@ -185,6 +233,7 @@ namespace Capstone2.Editor
             }
             rotationObservationSeconds = Time.realtimeSinceStartup - rotationStarted;
             Check("selected_particle_rotates_full_360", Mathf.Abs(observedRotationDegrees) >= 359f);
+            if (first.Entry.keepHorizontalInAR) Check("sahara_remains_horizontal_during_rotation", IsHorizontal(first));
 
             Aim(modality.rightController, first.transform.position);
             yield return Settle(0.5f);
@@ -199,10 +248,12 @@ namespace Capstone2.Editor
             yield return Settle(1.5f);
             Check("released_particle_returns_to_front", !first.IsHeld && first.IsPresented
                 && Vector3.Distance(first.transform.position, origin.Camera.transform.position) < 1.6f);
+            if (first.Entry.keepHorizontalInAR) Check("sahara_returns_horizontal_after_release", IsHorizontal(first));
 
             var close = FindButton("CloseARModel");
             yield return ClickUI(modality.rightController, right, close, "close_model_button_reachable");
             yield return Settle(1.5f);
+            if (first.Entry.keepHorizontalInAR) Check("sahara_returns_horizontal_to_orbit", IsHorizontal(first));
             Check("close_returns_to_floating_choices", experience.SelectedParticle == null && !experience.infoCanvas.activeSelf
                 && experience.Particles.All(item => !item.IsPresented && item.Selector.enabled));
             var second = experience.Particles[1];
@@ -247,6 +298,10 @@ namespace Capstone2.Editor
                 && origin.Camera.clearFlags == cameraFlags && origin.Camera.backgroundColor == cameraColor);
             Check("unsupported_passthrough_does_not_spawn_particles", experience.Particles.Count == 0);
         }
+
+        // El plano original del FBX es XY; la cara granulada (+Z) debe quedar hacia arriba.
+        private static bool IsHorizontal(MixedRealityParticle particle) =>
+            Vector3.Dot(particle.GetComponentInChildren<MeshFilter>().transform.forward, Vector3.up) > 0.995f;
 
         private static IEnumerator Select(MixedRealityParticle particle)
         {

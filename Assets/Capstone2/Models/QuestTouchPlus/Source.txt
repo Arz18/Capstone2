@@ -1,0 +1,21 @@
+Meta Quest Touch Plus controller models (left and right)
+
+Source: WebXR Input Profiles, immersive-web
+https://github.com/immersive-web/webxr-input-profiles/tree/main/packages/assets/profiles/meta-quest-touch-plus
+License: MIT; full notice in LICENSE.txt in this directory.
+Retrieved: 2026-12-03
+Source Git blob IDs:
+left.glb  1bd74214ce7486fe4f21e871a437f0781cad49a8
+right.glb ed0d521cba8647bc11c0b59a036be1a15676a164
+
+Static conversion: Tools/ImportQuestTouchPlus.py bakes the neutral GLB node
+transforms into named OBJ groups and extracts each embedded base-color PNG.
+No mesh simplification or additional runtime importer is needed.
+The OBJ models retain separate thumbstick, squeeze, trigger, and face buttons.
+ControllerInstructionsSetup assigns URP materials and builds the reusable
+QuestControlsGuide prefab with four arrows and Spanish control labels.
+The display highlights thumbstick and squeeze meshes in cyan and yellow.
+
+To reproduce: obtain the left.glb and right.glb above, place both in a temporary
+directory, then run python Tools/ImportQuestTouchPlus.py <that-directory>.
+In Unity use Capstone 2/Actualizar instrucciones y controles Meta Quest.

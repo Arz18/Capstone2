@@ -10,10 +10,15 @@ namespace Capstone2
         public GameObject prefab;
         public string displayName;
         [TextArea] public string description;
+        [Tooltip("Páginas opcionales para descripciones largas; conserva description como texto completo.")]
+        [TextArea] public string[] descriptionPages;
         [TextArea] public string source;
         [TextArea] public string credits;
         [TextArea] public string healthEffects;
         [TextArea] public string sampleReferences;
+        [Tooltip("Conserva la postura horizontal de la partícula en AR y magnificación.")]
+        public bool keepHorizontalInAR;
+        public Vector3 arModelEulerAngles;
     }
 
     public sealed class ParticleModelViewer : MonoBehaviour
@@ -50,6 +55,9 @@ namespace Capstone2
             // El pivote gira; el desplazamiento de centrado del FBX se conserva como hijo.
             current = Instantiate(entry.prefab, displayRoot);
             current.transform.localPosition = Vector3.zero;
+            // Comparte la orientación horizontal ya definida para AR antes de centrar y escalar.
+            if (entry.keepHorizontalInAR)
+                current.transform.localRotation *= Quaternion.Euler(entry.arModelEulerAngles);
             var renderers = current.GetComponentsInChildren<Renderer>();
             if (renderers.Length == 0) return;
             var bounds = renderers[0].bounds;
@@ -59,7 +67,7 @@ namespace Capstone2
             bounds = renderers[0].bounds;
             foreach (var renderer in renderers) bounds.Encapsulate(renderer.bounds);
             current.transform.position += displayRoot.position - bounds.center;
-            if (chamber != null) current = chamber.Present(current);
+            if (chamber != null) current = chamber.Present(current, entry.keepHorizontalInAR);
             if (changedModel) InteractionAudio.PlayModelChange();
         }
 

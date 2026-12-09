@@ -206,6 +206,7 @@ namespace Capstone2.Editor
                 }
                 EditorUtility.SetDirty(viewer);
             }
+            SaharanDustSetup.ConfigureScene(scene);
         }
 
         private static void SetRect(RectTransform rect, float x, float y, float width, float height)

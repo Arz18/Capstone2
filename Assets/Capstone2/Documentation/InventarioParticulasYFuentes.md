@@ -23,7 +23,7 @@ Hay 19 tipos o etiquetas de partículas. Las categorías amplias (por ejemplo, e
 | Ascosporas | M-042, M-006, M-008, M-007, M-009, M-010, M-012, M-022 | Ascosporas | Las ascosporas pueden contener alérgenos reconocidos por personas con rinitis alérgica o asma. | [S01](#s01) |
 | Basidioesporas | M-006, M-008, M-010, M-012, M-022 | Sin modelo específico | Se ha encontrado sensibilización alérgica a basidioesporas en pacientes con rinitis o asma en San Juan. | [S01](#s01) |
 | Hollín | M-042, M-009, M-014, M-015, M-051, M-055, M-096 | Sin modelo específico | La exposición a carbono negro, un componente del hollín, se ha asociado con más ingresos por asma infantil. | [S04](#s04) |
-| Polvo del Sahara | M-002, M-055, M-096 | Sin modelo específico | Los episodios de polvo africano se han asociado con más visitas de niños a urgencias por asma en el Caribe. | [S05](#s05) |
+| Polvo del Sahara | M-002, M-055, M-096 | Polvo del Sahara (AirQualityVR-Collab) | Los episodios de polvo africano se han asociado con más visitas de niños a urgencias por asma en el Caribe. | [S05](#s05) |
 | Espora espinosa | M-014 | Espora espinosa | La forma espinosa no permite atribuir un efecto específico en la salud sin identificar primero el organismo. | Sin evidencia clínica específica suficiente |
 | Aspergillus | M-019, M-036 | Sin modelo específico | Aspergillus puede liberar alérgenos reconocidos por personas alérgicas a hongos. | [S02](#s02) |
 | Penicillium | M-019 | Sin modelo específico | Se ha observado reconocimiento por IgE de alérgenos de Penicillium tras germinar, compatible con sensibilización alérgica. | [S02](#s02) |
@@ -63,7 +63,9 @@ Estas nueve entradas adicionales del catálogo 3D de ChemistryLab no aparecen id
 | Muestra 002 | Identificar la partícula representada. |
 | Muestra 005 · Ácaro | Confirmar el tipo de ácaro y añadir salud y bibliografía; no figura en lista.txt. |
 
-La lista contiene además grupos sin modelo propio: esporas de hongos sin género, basidioesporas, hollín, polvo del Sahara, Aspergillus, Penicillium, Ganoderma, Coprinus, Chaetomium y Diatripella; Cecropia y Pinus solo tienen cobertura en el modelo genérico Polen. Esto es falta de representación 3D, no falta de datos en las fichas del microscopio.
+La lista contiene además grupos sin modelo propio: esporas de hongos sin género, basidioesporas, hollín, Aspergillus, Penicillium, Ganoderma, Coprinus, Chaetomium y Diatripella; Cecropia y Pinus solo tienen cobertura en el modelo genérico Polen. Esto es falta de representación 3D, no falta de datos en las fichas del microscopio.
+
+El 3 de diciembre de 2026 se incorporó el modelo del polvo del Sahara de AirQualityVR-Collab a magnificación y AR. La ficha 3D conserva la descripción y los efectos en la salud de `Assets/AirQualityVR-scene.unity`; `Data/SaharanDust.json` registra los textos y la procedencia del FBX y del material. Las fichas del microscopio conservan su contenido y su bibliografía.
 
 La escena anterior CapstoneVR_Prototype conserva además las entradas genéricas Muestra 001, Muestra 003 y Muestra 004: siguen pendientes de identificación y contenido específico. También incluye Muestra 002 y el ácaro ya mencionados. No se asignaron identidades de la lista a esos modelos sin una correspondencia confirmada.
 

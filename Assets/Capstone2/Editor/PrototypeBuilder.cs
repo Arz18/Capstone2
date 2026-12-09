@@ -322,6 +322,7 @@ namespace Capstone2.Editor
             Label(intro.transform, "Title", "CAPSTONE 2\nLaboratorio educativo", 30, 30, 570, 120, 36);
             Label(intro.transform, "Instructions", TeleportSetup.InstructionsText, 30, 165, 570, 430, 25);
             ButtonAt(intro.transform, "OpenMicroscope", "Abrir microscopio", 30, 620, 570, 80, microscope.Activate);
+            ControllerInstructionsSetup.Configure(welcome);
         }
 
         private static Transform CanvasAt(string name, Vector3 position, Vector2 size)

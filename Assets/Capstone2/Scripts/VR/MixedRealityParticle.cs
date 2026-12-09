@@ -46,9 +46,9 @@ namespace Capstone2
         {
             owner = experience;
             Entry = entry;
-            // El FBX del ácaro ya incluye la conversión de ejes que lo deja apoyado
-            // sobre sus patas. Su postura natural se conserva también al flotar.
-            keepHorizontalOrientation = entry.prefab.name == "base_basic_pbr";
+            // El ácaro conserva su postura natural; el catálogo puede solicitarla
+            // también para otras partículas, como el agregado plano del Sahara.
+            keepHorizontalOrientation = entry.keepHorizontalInAR || entry.prefab.name == "base_basic_pbr";
             motionCenter = center;
             motionForward = forward;
             motionRight = Vector3.Cross(Vector3.up, forward).normalized;
@@ -66,6 +66,7 @@ namespace Capstone2
             model.transform.localPosition = Vector3.zero;
             model.transform.localRotation = keepHorizontalOrientation
                 ? entry.prefab.transform.localRotation : Quaternion.identity;
+            model.transform.localRotation *= Quaternion.Euler(entry.arModelEulerAngles);
             foreach (var collider in model.GetComponentsInChildren<Collider>(true)) collider.enabled = false;
             foreach (var body in model.GetComponentsInChildren<Rigidbody>(true))
             {
